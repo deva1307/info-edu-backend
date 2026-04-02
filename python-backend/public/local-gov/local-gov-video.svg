@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="10" fill="#b08968"/>
+  <rect x="5" y="5" width="54" height="54" rx="8" fill="#a17c5b"/>
+  <circle cx="32" cy="32" r="14" fill="#ffffff" fill-opacity=".28"/>
+  <path d="M28 24l14 8-14 8z" fill="#fff"/>
+  <text x="10" y="54" font-size="8" font-family="Arial" fill="#fff">Local Govt</text>
+</svg>

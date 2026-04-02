@@ -1,0 +1,1338 @@
+<?xml version='1.0' encoding='utf-8'?>
+<content>
+  <main_topic>Maths</main_topic>
+  <unit_title>Unit -1 Sets, Relations, and Functions</unit_title>
+  <side_heading>Sets, Relations, and Functions</side_heading>
+  <subject>Maths</subject>
+  <source_drive_folder_id>1KKXzytIiY3GDvtQ_xb1joWcsq1720A7k</source_drive_folder_id>
+  <source_file>UNIT-1-Sets,Relation and Functions.docx</source_file>
+  <total_pages_detected>73</total_pages_detected>
+  <last_page_number>73</last_page_number>
+  <full_paragraph_count>1307</full_paragraph_count>
+  <paragraph_count>10</paragraph_count>
+  <image_count>0</image_count>
+  <last_page_image_count>0</last_page_image_count>
+  <note />
+  <last_page_content>
+    <paragraph index="1">Solution:</paragraph>
+    <paragraph index="2">Step 1: Find inverses</paragraph>
+    <paragraph index="3">f(x) = 3x - 2 ⟹ y = 3x - 2 ⟹ x = (y+2)/3 ⟹ f⁻¹(x) = (x+2)/3</paragraph>
+    <paragraph index="4">g(x) = x + 1 ⟹ y = x + 1 ⟹ x = y - 1 ⟹ g⁻¹(x) = x - 1</paragraph>
+    <paragraph index="5">Step 2: Find (g∘f)⁻¹ directly</paragraph>
+    <paragraph index="6">(g∘f)(x) = g(3x-2) = (3x-2) + 1 = 3x - 1</paragraph>
+    <paragraph index="7">Let y = 3x - 1 ⟹ x = (y+1)/3</paragraph>
+    <paragraph index="8">(g∘f)⁻¹(x) = (x+1)/3</paragraph>
+    <paragraph index="9">Step 3: Verify using theorem: (g∘f)⁻¹ = f⁻¹∘g⁻¹ (f⁻¹∘g⁻¹)(x) = f⁻¹(g⁻¹(x)) = f⁻¹(x-1) = ((x-1)+2)/3 = (x+1)/3</paragraph>
+    <paragraph index="10">Both methods give (x+1)/3, confirming the theorem</paragraph>
+  </last_page_content><full_content>
+    <paragraph index="1">1.SETS AND THEIR REPRESENTATION</paragraph>
+    <paragraph index="2">INTRODUCTION:</paragraph>
+    <paragraph index="3">A set is a well-defined collection of distinct objects (called elements) considered as a single entity. Sets form the foundational language of modern mathematics, letting us talk clearly about membership, size, structure, and relationships between collections.</paragraph>
+    <paragraph index="4">Core vocabulary and notation</paragraph>
+    <paragraph index="5">Element: If a belongs to a set A, write a∈A; if not, a∉A.</paragraph>
+    <paragraph index="6">Set equality: A=B if every element of A is in B and vice versa, i.e. A⊆B and B⊆A.</paragraph>
+    <paragraph index="7">Subset: A⊆B means every element of A lies in B. Proper subset is A⊂B with A≠B.</paragraph>
+    <paragraph index="8">Empty set: ∅ is the set with no elements.</paragraph>
+    <paragraph index="9">Universal set: U is the ambient set under discussion; complements are taken with respect to U.</paragraph>
+    <paragraph index="10">Cardinality: ∣A∣ is the number of elements of A (finite sets) or their "size" in a generalized sense (infinite sets).</paragraph>
+    <paragraph index="11">Representations of sets</paragraph>
+    <paragraph index="12">Roster (listing) form</paragraph>
+    <paragraph index="13">Definition: Explicitly lists elements, separated by commas, inside braces.</paragraph>
+    <paragraph index="14">A={1,2,3,5,8}</paragraph>
+    <paragraph index="15">Pros: Concrete and clear for finite sets or simple patterns.</paragraph>
+    <paragraph index="16">Cons: Impractical or ambiguous for large or infinite sets.</paragraph>
+    <paragraph index="17">Set-builder form</paragraph>
+    <paragraph index="18">Definition: Describes elements by a property (predicate).</paragraph>
+    <paragraph index="19">B={x∈Z∣x is even and 2≤x≤10}</paragraph>
+    <paragraph index="20">Predicate structure: Property must be well-defined so membership is decidable.</paragraph>
+    <paragraph index="21">Equivalence with roster: If the property produces finitely many values, you can list them.</paragraph>
+    <paragraph index="22">Interval notation (for subsets of R)</paragraph>
+    <paragraph index="23">Closed interval:</paragraph>
+    <paragraph index="24">[a,b]={x∈R∣a≤x≤b}</paragraph>
+    <paragraph index="25">Open interval:</paragraph>
+    <paragraph index="26">(a,b)={x∈R∣a&lt;x&lt;b}</paragraph>
+    <paragraph index="27">Half-open:</paragraph>
+    <paragraph index="28">[a,b)={x∈R∣a≤x&lt;b},(a,b]={x∈R∣a&lt;x≤b}</paragraph>
+    <paragraph index="29">Rays:</paragraph>
+    <paragraph index="30">(a,∞), [a,∞), (-∞,b), (-∞,b]</paragraph>
+    <paragraph index="31">Venn diagrams (conceptual representation)</paragraph>
+    <paragraph index="32">Definition: Regions in a plane showing sets and their overlaps inside a universal rectangle.</paragraph>
+    <paragraph index="33">Use: Visualize union, intersection, and complement; count elements via disjoint regions.</paragraph>
+    <paragraph index="34">Note: For precise work, pair with algebraic identities to avoid misinterpretation.</paragraph>
+    <paragraph index="35">Standard sets and examples</paragraph>
+    <paragraph index="36">Natural numbers: N= {1,2, 3… } or {0,1, 2, } by convention.</paragraph>
+    <paragraph index="37">Integers: Z= {…, −2, −1,0,1, 2 … }.</paragraph>
+    <paragraph index="38">Rational numbers: Q={pq∣p∈Z,q∈Z∖{0}}.</paragraph>
+    <paragraph index="39">Real numbers: R includes rationales and irrationals.</paragraph>
+    <paragraph index="40">Even integers: E={2k∣k∈Z}.</paragraph>
+    <paragraph index="41">Operations on sets</paragraph>
+    <paragraph index="42">Union and intersection</paragraph>
+    <paragraph index="43">Union:</paragraph>
+    <paragraph index="44">A∪B={x∣x∈A or x∈B}</paragraph>
+    <paragraph index="45">Intersection:</paragraph>
+    <paragraph index="46">A∩B={x∣x∈A and x∈B}</paragraph>
+    <paragraph index="47">Key laws:</paragraph>
+    <paragraph index="48">Commutative: A∪B=B∪A, A∩B=B∩A.</paragraph>
+    <paragraph index="49">Associative: (A∪B)∪C=A∪(B∪C); (A∩B)∩C=A∩(B∩C).</paragraph>
+    <paragraph index="50">Idempotent: A∪A=A; A∩A=A.</paragraph>
+    <paragraph index="51">Difference and complement</paragraph>
+    <paragraph index="52">Difference:</paragraph>
+    <paragraph index="53">A∖B={x∣x∈A and x∉B}</paragraph>
+    <paragraph index="54">Complement (relative to U):</paragraph>
+    <paragraph index="55">Ac=U∖A={x∈U∣x∉A}</paragraph>
+    <paragraph index="56">De Morgan's laws:</paragraph>
+    <paragraph index="57">(A∪B)c=Ac∩Bc,(A∩B)c=Ac∪Bc</paragraph>
+    <paragraph index="58">Symmetric difference</paragraph>
+    <paragraph index="59">Definition:</paragraph>
+    <paragraph index="60">A△B=(A∖B)∪(B∖A)</paragraph>
+    <paragraph index="61">Alternative form:</paragraph>
+    <paragraph index="62">A△B=(A∪B)∖(A∩B)</paragraph>
+    <paragraph index="63">Algebra of sets and identities</paragraph>
+    <paragraph index="64">Absorption:</paragraph>
+    <paragraph index="65">A∪(A∩B)=A,A∩(A∪B)=A</paragraph>
+    <paragraph index="66">Distributive:</paragraph>
+    <paragraph index="67">A∩(B∪C)=(A∩B)∪(A∩C)</paragraph>
+    <paragraph index="68">A∪(B∩C)=(A∪B)∩(A∪C)</paragraph>
+    <paragraph index="69">Double complement:</paragraph>
+    <paragraph index="70">(Ac)c=A</paragraph>
+    <paragraph index="71">Complementation with universal/empty:</paragraph>
+    <paragraph index="72">A∪U=U,A∩U=A,A∪∅=A,A∩∅=∅</paragraph>
+    <paragraph index="73">Membership logic equivalences:</paragraph>
+    <paragraph index="74">Union: x∈A∪B ⟺ (x∈A)∨(x∈B).</paragraph>
+    <paragraph index="75">Intersection: x∈A∩B ⟺ (x∈A)∧(x∈B).</paragraph>
+    <paragraph index="76">Difference:x∈A∖B ⟺ x∈A∧x∉B.</paragraph>
+    <paragraph index="77">Counting with sets (cardinality formulas)</paragraph>
+    <paragraph index="78">Finite sets</paragraph>
+    <paragraph index="79">Union of two sets:</paragraph>
+    <paragraph index="80">∣A∪B∣=∣A∣+∣B∣−∣A∩B∣</paragraph>
+    <paragraph index="81">Union of three sets:</paragraph>
+    <paragraph index="82">∣A∪B∪C∣=∣A∣+∣B∣+∣C∣−∣A∩B∣−∣A∩C∣−∣B∩C∣+∣A∩B∩C∣</paragraph>
+    <paragraph index="83">Disjoint sets: If A∩B=∅, then ∣A∪B∣=∣A∣+∣B∣.</paragraph>
+    <paragraph index="84">Principle of inclusion-exclusion (PIE)</paragraph>
+    <paragraph index="85">General form for n sets:</paragraph>
+    <paragraph index="86">∣⋃i=1nAi∣=∑i∣Ai∣-∑i&lt;j∣Ai∩Aj∣+∑i&lt;j&lt;k∣Ai∩Aj∩Ak∣-⋯+(-1)n+1∣⋂i=1nAi∣</paragraph>
+    <paragraph index="87">Advanced structures related to sets</paragraph>
+    <paragraph index="88">Power set</paragraph>
+    <paragraph index="89">Definition: P(A) is the set of all subsets of A.</paragraph>
+    <paragraph index="90">Cardinality: ∣P(A)∣=2∣A∣</paragraph>
+    <paragraph index="91">Example:</paragraph>
+    <paragraph index="92">A={1,2}⇒P(A)={∅,{1},{2},{1,2}}</paragraph>
+    <paragraph index="93">Cartesian product</paragraph>
+    <paragraph index="94">Definition:</paragraph>
+    <paragraph index="95">A×B={(a,b)∣a∈A, b∈B}</paragraph>
+    <paragraph index="96">Cardinality (finite):</paragraph>
+    <paragraph index="97">∣A×B∣=∣A∣⋅∣B∣</paragraph>
+    <paragraph index="98">Extension: An=A×A×⋯×A (n times).</paragraph>
+    <paragraph index="99">Relations and functions</paragraph>
+    <paragraph index="100">Relation: Any subset R⊆A×B.</paragraph>
+    <paragraph index="101">Function: A relation f⊆A×B with exactly one b for each a, i.e. ∀a∈A ∃! b∈B such that (a,b)∈f.</paragraph>
+    <paragraph index="102">Image and preimage:</paragraph>
+    <paragraph index="103">f(S)={f(s)∣s∈S},f-1(T)={a∈A∣f(a)∈T}</paragraph>
+    <paragraph index="104">Typical pitfalls and precision tips</paragraph>
+    <paragraph index="105">Well-defined Ness: Ensure predicates don't rely on subjective terms. "Small numbers" is not well-defined; "integers x with 1≤x≤10" is.</paragraph>
+    <paragraph index="106">Distinctness: Sets ignore multiplicity. {1,1,2}={1,2}.</paragraph>
+    <paragraph index="107">Order irrelevance: {a,b}={b,a}.</paragraph>
+    <paragraph index="108">Universe clarity: Always state U before taking complements.</paragraph>
+    <paragraph index="109">Worked examples</paragraph>
+    <paragraph index="110">Example 1: Roster vs set-builder</paragraph>
+    <paragraph index="111">Task: Express the set of squares from 1 to 100 in both forms.</paragraph>
+    <paragraph index="112">S={1,4,9,16,25,36,49,64,81,100}</paragraph>
+    <paragraph index="113">S={n2∣n∈Z, 1≤n≤10}</paragraph>
+    <paragraph index="114">Example 2: Interval and intersection</paragraph>
+    <paragraph index="115">Given: A=[0,5], B=(3,7).</paragraph>
+    <paragraph index="116">Compute: A∩B=(3,5],A∪B=[0,7)</paragraph>
+    <paragraph index="117">Reasoning: Intersection keeps points common to both; union spans the smallest interval covering both, respecting endpoints.</paragraph>
+    <paragraph index="118">Example 3: Inclusion-exclusion with counts</paragraph>
+    <paragraph index="119">Scenario: In a class of 50, ∣A∣=30 like math, ∣B∣=25 like physics, and ∣A∩B∣=15.</paragraph>
+    <paragraph index="120">Find ∣A∪B∣: ∣A∪B∣=30+25-15=40</paragraph>
+    <paragraph index="121">Interpretation: 40 students like at least one of the two subjects.</paragraph>
+    <paragraph index="122">Example 4: Symmetric difference identity</paragraph>
+    <paragraph index="123">Prove: A△B=(A∪B)∖(A∩B).</paragraph>
+    <paragraph index="124">Sketch: If x lies in exactly one of A, B, it is in the union but not in the intersection, and vice versa by membership logic.</paragraph>
+    <paragraph index="125">Example 5: Power set size</paragraph>
+    <paragraph index="126">Given: A={a,b,c}.</paragraph>
+    <paragraph index="127">Compute: ∣P(A)∣=23=8.</paragraph>
+    <paragraph index="128">List: ∅, {a}, {b}, {c}, {a,b}, {a,c}, {b,c}, {a,b,c}</paragraph>
+    <paragraph index="129">Practice problems (with answers)</paragraph>
+    <paragraph index="130">Problem 1</paragraph>
+    <paragraph index="131">Prompt: Let U=Z. Define A={x∈Z∣x is divisible by 3}, B={x∈Z∣x is divisible by 6}. Find A∖B.</paragraph>
+    <paragraph index="132">Answer: Integers divisible by 3 but not by 6, i.e. multiples of 3 with odd quotient: {3(2k+1)∣k∈Z}.</paragraph>
+    <paragraph index="133">Problem 2</paragraph>
+    <paragraph index="134">Prompt: For A,B⊆U, prove A∩(B△C)=(A∩B)△(A∩C).</paragraph>
+    <paragraph index="135">Answer: Expand both sides using definitions and distributive laws:</paragraph>
+    <paragraph index="136">B△C=(B∖C)∪(C∖B)</paragraph>
+    <paragraph index="137">Intersect with A and distribute; regroup to obtain the RHS.</paragraph>
+    <paragraph index="138">Problem 3</paragraph>
+    <paragraph index="139">Prompt: If ∣A∣=12, ∣B∣=9, and ∣A∪B∣=17, find ∣A∩B∣.</paragraph>
+    <paragraph index="140">Answer: ∣A∩B∣=∣A∣+∣B∣-∣A∪B∣=12+9-17=4</paragraph>
+    <paragraph index="141">Problem 4</paragraph>
+    <paragraph index="142">Prompt: Let A=[-2,3] and B=(-∞,1). Compute Ac and A∩B with respect to U=R.</paragraph>
+    <paragraph index="143">Answer: Ac=(-∞,-2)∪(3,∞). A∩B=[-2,1).</paragraph>
+    <paragraph index="144">Problem 5</paragraph>
+    <paragraph index="145">Prompt: Show P(A∩B)⊆P(A)∩P(B) and give a condition when equality holds.</paragraph>
+    <paragraph index="146">Answer: Any subset of A∩B is simultaneously a subset of A and B; equality holds if every subset common to A and B is a subset of A∩B, which occurs precisely when A⊆B or B⊆A.</paragraph>
+    <paragraph index="147">Quick revision sheet</paragraph>
+    <paragraph index="148">Membership: x∈A, x∉A.</paragraph>
+    <paragraph index="149">Subset relations: A⊆B, A⊂B, A=B.</paragraph>
+    <paragraph index="150">Core operations: ∪, ∩, ∖, (⋅)c, △</paragraph>
+    <paragraph index="151">Key laws: Commutative, associative, distributive, absorption, De Morgan.</paragraph>
+    <paragraph index="152">Counting: ∣A∪B∣=∣A∣+∣B∣-∣A∩B∣.</paragraph>
+    <paragraph index="153">Power set: ∣P(A)∣=2∣A∣.</paragraph>
+    <paragraph index="154">Cartesian product: ∣A×B∣=∣A∣⋅∣B∣.</paragraph>
+    <paragraph index="155">2. UNION</paragraph>
+    <paragraph index="156">INTRODUCTION</paragraph>
+    <paragraph index="157">Union captures the idea of "combining everything from both sets." It is the fundamental way to merge collections without duplicating shared elements, forming the backbone of counting, probability, and logic.</paragraph>
+    <paragraph index="158">Definition and notation</paragraph>
+    <paragraph index="159">Formal definition:</paragraph>
+    <paragraph index="160">A∪B={x∣x∈A or x∈B}</paragraph>
+    <paragraph index="161">Membership rule:</paragraph>
+    <paragraph index="162">Or condition: An element belongs to A∪B if it satisfies at least one of the memberships x∈A or x∈B.</paragraph>
+    <paragraph index="163">Visual intuition:</paragraph>
+    <paragraph index="164">Venn diagram: The union is the entire region covered by both circles representing A and B, including overlap.</paragraph>
+    <paragraph index="165">Core properties of union</paragraph>
+    <paragraph index="166">Commutative law:</paragraph>
+    <paragraph index="167">A∪B=B∪A</paragraph>
+    <paragraph index="168">Reason: "x∈A or x∈B" is symmetric in A,B.</paragraph>
+    <paragraph index="169">Associative law:</paragraph>
+    <paragraph index="170">(A∪B)∪C=A∪(B∪C)</paragraph>
+    <paragraph index="171">Reason: Grouping does not change the set of elements satisfying at least one membership.</paragraph>
+    <paragraph index="172">Idempotence:</paragraph>
+    <paragraph index="173">A∪A=A</paragraph>
+    <paragraph index="174">Reason: Combining a set with itself adds nothing new.</paragraph>
+    <paragraph index="175">Identity elements:</paragraph>
+    <paragraph index="176">A∪∅=A,A∪U=U</paragraph>
+    <paragraph index="177">Reason: The empty set contributes no elements; the universal set contributes all.</paragraph>
+    <paragraph index="178">Absorption with intersection:</paragraph>
+    <paragraph index="179">A∪(A∩B)=A</paragraph>
+    <paragraph index="180">Reason: Everything in A∩B is already in A.</paragraph>
+    <paragraph index="181">Distributive pairings:</paragraph>
+    <paragraph index="182">A∪(B∩C)=(A∪B)∩(A∪C)</paragraph>
+    <paragraph index="183">Reason: Membership logic distributes "or" over "and."</paragraph>
+    <paragraph index="184">Monotonicity: If A⊆B, then</paragraph>
+    <paragraph index="185">A∪C⊆B∪C</paragraph>
+    <paragraph index="186">Reason: Replacing a set by a larger one cannot shrink the union.</paragraph>
+    <paragraph index="187">Constructing unions in common representations</paragraph>
+    <paragraph index="188">Roster form (finite sets)</paragraph>
+    <paragraph index="189">Mechanics: List distinct elements appearing in either set and remove duplicates.</paragraph>
+    <paragraph index="190">Example:</paragraph>
+    <paragraph index="191">{1,3,5}∪{3,4,5,6}={1,3,4,5,6}</paragraph>
+    <paragraph index="192">Set-builder form (predicate-based)</paragraph>
+    <paragraph index="193">Mechanics: Combine predicates using logical "or."</paragraph>
+    <paragraph index="194">Example:</paragraph>
+    <paragraph index="195">A={x∈Z∣x is even},B={x∈Z∣x≡1 (mod 3)}</paragraph>
+    <paragraph index="196">A∪B={x∈Z∣(x even)∨(x≡1 (mod 3))}</paragraph>
+    <paragraph index="197">Intervals on the real line</paragraph>
+    <paragraph index="198">Adjacent or overlapping intervals:</paragraph>
+    <paragraph index="199">Example:</paragraph>
+    <paragraph index="200">[1,4]∪(3,7)=[1,7)</paragraph>
+    <paragraph index="201">Separated intervals:</paragraph>
+    <paragraph index="202">Example:</paragraph>
+    <paragraph index="203">[1,2]∪[4,5]=[1,2]∪[4,5]</paragraph>
+    <paragraph index="204">Note: If there is a gap, the union remains a disjoint collection of intervals.</paragraph>
+    <paragraph index="205">Counting unions (cardinality)</paragraph>
+    <paragraph index="206">Finite sets</paragraph>
+    <paragraph index="207">Two-set formula:</paragraph>
+    <paragraph index="208">∣A∪B∣=∣A∣+∣B∣−∣A∩B∣</paragraph>
+    <paragraph index="209">Interpretation: Subtract overlap once to avoid double-counting.</paragraph>
+    <paragraph index="210">Disjoint case: If A∩B=∅, then</paragraph>
+    <paragraph index="211">∣A∪B∣=∣A∣+∣B∣</paragraph>
+    <paragraph index="212">Three-set formula:</paragraph>
+    <paragraph index="213">∣A∪B∪C∣=∣A∣+∣B∣+∣C∣−∣A∩B∣−∣A∩C∣−∣B∩C∣+∣A∩B∩C∣</paragraph>
+    <paragraph index="214">General inclusion-exclusion: For sets A1,,An,</paragraph>
+    <paragraph index="215">∣⋃i=1nAi∣=∑i∣Ai∣-∑i&lt;j∣Ai∩Aj∣+∑i&lt;j&lt;k∣Ai∩Aj∩Ak∣-⋯+(-1)n+1∣⋂i=1nAi∣</paragraph>
+    <paragraph index="216">Infinite sets</paragraph>
+    <paragraph index="217">No fixed numeric rule: ∣A∣ and ∣B∣ may be infinite; union's cardinality depends on structure.</paragraph>
+    <paragraph index="218">Example:</paragraph>
+    <paragraph index="219">N∪{0}=N(under the convention N={1,2,… })</paragraph>
+    <paragraph index="220">Example:</paragraph>
+    <paragraph index="221">Q∪R=R</paragraph>
+    <paragraph index="222">Algebra with union and complements</paragraph>
+    <paragraph index="223">De Morgan's law:</paragraph>
+    <paragraph index="224">(A∪B)c=Ac∩Bc</paragraph>
+    <paragraph index="225">Meaning: An element fails to be in the union iff it fails to be in both sets.</paragraph>
+    <paragraph index="226">Symmetric difference link:</paragraph>
+    <paragraph index="227">A△B=(A∪B)∖(A∩B)</paragraph>
+    <paragraph index="228">Meaning: Elements in exactly one of the sets are the union minus the overlap.</paragraph>
+    <paragraph index="229">Difference decomposition:</paragraph>
+    <paragraph index="230">A∖B=A∩Bc,B∖A=B∩Ac</paragraph>
+    <paragraph index="231">Union of differences:</paragraph>
+    <paragraph index="232">(A∖B)∪(B∖A)=A△B</paragraph>
+    <paragraph index="233">Problem-driven examples</paragraph>
+    <paragraph index="234">Worked example 1: Mixed numeric predicates</paragraph>
+    <paragraph index="235">Setup:</paragraph>
+    <paragraph index="236">A={x∈Z∣x is a multiple of 4},B={x∈Z∣x≡1 (mod 4)}</paragraph>
+    <paragraph index="237">Union in builder form:</paragraph>
+    <paragraph index="238">A∪B={x∈Z∣(x≡0 (mod 4))∨(x≡1 (mod 4))}</paragraph>
+    <paragraph index="239">Observation: Every integer is congruent to 0,1,2, or 3 mod 4; this union captures half the residue classes.</paragraph>
+    <paragraph index="240">Worked example 2: Intervals and endpoints</paragraph>
+    <paragraph index="241">Setup: A=(2,6],B=[6,9)</paragraph>
+    <paragraph index="242">Union: A∪B=(2,9)</paragraph>
+    <paragraph index="243">Reasoning: The shared endpoint 6 is included (right-closed in A, left-closed in B), bridging the intervals.</paragraph>
+    <paragraph index="244">Worked example 3: Counting students with inclusion-exclusion</paragraph>
+    <paragraph index="245">Data: ∣A∣=28 like biology, ∣B∣=25 like chemistry, ∣A∩B∣=13.</paragraph>
+    <paragraph index="246">Union count:</paragraph>
+    <paragraph index="247">∣A∪B∣=28+25-13=40</paragraph>
+    <paragraph index="248">Interpretation: 40 students like at least one of the subjects.</paragraph>
+    <paragraph index="249">Worked example 4: Union of function domains</paragraph>
+    <paragraph index="250">Setup: Define f(x)=1x-2 on R∖{2}, g(x)=x-1 on [1,∞).</paragraph>
+    <paragraph index="251">Combined domain for h(x)=f(x)+g(x):</paragraph>
+    <paragraph index="252">dom⁡(h)=(R∖{2})∩[1,∞)=[1,∞)∖{2}</paragraph>
+    <paragraph index="253">But union context: If you consider all x where either f or g is defined,</paragraph>
+    <paragraph index="254">dom⁡(f)∪dom⁡(g)=(R∖{2})∪[1,∞)=R</paragraph>
+    <paragraph index="255">Insight: Union expands availability; intersection restricts.</paragraph>
+    <paragraph index="256">Precision tips and common pitfalls</paragraph>
+    <paragraph index="257">Bold boundary awareness: Endpoints matter for intervals. An endpoint included by either set is included in the union.</paragraph>
+    <paragraph index="258">Example: [a,b]∪(b,c)=[a,c).</paragraph>
+    <paragraph index="259">Duplicate elements vanish: Sets do not track multiplicity; union only records "presence."</paragraph>
+    <paragraph index="260">Example: {1,1,2}∪{2,2,3}={1,2,3}.</paragraph>
+    <paragraph index="261">State the universe: Complements and difference statements depend on the chosen universal set U.</paragraph>
+    <paragraph index="262">Predicate clarity: When using set-builder form, join properties with logical "or" (∨); avoid vague descriptors.</paragraph>
+    <paragraph index="263">Practice problems</paragraph>
+    <paragraph index="264">Union identification (finite):</paragraph>
+    <paragraph index="265">Given A={2,4,6,8}, B={1,2,3,5,8}, find A∪B.</paragraph>
+    <paragraph index="266">Solution: {1,2,3,4,5,6,8}.</paragraph>
+    <paragraph index="267">Predicate union:</paragraph>
+    <paragraph index="268">Let A={x∈Z∣x even}, B={x∈Z∣x≡0 (mod 3)}. Express A∪B in builder form.</paragraph>
+    <paragraph index="269">Solution: {x∈Z∣(x even)∨(x≡0 (mod 3))}.</paragraph>
+    <paragraph index="270">Interval union bridging:</paragraph>
+    <paragraph index="271">Compute (-∞,0)∪[0,5).</paragraph>
+    <paragraph index="272">Solution: (-∞,5).</paragraph>
+    <paragraph index="273">Counting with overlap:</paragraph>
+    <paragraph index="274">If ∣A∣=35, ∣B∣=29, ∣A∩B∣=16, find ∣A∪B∣.</paragraph>
+    <paragraph index="275">Solution: 35+29-16=48.</paragraph>
+    <paragraph index="276">De Morgan check:</paragraph>
+    <paragraph index="277">Verify (A∪B)c=Ac∩Bc using element-wise logic.</paragraph>
+    <paragraph index="278">Hint: Negate "x∈A or x∈B" and translate to "x∉A and x∉B."</paragraph>
+    <paragraph index="279">3. INTERSECTION AND COMPLEMENT OF SETS AND THEIR ALGEBRAIC PROPERTIES</paragraph>
+    <paragraph index="280">Intersection and complement of sets</paragraph>
+    <paragraph index="281">When you strip away the noise, intersection and complement are about precision: what's shared, and what's excluded. Together, they form the core of set algebra and mirror "and" and "not" in logic.</paragraph>
+    <paragraph index="282">Definitions and notation</paragraph>
+    <paragraph index="283">Intersection (common elements):</paragraph>
+    <paragraph index="284">A∩B={x∣x∈A∧x∈B}</paragraph>
+    <paragraph index="285">Complement (relative to a universe):</paragraph>
+    <paragraph index="286">Ac=U∖A={x∈U∣x∉A}</paragraph>
+    <paragraph index="287">Here U is the declared universal set. Complements are always taken with respect to U.</paragraph>
+    <paragraph index="288">Membership equivalences:</paragraph>
+    <paragraph index="289">x∈A∩B ⟺ (x∈A)∧(x∈B),x∈Ac ⟺ x∉A</paragraph>
+    <paragraph index="290">Core properties of intersection and complement</paragraph>
+    <paragraph index="291">Commutativity (intersection):</paragraph>
+    <paragraph index="292">A∩B=B∩A</paragraph>
+    <paragraph index="293">Associativity (intersection):</paragraph>
+    <paragraph index="294">(A∩B)∩C=A∩(B∩C)</paragraph>
+    <paragraph index="295">Idempotence (intersection):</paragraph>
+    <paragraph index="296">A∩A=A</paragraph>
+    <paragraph index="297">Identity and annihilation (intersection):</paragraph>
+    <paragraph index="298">A∩U=A,A∩∅=∅</paragraph>
+    <paragraph index="299">Monotonicity (intersection): If A⊆B, then</paragraph>
+    <paragraph index="300">A∩C⊆B∩C</paragraph>
+    <paragraph index="301">Double complement:</paragraph>
+    <paragraph index="302">(Ac)c=A</paragraph>
+    <paragraph index="303">Complement extremes:</paragraph>
+    <paragraph index="304">Uc=∅,∅c=U</paragraph>
+    <paragraph index="305">Algebraic laws linking intersection, union, and complement</paragraph>
+    <paragraph index="306">De Morgan's laws:</paragraph>
+    <paragraph index="307">(A∩B)c=Ac∪Bc,(A∪B)c=Ac∩Bc</paragraph>
+    <paragraph index="308">Distributive laws (intersection):</paragraph>
+    <paragraph index="309">A∩(B∪C)=(A∩B)∪(A∩C)</paragraph>
+    <paragraph index="310">Distributive laws (union over intersection):</paragraph>
+    <paragraph index="311">A∪(B∩C)=(A∪B)∩(A∪C)</paragraph>
+    <paragraph index="312">Absorption laws:</paragraph>
+    <paragraph index="313">A∩(A∪B)=A,A∪(A∩B)=A</paragraph>
+    <paragraph index="314">Difference via complement:</paragraph>
+    <paragraph index="315">A∖B=A∩Bc,B∖A=B∩Ac</paragraph>
+    <paragraph index="316">Symmetric difference decomposition:</paragraph>
+    <paragraph index="317">A△B=(A∪B)∖(A∩B)</paragraph>
+    <paragraph index="318">Working with representations and intervals</paragraph>
+    <paragraph index="319">Roster form (finite sets): To compute A∩B, list elements common to both; for complements, list elements of U not in A. Example:</paragraph>
+    <paragraph index="320">{1,3,4,6}∩{2,3,6,7}={3,6}</paragraph>
+    <paragraph index="321">Set-builder form (predicates): Combine predicates using logical "and" for intersection and negate predicates for complement. Example:</paragraph>
+    <paragraph index="322">A={x∈Z∣x≡1 (mod 4)},B={x∈Z∣x is prime}</paragraph>
+    <paragraph index="323">A∩B={x∈Z∣(x≡1 (mod 4))∧(x prime)}</paragraph>
+    <paragraph index="324">Intervals on R: Intersections respect endpoints; complements split the line into rays. Example:</paragraph>
+    <paragraph index="325">[1,5]∩(3,7)=(3,5],[1,5]c=(-∞,1)∪(5,∞)</paragraph>
+    <paragraph index="326">Counting and logic perspectives</paragraph>
+    <paragraph index="327">Cardinality of intersections (finite sets):</paragraph>
+    <paragraph index="328">∣A∩B∣=∣A∣+∣B∣−∣A∪B∣</paragraph>
+    <paragraph index="329">Useful when union and individual sizes are known.</paragraph>
+    <paragraph index="330">Inclusion-exclusion (three sets):</paragraph>
+    <paragraph index="331">∣A∪B∪C∣=∣A∣+∣B∣+∣C∣−∣A∩B∣−∣A∩C∣−∣B∩C∣+∣A∩B∩C∣</paragraph>
+    <paragraph index="332">Propositional logic mapping:</paragraph>
+    <paragraph index="333">Intersection ↔ AND: A∩B corresponds to ϕ∧ψ.</paragraph>
+    <paragraph index="334">Complement ↔ NOT: Ac corresponds to ¬ϕ. De Morgan's laws match logical negation of conjunction and disjunction.</paragraph>
+    <paragraph index="335">Precision tips and common pitfalls</paragraph>
+    <paragraph index="336">Bold universe declaration: Complements depend on U. Changing U Changes Ac. Always specify U before taking complements.</paragraph>
+    <paragraph index="337">Endpoint sensitivity: For intervals, one included endpoint suffices to include that boundary in the intersection only if both include it; for union, inclusion by either side is enough.</paragraph>
+    <paragraph index="338">Multiplicity and order: Sets ignore duplicates and order. Intersection keeps only presence in both; complement keeps only absence from the set within U.</paragraph>
+    <paragraph index="339">Predicate clarity: Avoid vague descriptors. Use decidable properties (e.g., "x is an even integer with 2≤x≤20").</paragraph>
+    <paragraph index="340">Worked examples</paragraph>
+    <paragraph index="341">Example 1: Intersection of arithmetic progressions</paragraph>
+    <paragraph index="342">Setup:</paragraph>
+    <paragraph index="343">A={x∈Z∣x≡2 (mod 6)},B={x∈Z∣x≡8 (mod 12)}</paragraph>
+    <paragraph index="344">Observation: x≡2(mod6) means x=6k+2. x≡8(mod12) means x=12m+8=6(2m)+8≡2(mod6).</paragraph>
+    <paragraph index="345">Intersection:</paragraph>
+    <paragraph index="346">A∩B={x∈Z∣x≡8 (mod 12)}</paragraph>
+    <paragraph index="347">Since every solution to the second congruence satisfies the first, the intersection is the tighter progression.</paragraph>
+    <paragraph index="348">Example 2: Complement with structured universe</paragraph>
+    <paragraph index="349">Setup: U=Z.</paragraph>
+    <paragraph index="350">A={x∈Z∣x is a multiple of 3}</paragraph>
+    <paragraph index="351">Complement:</paragraph>
+    <paragraph index="352">Ac={x∈Z∣x≢0 (mod 3)}={x∈Z∣x≡1 or 2 (mod 3)}</paragraph>
+    <paragraph index="353">Example 3: Intervals and precise boundaries</paragraph>
+    <paragraph index="354">Setup:</paragraph>
+    <paragraph index="355">A=(2,6],B=[1,6)</paragraph>
+    <paragraph index="356">Intersection:</paragraph>
+    <paragraph index="357">A∩B=(2,6)</paragraph>
+    <paragraph index="358">The point 6 is excluded because it is not in B; 2 is excluded because it is not in A.</paragraph>
+    <paragraph index="359">Example 4: Counting via intersection</paragraph>
+    <paragraph index="360">Data: ∣A∣=40, ∣B∣=35, ∣A∪B∣=60.</paragraph>
+    <paragraph index="361">Compute:</paragraph>
+    <paragraph index="362">∣A∩B∣=∣A∣+∣B∣-∣A∪B∣=40+35-60=15</paragraph>
+    <paragraph index="363">Example 5: De Morgan verification (element-wise)</paragraph>
+    <paragraph index="364">Goal: Show (A∩B)c=Ac∪Bc.</paragraph>
+    <paragraph index="365">Check:</paragraph>
+    <paragraph index="366">x∈(A∩B)c ⟺ ¬(x∈A∧x∈B) ⟺ (x∉A)∨(x∉B) ⟺ x∈Ac∪Bc</paragraph>
+    <paragraph index="367">Practice problems</paragraph>
+    <paragraph index="368">Intersection in finite sets: Given A= {1,2,4,7,8} and B= {2,3,4,8,9}, find A∩B. - Answer: {2,4,8}.</paragraph>
+    <paragraph index="369">Complement in integers: With U=Z, A= {x∈Z∣x even}. Describe Ac. - Answer: The odd integers: {x∈Z∣x≡1 (mod 2)}.</paragraph>
+    <paragraph index="370">Intervals intersection: Compute [0,4) ∩ (2, ∞). - Answer: (2,4).</paragraph>
+    <paragraph index="371">Counting overlap: If ∣A∣=28, ∣B∣=31, and ∣A∪B∣=49, find ∣A∩B∣. - Answer: 28+31−49=10.</paragraph>
+    <paragraph index="372">Predicate intersection: Let A= {x∈Z∣x≡1 (mod 5)}, B= {x∈Z∣x≡6 (mod 10)}. Express A∩B. - Answer: {x∈Z∣x≡6 (mod 10)}, since 6≡1 (mod 5).</paragraph>
+    <paragraph index="373">Quick revision sheet</paragraph>
+    <paragraph index="374">Intersection:</paragraph>
+    <paragraph index="375">A∩B={x∣x∈A∧x∈B}</paragraph>
+    <paragraph index="376">Complement (w.r.t. U):</paragraph>
+    <paragraph index="377">Ac=U∖A</paragraph>
+    <paragraph index="378">Key laws:</paragraph>
+    <paragraph index="379">(A∩B)c=Ac∪Bc,A∩(B∪C)=(A∩B)∪(A∩C),(Ac)c=A</paragraph>
+    <paragraph index="380">Counting:</paragraph>
+    <paragraph index="381">∣A∩B∣=∣A∣+∣B∣-∣A∪B∣</paragraph>
+    <paragraph index="382">4. POWER SET</paragraph>
+    <paragraph index="383">Power set</paragraph>
+    <paragraph index="384">The power set collects every possible subset of a set into a single, structured whole. It's the canonical playground for combinatorics, logic, and algebraic structures like Boolean algebras. Understanding its size, order, and operations unlocks deep results from counting to Cantor's theorem.</paragraph>
+    <paragraph index="385">Definition and basic notation</paragraph>
+    <paragraph index="386">Definition:</paragraph>
+    <paragraph index="387">P(A)={ S∣S⊆A }</paragraph>
+    <paragraph index="388">It includes the empty set and A itself.</paragraph>
+    <paragraph index="389">Membership rule:</paragraph>
+    <paragraph index="390">S∈P(A) ⟺ S⊆A</paragraph>
+    <paragraph index="391">Examples:</paragraph>
+    <paragraph index="392">P(∅)={∅},P({a})={∅,{a}}</paragraph>
+    <paragraph index="393">P({a,b})={∅,{a},{b},{a,b}}</paragraph>
+    <paragraph index="394">Cardinality and combinatorial structure</paragraph>
+    <paragraph index="395">Finite sets: If ∣A∣=n (finite), then</paragraph>
+    <paragraph index="396">∣P(A)∣=2n</paragraph>
+    <paragraph index="397">Each element of A can be either "included" or "excluded" - 2 choices per element, multiplying to 2n.</paragraph>
+    <paragraph index="398">Subsets by size: The number of k-element subsets is the binomial coefficient (nk)</paragraph>
+    <paragraph index="399">Thus P(A) partitions into levels of sizes (n0),(n1),…,(nn) and</paragraph>
+    <paragraph index="400">∑k=0n(nk)=2n</paragraph>
+    <paragraph index="401">Cantor's theorem (infinite case): For any set A,</paragraph>
+    <paragraph index="402">∣P(A)∣&gt;∣A∣</paragraph>
+    <paragraph index="403">In particular, ∣P(N)∣ is uncountable.</paragraph>
+    <paragraph index="404">Characteristic functions viewpoint: Every subset S⊆A corresponds to a function χS:A→{0,1} where χS(a)=1 iff a∈S. Hence</paragraph>
+    <paragraph index="405">P(A)≅{0,1}A</paragraph>
+    <paragraph index="406">giving another proof that ∣P(A)∣=2∣A∣ when cardinal arithmetic is defined.</paragraph>
+    <paragraph index="407">Operations lifted to the power set</paragraph>
+    <paragraph index="408">Consider P(A) equipped with the usual set operations applied elementwise to its members.</paragraph>
+    <paragraph index="409">Union and intersection (pointwise on subsets): For X,Y∈P(A),</paragraph>
+    <paragraph index="410">X∪Y∈P(A),X∩Y∈P(A)</paragraph>
+    <paragraph index="411">Closure holds because X,Y⊆A⇒X∪Y,X∩Y⊆A.</paragraph>
+    <paragraph index="412">Complement (relative to A): For X∈P(A),</paragraph>
+    <paragraph index="413">Xc=A∖X∈P(A)</paragraph>
+    <paragraph index="414">Difference and symmetric difference:</paragraph>
+    <paragraph index="415">X∖Y=X∩Yc,X△Y=(X∪Y)∖(X∩Y)</paragraph>
+    <paragraph index="416">Images under functions: For f: A→B,</paragraph>
+    <paragraph index="417">f(S)={ f(a)∣a∈S }∈P(B),S∈P(A)</paragraph>
+    <paragraph index="418">The preimage operator f−1:P(B)→P(A) is order-preserving and satisfies</paragraph>
+    <paragraph index="419">f-1(X∪Y)=f-1(X)∪f-1(Y),f-1(X∩Y)=f-1(X)∩f-1(Y)</paragraph>
+    <paragraph index="420">Algebraic properties and lattice structure</paragraph>
+    <paragraph index="421">Partial order by inclusion:</paragraph>
+    <paragraph index="422">X≤YiffX⊆Y</paragraph>
+    <paragraph index="423">With this order, P(A) forms a distributive lattice where</paragraph>
+    <paragraph index="424">X∨Y=X∪Y,X∧Y=X∩Y</paragraph>
+    <paragraph index="425">Extremal elements: bottom ∅, top A.</paragraph>
+    <paragraph index="426">Boolean algebra: P(A) with ∪, ∩ and complement X↦A∖X is a Boolean algebra. It satisfies:</paragraph>
+    <paragraph index="427">Commutativity:</paragraph>
+    <paragraph index="428">X∪Y=Y∪X,X∩Y=Y∩X</paragraph>
+    <paragraph index="429">Associativity:</paragraph>
+    <paragraph index="430">(X∪Y)∪Z=X∪(Y∪Z),(X∩Y)∩Z=X∩(Y∩Z)</paragraph>
+    <paragraph index="431">Distributivity:</paragraph>
+    <paragraph index="432">X∩(Y∪Z)=(X∩Y)∪(X∩Z)</paragraph>
+    <paragraph index="433">X∪(Y∩Z)=(X∪Y)∩(X∪Z)</paragraph>
+    <paragraph index="434">Identity:</paragraph>
+    <paragraph index="435">X∪∅=X,X∩A=X</paragraph>
+    <paragraph index="436">Complementation:</paragraph>
+    <paragraph index="437">X∪Xc=A,X∩Xc=∅,(Xc)c=X</paragraph>
+    <paragraph index="438">De Morgan laws:</paragraph>
+    <paragraph index="439">(X∪Y)c=Xc∩Yc,(X∩Y)c=Xc∪Yc</paragraph>
+    <paragraph index="440">Ranked levels (subset lattice): The Hasse diagram of P(A) is an n-dimensional Boolean cube when ∣A∣=n. Level k contains all k-element subsets; edges connect subsets that differ by a single element.</paragraph>
+    <paragraph index="441">Encoding subsets: bit vectors and indicator maps</paragraph>
+    <paragraph index="442">Bit-vector representation: Fix an ordering A={a1,…,an}. Map S⊆A to a binary vector</paragraph>
+    <paragraph index="443">v(S)=(b1,…,bn),bi={1ai∈S0ai∉S</paragraph>
+    <paragraph index="444">Union and intersection correspond to bitwise OR and; complement is bitwise NOT.</paragraph>
+    <paragraph index="445">Counting via bits: The number of subsets is the number of n-bit strings: 2n. The number of k-subsets equals the number of n-bit strings with exactly k ones: (nk).</paragraph>
+    <paragraph index="446">Interaction with functions and images</paragraph>
+    <paragraph index="447">Direct image and preimage: For f: A→B and S⊆A,</paragraph>
+    <paragraph index="448">f(S)⊆f(A)</paragraph>
+    <paragraph index="449">For T⊆B,</paragraph>
+    <paragraph index="450">f-1(T)={ a∈A∣f(a)∈T }</paragraph>
+    <paragraph index="451">Key inclusions:</paragraph>
+    <paragraph index="452">Monotonicity:</paragraph>
+    <paragraph index="453">S1⊆S2⇒f(S1)⊆f(S2),T1⊆T2⇒f-1(T1)⊆f-1(T2)</paragraph>
+    <paragraph index="454">Preservation:</paragraph>
+    <paragraph index="455">f(S1∪S2)=f(S1)∪f(S2)</paragraph>
+    <paragraph index="456">f(S1∩S2)⊆f(S1)∩f(S2)</paragraph>
+    <paragraph index="457">Equality holds for intersections when f is injective on S1∪S2.</paragraph>
+    <paragraph index="458">Power set functor idea: The mapping A↦P(A) and f↦f−1 behaves functorially: identities and composition are preserved</paragraph>
+    <paragraph index="459">(idA)-1=idP(A),(g∘f)-1=f-1∘g-1</paragraph>
+    <paragraph index="460">Worked examples</paragraph>
+    <paragraph index="461">Example 1: Enumerating a small power set</paragraph>
+    <paragraph index="462">Given: A={x,y,z}.</paragraph>
+    <paragraph index="463">Power set:</paragraph>
+    <paragraph index="464">P(A)={∅,{x},{y},{z},{x,y},{x,z},{y,z},{x,y,z}}</paragraph>
+    <paragraph index="465">Counts: ∣P(A)∣=23=8; one subset per binary pattern over {x,y,z}.</paragraph>
+    <paragraph index="466">Example 2: Levels and binomial coefficients</paragraph>
+    <paragraph index="467">Given: ∣A∣=5.</paragraph>
+    <paragraph index="468">Level sizes:</paragraph>
+    <paragraph index="469">∣{S⊆A∣∣S∣=k}∣=(5k),k=0,…,5</paragraph>
+    <paragraph index="470">Check: ∑k=05(5k)=25=32.</paragraph>
+    <paragraph index="471">Example 3: Complement inside the power set</paragraph>
+    <paragraph index="472">Given: A={1,2,3,4}, S={2,4}.</paragraph>
+    <paragraph index="473">Complement:</paragraph>
+    <paragraph index="474">Sc=A∖S={1,3}∈P(A)</paragraph>
+    <paragraph index="475">Properties: S∪Sc=A, S∩Sc=∅.</paragraph>
+    <paragraph index="476">Example 4: Function preimage behavior</paragraph>
+    <paragraph index="477">Given: f:{1,2,3}→{a,b} with f(1)=a,f(2)=a,f(3)=b.</paragraph>
+    <paragraph index="478">Compute: For T={a},</paragraph>
+    <paragraph index="479">f-1(T)={1,2}∈P({1,2,3})</paragraph>
+    <paragraph index="480">For T'={a,b},</paragraph>
+    <paragraph index="481">f-1(T')={1,2,3}</paragraph>
+    <paragraph index="482">Example 5: Cantor's diagonal idea (intuition)</paragraph>
+    <paragraph index="483">Claim: No surjection g:A→P(A).</paragraph>
+    <paragraph index="484">Sketch: Assuming subjectivity, define D={a∈A∣a∉g(a)}. Then D is a subset of A, hence equals g(d) for some d. Contradiction: d∈D ⟺ d∉g(d)=D.</paragraph>
+    <paragraph index="485">Practice problems</paragraph>
+    <paragraph index="486">Counting subsets:</paragraph>
+    <paragraph index="487">Prompt: If ∣A∣=7, how many subsets of size 3 does A have?</paragraph>
+    <paragraph index="488">Answer: (73)=35.</paragraph>
+    <paragraph index="489">Total power set size:</paragraph>
+    <paragraph index="490">Prompt: For B with ∣B∣=10, compute ∣P(B)∣.</paragraph>
+    <paragraph index="491">Answer: 210=1024.</paragraph>
+    <paragraph index="492">Bit-vector mapping:</paragraph>
+    <paragraph index="493">Prompt: Let A={a,b,c,d} and S={b,d}. Write v(S).</paragraph>
+    <paragraph index="494">Answer: With order (a,b,c,d), v(S)=(0,1,0,1).</paragraph>
+    <paragraph index="495">Lattice levels:</paragraph>
+    <paragraph index="496">Prompt: How many subsets in P(A) lie at level k=2 when ∣A∣=6?</paragraph>
+    <paragraph index="497">Answer: (62)=15.</paragraph>
+    <paragraph index="498">Function preimage:</paragraph>
+    <paragraph index="499">Prompt: If f:R→R, f(x)=x2, find f-1([1,4]).</paragraph>
+    <paragraph index="500">Answer:-2,-1∪1,2.</paragraph>
+    <paragraph index="501">5.Relations</paragraph>
+    <paragraph index="502">Relations formalize "is connected to" between elements of sets. They power algebra, order theory, combinatorics, logic, and computer science (graphs, databases). Viewing a relation as a set of ordered pairs unlocks algebraic operations, properties (like symmetry and transitivity), and matrix/graph representations.</paragraph>
+    <paragraph index="503">Basic definitions</paragraph>
+    <paragraph index="504">Binary relation on a set: A binary relation Ron a set A is any subset of A×A. We write (x,y)∈Ras x R y.</paragraph>
+    <paragraph index="505">Binary relation between sets: A relation R⊆A×B connects elements of A(the domain) to elements of B(the codomain).</paragraph>
+    <paragraph index="506">Image, domain, range:</paragraph>
+    <paragraph index="507">Dom(R)={a∈A∣∃b∈B, (a,b)∈R}</paragraph>
+    <paragraph index="508">Ran(R)={b∈B∣∃a∈A, (a,b)∈R}</paragraph>
+    <paragraph index="509">For X⊆A, the image under Ris R[X]={b∈B∣∃a∈X, (a,b)∈R}.</paragraph>
+    <paragraph index="510">Inverse relation:</paragraph>
+    <paragraph index="511">R-1={(y,x)∣(x,y)∈R}⊆B×A</paragraph>
+    <paragraph index="512">Restriction and extension:</paragraph>
+    <paragraph index="513">R∣X=R∩(X×B)for X⊆A.</paragraph>
+    <paragraph index="514">Extending Rto a superset A'⊇A: any R'⊆A'×Bwith R'∩(A×B)=R.</paragraph>
+    <paragraph index="515">Operations on relations</paragraph>
+    <paragraph index="516">Union and intersection:</paragraph>
+    <paragraph index="517">R∪S={(x,y)∣(x,y)∈R or (x,y)∈S},R∩S={(x,y)∣(x,y)∈R and (x,y)∈S}</paragraph>
+    <paragraph index="518">Set difference and complement (on A×B):</paragraph>
+    <paragraph index="519">R∖S={(x,y)∣(x,y)∈R, (x,y)∉S},Rc=(A×B)∖R</paragraph>
+    <paragraph index="520">Composition:</paragraph>
+    <paragraph index="521">S∘R={(x,z)∣∃y, (x,y)∈R∧(y,z)∈S}</paragraph>
+    <paragraph index="522">Composition is associative:</paragraph>
+    <paragraph index="523">T∘(S∘R)=(T∘S)∘R</paragraph>
+    <paragraph index="524">Powers of a relation on A:</paragraph>
+    <paragraph index="525">R1=R,Rn+1=Rn∘R,R0={(x,x)∣x∈A}=IdA</paragraph>
+    <paragraph index="526">Properties and classes of relations on a set</paragraph>
+    <paragraph index="527">Let R⊆A×A.</paragraph>
+    <paragraph index="528">Reflexive: ∀x∈A, (x,x)∈R.</paragraph>
+    <paragraph index="529">Irreflexive: ∀x∈A, (x,x)∉R.</paragraph>
+    <paragraph index="530">Symmetric: ∀x,y, (x,y)∈R⇒(y,x)∈R.</paragraph>
+    <paragraph index="531">Antisymmetric: ∀x,y, (x,y)∈R∧(y,x)∈R⇒x=y.</paragraph>
+    <paragraph index="532">Transitive: ∀x,y,z, (x,y)∈R∧(y,z)∈R⇒(x,z)∈R.</paragraph>
+    <paragraph index="533">Total (connected): ∀x≠y, (x,y)∈R∨(y,x)∈R.</paragraph>
+    <paragraph index="534">Equivalence relation: Reflexive, symmetric, transitive. It partitions Ainto equivalence classes:</paragraph>
+    <paragraph index="535">[x]R={y∈A∣x R y}</paragraph>
+    <paragraph index="536">The quotient set A/Ris the set of all classes.</paragraph>
+    <paragraph index="537">Partial order: Reflexive, antisymmetric, transitive. The poset (A,≤)can be visualized by a Hasse diagram (edges for covering relations, dropping transitive edges).</paragraph>
+    <paragraph index="538">Total order: A partial order that is total/connected.</paragraph>
+    <paragraph index="539">Closures: minimal super-relations enforcing a property</paragraph>
+    <paragraph index="540">Given R⊆A×A:</paragraph>
+    <paragraph index="541">Reflexive closure:</paragraph>
+    <paragraph index="542">Rref=R∪IdA,IdA={(x,x)∣x∈A}</paragraph>
+    <paragraph index="543">Symmetric closure:</paragraph>
+    <paragraph index="544">Rsym=R∪R-1</paragraph>
+    <paragraph index="545">Transitive closure (Warshall/Floyd-Warshall conceptually):</paragraph>
+    <paragraph index="546">R+=n=1∞Rn</paragraph>
+    <paragraph index="547">The reflexive-transitive closure is:</paragraph>
+    <paragraph index="548">R*=IdA∪R+</paragraph>
+    <paragraph index="549">Equivalence closure: Minimal equivalence relation containing Ris obtained by combining the three closures (reflexive, symmetric, transitive) iteratively until fixed point:</paragraph>
+    <paragraph index="550">Eq(R)=(Rref)sym+*</paragraph>
+    <paragraph index="551">where +*denotes transitive then reflexive closure; in practice, compute connected components in the undirected graph of Rsym.</paragraph>
+    <paragraph index="552">Representations: matrices and digraphs</paragraph>
+    <paragraph index="553">Assume A={a1,…,an}.</paragraph>
+    <paragraph index="554">Adjacency matrix MR:</paragraph>
+    <paragraph index="555">(MR)ij={1if (ai,aj)∈R,0otherwise.</paragraph>
+    <paragraph index="556">Reflexivity ↔ ones on the diagonal; symmetry ↔ MRequals its transpose; transitivity ↔ MRis covered by Boolean powers (see below).</paragraph>
+    <paragraph index="557">Boolean product (composition via matrices):</paragraph>
+    <paragraph index="558">(MS∘R)ij=k=1n ((MR)ik∧(MS)kj)</paragraph>
+    <paragraph index="559">Boolean power:</paragraph>
+    <paragraph index="560">MRm=(MR)[m]using Boolean multiplication</paragraph>
+    <paragraph index="561">Transitive closure matrix:</paragraph>
+    <paragraph index="562">MR*=I∨MR∨MR[2]∨⋯∨MR[n]</paragraph>
+    <paragraph index="563">Digraph GR: Vertices A, directed edges x→yiff (x,y)∈R.</paragraph>
+    <paragraph index="564">Symmetric relations ↔ undirected graphs.</paragraph>
+    <paragraph index="565">Equivalence classes ↔ connected components in the undirected view.</paragraph>
+    <paragraph index="566">Partial orders ↔ acyclic digraphs (DAGs); Hasse diagram removes transitive edges.</paragraph>
+    <paragraph index="567">Functions as special relations</paragraph>
+    <paragraph index="568">Uniqueness and total assignment distinguish functions from general relations.</paragraph>
+    <paragraph index="569">Injective, surjective, bijective: Using images and inverse images:</paragraph>
+    <paragraph index="570">Injective: a1≠a2⇒f(a1)≠f(a2).</paragraph>
+    <paragraph index="571">Surjective: Ran(F)=B.</paragraph>
+    <paragraph index="572">Bijective: both; inverse function f-1is a function.</paragraph>
+    <paragraph index="573">Equivalence from functions: The kernel under f,</paragraph>
+    <paragraph index="574">x∼y ⟺ f(x)=f(y),</paragraph>
+    <paragraph index="575">is an equivalence relation. Its classes are the fibers of f.</paragraph>
+    <paragraph index="576">Orders and lattices</paragraph>
+    <paragraph index="577">Chains and antichains in a poset (A,≤):</paragraph>
+    <paragraph index="578">Chain: a totally ordered subset.</paragraph>
+    <paragraph index="579">Antichain: no two distinct elements are comparable.</paragraph>
+    <paragraph index="580">Upper/lower bounds, supremum/infimum: For S⊆A, a lattice has binary meets and joins:</paragraph>
+    <paragraph index="581">x∧y=inf⁡{x,y},x∨y=sup⁡{x,y}</paragraph>
+    <paragraph index="582">Distributive lattices satisfy:</paragraph>
+    <paragraph index="583">x∧(y∨z)=(x∧y)∨(x∧z)</paragraph>
+    <paragraph index="584">Relational algebra (database perspective)</paragraph>
+    <paragraph index="585">Given relations R⊆A×B, S⊆B×C:</paragraph>
+    <paragraph index="586">Natural join (set-theoretic view): Produces triples consistent on B:</paragraph>
+    <paragraph index="587">R⋈S={(a,b,c)∣(a,b)∈R, (b,c)∈S}</paragraph>
+    <paragraph index="588">Projection to coordinates: πA,C(R⋈S)=S∘R.</paragraph>
+    <paragraph index="589">Selection, union, intersection: Mirror set operations above; underpin SQL semantics.</paragraph>
+    <paragraph index="590">Worked examples</paragraph>
+    <paragraph index="591">Example 1: Properties check</paragraph>
+    <paragraph index="592">Let A={1,2,3}and R={(1,1),(1,2),(2,1),(2,2),(3,3)}.</paragraph>
+    <paragraph index="593">Reflexive? Yes, all (x,x)present.</paragraph>
+    <paragraph index="594">Symmetric? Yes, since (1,2)and (2,1)both in R.</paragraph>
+    <paragraph index="595">Transitive? Check triples: (1,2)and (2,1)imply (1,1)(present); similarly other combinations hold. So Ris an equivalence rela</paragraph>
+    <paragraph index="596">Example 2: Composition via matrices</paragraph>
+    <paragraph index="597">Let A={a,b,c}. Define R={(a,b),(b,c)}, S={(b,a),(c,c)}.</paragraph>
+    <paragraph index="598">Matrices (ordering a,b,c):</paragraph>
+    <paragraph index="599">MR=(010001000),MS=(000100001).</paragraph>
+    <paragraph index="600">Boolean product:</paragraph>
+    <paragraph index="601">MS∘R=MR then MS ⇒ (100001000)</paragraph>
+    <paragraph index="602">So S∘R={(a,a),(b,c)}.</paragraph>
+    <paragraph index="603">Example 3: Transitive closure</paragraph>
+    <paragraph index="604">For R={(1,2),(2,3)}on {1,2,3},</paragraph>
+    <paragraph index="605">R2={(1,3)}, R3=∅.</paragraph>
+    <paragraph index="606">R+=R∪R2={(1,2),(2,3),(1,3)}.</paragraph>
+    <paragraph index="607">R*=Id∪R+={(1,1),(2,2),(3,3),(1,2),(2,3),(1,3)}.</paragraph>
+    <paragraph index="608">Example 4: Partial order verification</paragraph>
+    <paragraph index="609">Define ⪯on P({x,y,z})by set inclusion ⊆.</paragraph>
+    <paragraph index="610">Reflexive: S⊆S.</paragraph>
+    <paragraph index="611">Antisymmetric: S⊆Tand T⊆Simply S=T.</paragraph>
+    <paragraph index="612">Transitive: S⊆T⊆U⇒S⊆U. Hence (P({x,y,z}),⊆)is a poset; its Hasse diagram is the 3cube.</paragraph>
+    <paragraph index="613">Example 5: Equivalence from a function</paragraph>
+    <paragraph index="614">Let f:Z→Znbe reduction mod n.</paragraph>
+    <paragraph index="615">Kernel relation x∼y ⟺ f(x)=f(y)is "congruence mod n":</paragraph>
+    <paragraph index="616">Reflexive: x≡x(modn).</paragraph>
+    <paragraph index="617">Symmetric: x≡y⇒y≡x.</paragraph>
+    <paragraph index="618">Transitive: ≡y, y≡z⇒x≡z.</paragraph>
+    <paragraph index="619">Classes:</paragraph>
+    <paragraph index="620">[k]={k+mn∣m∈Z},Z/∼≅Zn.</paragraph>
+    <paragraph index="621">6. Types of Relations</paragraph>
+    <paragraph index="622">Relations are fundamental in mathematics, especially in set theory and discrete mathematics. A relation is essentially a rule that connects elements of one set with elements of another (or the same) set. When we study relations on a set, we classify them based on properties like reflexivity, symmetry, transitivity, etc.</paragraph>
+    <paragraph index="623">1. Reflexive Relation</paragraph>
+    <paragraph index="624">Definition: A relation Ron a set Ais reflexive if every element is related to itself.</paragraph>
+    <paragraph index="625">Formula:</paragraph>
+    <paragraph index="626">∀a∈A, (a,a)∈R</paragraph>
+    <paragraph index="627">Example: On A={1,2,3}, the relation R={(1,1),(2,2),(3,3)}is reflexive.</paragraph>
+    <paragraph index="628">2. Irreflexive Relation</paragraph>
+    <paragraph index="629">Definition: A relation Ris irreflexive if no element is related to itself.</paragraph>
+    <paragraph index="630">Formula:</paragraph>
+    <paragraph index="631">∀a∈A, (a,a)∉R</paragraph>
+    <paragraph index="632">Example: On A={1,2}, R={(1,2),(2,1)}is irreflexive.</paragraph>
+    <paragraph index="633">3. Symmetric Relation</paragraph>
+    <paragraph index="634">Definition: A relation Ris symmetric if whenever (a,b)∈R, then (b,a)∈R.</paragraph>
+    <paragraph index="635">Formula:</paragraph>
+    <paragraph index="636">∀a,b∈A, (a,b)∈R⇒(b,a)∈R</paragraph>
+    <paragraph index="637">Example: "is married to" is symmetric: if xis married to y, then yis married to x.</paragraph>
+    <paragraph index="638">4. Asymmetric Relation</paragraph>
+    <paragraph index="639">Definition: A relation Ris asymmetric if whenever (a,b)∈R, then (b,a)∉R.</paragraph>
+    <paragraph index="640">Formula:</paragraph>
+    <paragraph index="641">∀a,b∈A, (a,b)∈R⇒(b,a)∉R</paragraph>
+    <paragraph index="642">Example: "is parent of" is asymmetric: if xis parent of y, then ycannot be parent of x.</paragraph>
+    <paragraph index="643">5. Antisymmetric Relation</paragraph>
+    <paragraph index="644">Definition: A relation Ris antisymmetric if whenever (a,b)∈Rand (b,a)∈R, then a=b.</paragraph>
+    <paragraph index="645">Formula:</paragraph>
+    <paragraph index="646">∀a,b∈A, (a,b)∈R∧(b,a)∈R⇒a=b</paragraph>
+    <paragraph index="647">Example: "is subset of" is antisymmetric: if A⊆Band B⊆A, then A=B.</paragraph>
+    <paragraph index="648">6. Transitive Relation</paragraph>
+    <paragraph index="649">Definition: A relation Ris transitive if whenever (a,b)∈Rand (b,c)∈R, then (a,c)∈R.</paragraph>
+    <paragraph index="650">Formula:</paragraph>
+    <paragraph index="651">∀a,b,c∈A, (a,b)∈R∧(b,c)∈R⇒(a,c)∈R</paragraph>
+    <paragraph index="652">Example: "is ancestor of" is transitive: if xis ancestor of y, and yis ancestor of z, then xis ancestor of z.</paragraph>
+    <paragraph index="653">7. Equivalence Relation</paragraph>
+    <paragraph index="654">Definition: A relation Ris an equivalence relation if it is reflexive, symmetric, and transitive.</paragraph>
+    <paragraph index="655">Formula:</paragraph>
+    <paragraph index="656">R is equivalence ⟺ R is reflexive ∧R is symmetric ∧R is transitive</paragraph>
+    <paragraph index="657">Example: "congruence modulo n" on integers:</paragraph>
+    <paragraph index="658">a≡b(modn) ⟺ n∣(a-b)</paragraph>
+    <paragraph index="659">8. Partial Order Relation</paragraph>
+    <paragraph index="660">Definition: A relation Ris a partial order if it is reflexive, antisymmetric, and transitive.</paragraph>
+    <paragraph index="661">Formula:</paragraph>
+    <paragraph index="662">R is partial order ⟺ R is reflexive ∧R is antisymmetric ∧R is transitive</paragraph>
+    <paragraph index="663">Example: "is less than or equal to" (≤) on integers.</paragraph>
+    <paragraph index="664">9. Total Order Relation</paragraph>
+    <paragraph index="665">Definition: A partial order is called a total order if every pair of elements is comparable.</paragraph>
+    <paragraph index="666">Formula:</paragraph>
+    <paragraph index="667">∀a,b∈A, (a≤b)∨(b≤a)</paragraph>
+    <paragraph index="668">Example: Natural numbers with ≤form a total order.</paragraph>
+    <paragraph index="669">10. Empty Relation</paragraph>
+    <paragraph index="670">Definition: A relation Ris empty if R=∅.</paragraph>
+    <paragraph index="671">Formula:</paragraph>
+    <paragraph index="672">R=∅⊆A×A</paragraph>
+    <paragraph index="673">Example: On A={1,2}, the empty relation has no pairs.</paragraph>
+    <paragraph index="674">11. Universal Relation</paragraph>
+    <paragraph index="675">Definition: A relation Ris universal if R=A×A.</paragraph>
+    <paragraph index="676">Formula:</paragraph>
+    <paragraph index="677">R=A×A</paragraph>
+    <paragraph index="678">Example: On A={1,2}, R={(1,1),(1,2),(2,1),(2,2)}.</paragraph>
+    <paragraph index="679">7.Equivalence relations</paragraph>
+    <paragraph index="680">Equivalence relations formalize "sameness" on a set. They group elements into disjoint blocks called equivalence classes, producing a partition and a quotient set.</paragraph>
+    <paragraph index="681">Definitions and core properties</paragraph>
+    <paragraph index="682">Binary relation: On a set A, a relation R⊆A×Ais written x R ywhen (x,y)∈R.</paragraph>
+    <paragraph index="683">Equivalence relation: A relation Ron Ais an equivalence relation iff it is:</paragraph>
+    <paragraph index="684">Reflexive:</paragraph>
+    <paragraph index="685">∀x∈A, (x,x)∈R</paragraph>
+    <paragraph index="686">Symmetric:</paragraph>
+    <paragraph index="687">∀x,y∈A, (x,y)∈R⇒(y,x)∈R</paragraph>
+    <paragraph index="688">Transitive:</paragraph>
+    <paragraph index="689">∀x,y,z∈A, (x,y)∈R∧(y,z)∈R⇒(x,z)∈R</paragraph>
+    <paragraph index="690">Equivalence class of x:</paragraph>
+    <paragraph index="691">[x]R={ y∈A∣x R y }</paragraph>
+    <paragraph index="692">Quotient set:</paragraph>
+    <paragraph index="693">A/R={ [x]R∣x∈A }</paragraph>
+    <paragraph index="694">The elements are the classes; each element of Abelongs to exactly one class.</paragraph>
+    <paragraph index="695">Partitions and equivalence classes</paragraph>
+    <paragraph index="696">Partition definition: A family P={Pi}i∈Iof nonempty subsets of Asuch that:</paragraph>
+    <paragraph index="697">Cover:</paragraph>
+    <paragraph index="698">i∈IPi=A</paragraph>
+    <paragraph index="699">Pairwise disjoint:</paragraph>
+    <paragraph index="700">i≠j⇒Pi∩Pj=∅</paragraph>
+    <paragraph index="701">Equivalence ⇄ partition correspondence:</paragraph>
+    <paragraph index="702">From relation to classes: For an equivalence relation R, the set {[x]R∣x∈A}is a partition of A.</paragraph>
+    <paragraph index="703">From partition to relation: Given a partition P, define</paragraph>
+    <paragraph index="704">x RP y ⟺ ∃P∈P with x,y∈P</paragraph>
+    <paragraph index="705">Then RPis an equivalence relation whose classes are exactly the blocks P∈P.</paragraph>
+    <paragraph index="706">Class intersection property: For an equivalence relation R, either [x]R=[y]Ror [x]R∩[y]R=∅.</paragraph>
+    <paragraph index="707">Canonical examples and formulas</paragraph>
+    <paragraph index="708">Congruence modulo non Z:</paragraph>
+    <paragraph index="709">a≡b(modn) ⟺ n∣(a-b)</paragraph>
+    <paragraph index="710">This is reflexive, symmetric, transitive; classes are residue classes [0],[1],…,[n-1].</paragraph>
+    <paragraph index="711">Class formula:</paragraph>
+    <paragraph index="712">[k]={ k+mn∣m∈Z }</paragraph>
+    <paragraph index="713">Quotient set:</paragraph>
+    <paragraph index="714">Z/ ⁣≡ ≅ Zn</paragraph>
+    <paragraph index="715">Kernel of a function f:A→B: Define</paragraph>
+    <paragraph index="716">x∼fy ⟺ f(x)=f(y)</paragraph>
+    <paragraph index="717">Then ∼fis reflexive, symmetric, transitive; classes are fibers f-1(b).</paragraph>
+    <paragraph index="718">Surjection-quotient link: If fis surjective, A/ ⁣∼f ≅ Bvia [x]↦f(x).</paragraph>
+    <paragraph index="719">Equality of strings "up to reordering" (multiset equality): Two finite sequences are equivalent if they contain the same elements with the same multiplicities; classes are multisets.</paragraph>
+    <paragraph index="720">Graph connectivity (undirected): On vertices V, define u∼vif there is a path from uto v; classes are connected components.</paragraph>
+    <paragraph index="721">Constructing equivalence relations and closures</paragraph>
+    <paragraph index="722">Symmetric and transitive closure with reflexive base: Given any relation R, its smallest equivalence relation containing Rcan be built by:</paragraph>
+    <paragraph index="723">Reflexive closure:</paragraph>
+    <paragraph index="724">Rref=R∪{(x,x)∣x∈A}</paragraph>
+    <paragraph index="725">Symmetric closure:</paragraph>
+    <paragraph index="726">Rsym=Rref∪Rref-1</paragraph>
+    <paragraph index="727">Transitive closure:</paragraph>
+    <paragraph index="728">Req=(Rsym)*=IdA∪k≥1(Rsym)k</paragraph>
+    <paragraph index="729">yielding the minimal equivalence relation containing the original R.</paragraph>
+    <paragraph index="730">Path composition formula (on adjacency matrix MR):</paragraph>
+    <paragraph index="731">Boolean product:</paragraph>
+    <paragraph index="732">(MS∘R)ij=k((MR)ik∧(MS)kj)</paragraph>
+    <paragraph index="733">Transitive closure (finite A):</paragraph>
+    <paragraph index="734">MR*=I∨MR∨MR[2]∨⋯∨MR[n]</paragraph>
+    <paragraph index="735">Quotient sets, canonical surjection, and induced structure</paragraph>
+    <paragraph index="736">Canonical surjection:</paragraph>
+    <paragraph index="737">π:A→A/R,π(x)=[x]R</paragraph>
+    <paragraph index="738">This is surjective; its fibers are exactly the classes. For any map f:A→Bconstant on classes (i.e., xRy⇒f(x)=f(y)), there exists a unique g:A/R→Bsuch that:</paragraph>
+    <paragraph index="739">f=g∘π</paragraph>
+    <paragraph index="740">This is the universal property of the quotient.</paragraph>
+    <paragraph index="741">Operations descending to the quotient: If an operation ⋆on Ais compatible with R(congruent), i.e.,</paragraph>
+    <paragraph index="742">x1Rx2 ∧ y1Ry2 ⇒ x1⋆y1 R x2⋆y2,</paragraph>
+    <paragraph index="743">then ⋆induces a welldefined operation on A/Rvia:</paragraph>
+    <paragraph index="744">[x] ⋆ [y]:=[ x⋆y ]</paragraph>
+    <paragraph index="745">Counting classes (finite sets): If all classes have the same size m(regular partition) and ∣A∣=N, then:</paragraph>
+    <paragraph index="746">∣A/R∣=Nm</paragraph>
+    <paragraph index="747">In general,</paragraph>
+    <paragraph index="748">∣A∣=C∈A/R∣C∣</paragraph>
+    <paragraph index="749">by disjoint union of classes.</paragraph>
+    <paragraph index="750">Proof patterns and problem techniques</paragraph>
+    <paragraph index="751">Show a relation is equivalence: Prove the three properties directly from the definition. For functions, use equalities preserved by the mapping.</paragraph>
+    <paragraph index="752">Identify classes: Fix an element xand characterize [x]by algebraic or combinatorial invariants (e.g., residue modulo n, multiset content).</paragraph>
+    <paragraph index="753">Quotient mapping use: To define a function on classes, first define it on representatives and check welldefinedness:</paragraph>
+    <paragraph index="754">Welldefinedness criterion:</paragraph>
+    <paragraph index="755">xRx'⇒f(x)=f(x')</paragraph>
+    <paragraph index="756">ensures the same value for any representative of a class.</paragraph>
+    <paragraph index="757">Use transitive closure: When Ris given by generating relations (e.g., swaps in permutations), argue that any sequence of generators connects precisely the elements in a class.</paragraph>
+    <paragraph index="758">Worked examples</paragraph>
+    <paragraph index="759">Example 1: Congruence classes modulo 6Label: On Z, a≡b(mod6)iff 6∣(a-b).</paragraph>
+    <paragraph index="760">Classes: [0],[1],[2],[3],[4],[5].</paragraph>
+    <paragraph index="761">Addition descends:</paragraph>
+    <paragraph index="762">[a]+[b]:=[a+b],[a][b]:=[ab]</paragraph>
+    <paragraph index="763">These are welldefined because divisibility is preserved under +and ×.</paragraph>
+    <paragraph index="764">Example 2: Kernel of a map and quotient Label: Let f:R2→Rbe f(x,y)=x+y. Define x∼y ⟺ f(x)=f(y).</paragraph>
+    <paragraph index="765">Classes: all pairs with the same sum; each class is a line x+y=c.</paragraph>
+    <paragraph index="766">Quotient: R2/ ⁣∼ ≅Rvia [(x,y)]↦x+y.</paragraph>
+    <paragraph index="767">Example 3: Equivalence from graph connectivity Label: In an undirected graph G=(V,E), define u∼vif connected by a path.</paragraph>
+    <paragraph index="768">Properties: Reflexive (zerolength path), symmetric (reverse path), transitive (concatenate paths).</paragraph>
+    <paragraph index="769">Classes: connected components; quotient partitions Vby components.</paragraph>
+    <paragraph index="770">Example 4: Strings up to permutation Label: Two lengthn strings over alphabet Σare equivalent if they have identical letter counts.</paragraph>
+    <paragraph index="771">Classes: determined by the vector of counts (cσ)σ∈Σ with ∑cσ=n.</paragraph>
+    <paragraph index="772">Counting classes (fixed n): number of classes equals the number of weak compositions of ninto ∣Σ∣parts:</paragraph>
+    <paragraph index="773">(n+∣Σ∣-1∣Σ∣-1)</paragraph>
+    <paragraph index="774">8.Functions</paragraph>
+    <paragraph index="775">Functions formalize "input → output" rules: every input in a domain is assigned exactly one output in a codomain. They power algebra, calculus, optimization, and modeling across science and engineering..</paragraph>
+    <paragraph index="776">Core definitions and notation</paragraph>
+    <paragraph index="777">Mapping: A function ffrom a set Ato a set Bis a rule assigning each x∈Aexactly one value f(x)∈B. We write f:A→B, and graphically use (x,f(x))pairs. A function may be described by a formula, table, graph, or algorithm; uniqueness of output is the key criterion.</paragraph>
+    <paragraph index="778">Domain, codomain, range:</paragraph>
+    <paragraph index="779">Domain: the set of all admissible inputs A.</paragraph>
+    <paragraph index="780">Codomain: the set declared for outputs B.</paragraph>
+    <paragraph index="781">Range/image: Im(f)={f(x):x∈A}⊆B.</paragraph>
+    <paragraph index="782">Well-definedness: If a rule depends on representation of inputs (e.g., fractions), it must give the same output for equal inputs to be a valid function.</paragraph>
+    <paragraph index="783">Representation and operations on functions</paragraph>
+    <paragraph index="784">Functional form and evaluation: For a real function, y=f(x). Example: f(x)=2xmaps R→Rby doubling. Composition chains rules: g∘f(x)=g(f(x)).</paragraph>
+    <paragraph index="785">Algebra of functions (pointwise on common domain D):</paragraph>
+    <paragraph index="786">Sum: (f+g)(x)=f(x)+g(x)</paragraph>
+    <paragraph index="787">Difference: (f-g)(x)=f(x)-g(x)</paragraph>
+    <paragraph index="788">Product: (fg)(x)=f(x)g(x)</paragraph>
+    <paragraph index="789">Quotient: (f/g)(x)=f(x)g(x)where g(x)≠0</paragraph>
+    <paragraph index="790">Composition properties:</paragraph>
+    <paragraph index="791">Associative: h∘(g∘f)=(h∘g)∘f</paragraph>
+    <paragraph index="792">Generally non-commutative: f∘g≠g∘funless special structure holds.</paragraph>
+    <paragraph index="793">Inverse function: If f:A→Bis bijective, its inverse f-1:B→Asatisfies</paragraph>
+    <paragraph index="794">f-1(f(x))=x,f(f-1(y))=y.</paragraph>
+    <paragraph index="795">Many elementary texts present functions as rules f:A→Bwith operations and composition as above; these conventions are standard.</paragraph>
+    <paragraph index="796">Structural properties: injective, surjective, bijective</paragraph>
+    <paragraph index="797">Injective (one-to-one): Distinct inputs yield distinct outputs.</paragraph>
+    <paragraph index="798">f(x1)=f(x2) ⇒ x1=x2.</paragraph>
+    <paragraph index="799">Surjective (onto): Every element of Bis hit by some input.</paragraph>
+    <paragraph index="800">∀y∈B, ∃x∈A: f(x)=y.</paragraph>
+    <paragraph index="801">Bijective: Both injective and surjective; admits an inverse.</paragraph>
+    <paragraph index="802">Monotonicity (real functions): Strictly increasing if x1&lt;x2⇒f(x1)&lt;f(x2); strictly decreasing similarly. Strict monotonicity implies injectivity on intervals.</paragraph>
+    <paragraph index="803">Graphs, domain restrictions, and piecewise definitions</paragraph>
+    <paragraph index="804">Graph: {(x,f(x)):x∈A}in the plane for real-valued f.</paragraph>
+    <paragraph index="805">Domain constraints: Algebraic rules impose:</paragraph>
+    <paragraph index="806">Polynomials: domain R.</paragraph>
+    <paragraph index="807">Rational: exclude zeros of denominator.</paragraph>
+    <paragraph index="808">Radicals: require nonnegative radicands for even roots.</paragraph>
+    <paragraph index="809">Logarithms: x&gt;0for lnx.</paragraph>
+    <paragraph index="810">Piecewise functions: Defined by cases; continuity hinges on agreement at boundaries.</paragraph>
+    <paragraph index="811">Continuity, limits, and differentiability (real analysis view)</paragraph>
+    <paragraph index="812">Limit at a point a: lim⁡x→af(x)=Lmeans</paragraph>
+    <paragraph index="813">∀ε&gt;0, ∃δ&gt;0: ∣x-a∣&lt;δ⇒∣f(x)-L∣&lt;ε.</paragraph>
+    <paragraph index="814">Continuity at a: fis continuous if lim⁡x→af(x)=f(a).</paragraph>
+    <paragraph index="815">Derivative (rate of change):</paragraph>
+    <paragraph index="816">f'(x)=lim⁡h→0f(x+h)-f(x)h.</paragraph>
+    <paragraph index="817">Chain rule for composition:</paragraph>
+    <paragraph index="818">(g∘f)'(x)=g'(f(x))⋅f'(x).</paragraph>
+    <paragraph index="819">Inverse function derivative (when fis invertible and differentiable):</paragraph>
+    <paragraph index="820">(f-1)'(y)=1f'(x)with y=f(x).</paragraph>
+    <paragraph index="821">Common function classes and canonical formulas</paragraph>
+    <paragraph index="822">Polynomials: p(x)=k=0nakxk. Continuous and differentiable everywhere; degree ndominates end behavior.</paragraph>
+    <paragraph index="823">Rational functions: r(x)=p(x)q(x)with poles at q(x)=0.</paragraph>
+    <paragraph index="824">Exponentials and logs: ax=exln⁡a, ln⁡(x)inverse of ex. Derivatives: ddxex=ex, ddxln⁡x=1x.</paragraph>
+    <paragraph index="825">Trigonometric: sin⁡x,cos⁡x; identities:</paragraph>
+    <paragraph index="826">sin⁡2x+cos⁡2x=1,sin⁡(x+y)=sin⁡xcos⁡y+cos⁡xsin⁡y.</paragraph>
+    <paragraph index="827">Absolute value: ∣x∣={x,x≥0-x,x&lt;0; Lipschitz continuous with constant 1.</paragraph>
+    <paragraph index="828">These exemplars and their domains/graphs are standard across educational references on functions.</paragraph>
+    <paragraph index="829">Transformations and function composition geometry</paragraph>
+    <paragraph index="830">Affine transform: g(x)=ax+bshifts and scales the graph.</paragraph>
+    <paragraph index="831">Horizontal/vertical scaling: f(kx)compresses/expands horizontally by factor k; kf(x)scales vertically.</paragraph>
+    <paragraph index="832">Even/odd symmetry: Even if f(-x)=f(x); odd if f(-x)=-f(x). Even functions are symmetric about the y-axis; odd about the origin.</paragraph>
+    <paragraph index="833">Inverses, images, and preimages (set-theoretic view)</paragraph>
+    <paragraph index="834">Image of a set S⊆A: f(S)={f(x):x∈S}.</paragraph>
+    <paragraph index="835">Preimage of T⊆B: f-1(T)={x∈A:f(x)∈T}.</paragraph>
+    <paragraph index="836">Composition on sets:</paragraph>
+    <paragraph index="837">(g∘f)(S)=g(f(S)),(g∘f)-1(T)=f-1(g-1(T)).</paragraph>
+    <paragraph index="838">Invertibility criterion (finite sets): If ∣A∣=∣B∣and fis injective, then it is bijective; similarly, surjective implies bijective.</paragraph>
+    <paragraph index="839">Function equations and growth rates</paragraph>
+    <paragraph index="840">Functional equations: Seek fsatisfying identities, e.g.,</paragraph>
+    <paragraph index="841">f(x+y)=f(x)f(y)⇒f(x)=ax under regularity conditions.</paragraph>
+    <paragraph index="842">Asymptotic growth: For x→∞,</paragraph>
+    <paragraph index="843">polynomials ≺ exponentials,ln⁡x≺xα,ex dominates.</paragraph>
+    <paragraph index="844">BigO notation: f(x)=O(g(x))if ∃C,x0: ∣f(x)∣≤C∣g(x)∣for x≥x0.</paragraph>
+    <paragraph index="845">Function spaces and norms (brief)</paragraph>
+    <paragraph index="846">Vector space structure: Continuous functions on [a,b]form a vector space under pointwise operations.</paragraph>
+    <paragraph index="847">Norms: Sup norm ∥f∥∞=sup⁡x∈[a,b]∣f(x)∣; Lpnorms ∥f∥p=(∫∣f∣p)1/p.</paragraph>
+    <paragraph index="848">Inner product (on L2):</paragraph>
+    <paragraph index="849">⟨f,g⟩=∫f(x)g(x) dx</paragraph>
+    <paragraph index="850">enables orthogonality and expansions (e.g., Fourier series).</paragraph>
+    <paragraph index="851">Worked examples</paragraph>
+    <paragraph index="852">Example 1: Injectivity test</paragraph>
+    <paragraph index="853">Problem: Is f(x)=x3-3xinjective on R?</paragraph>
+    <paragraph index="854">Insight: f'(x)=3x2-3. Changes sign (negative on (-1,1), positive outside), so fis not monotone on Rand fails injectivity globally. Restrict to [1,∞)or (-∞,-1]to get injectivity.</paragraph>
+    <paragraph index="855">Example 2: Inverse of an affine function</paragraph>
+    <paragraph index="856">Given f(x)=3x-7on R, bijective. Solve y=3x-7⇒x=y+73.</paragraph>
+    <paragraph index="857">So f-1(y)=y+73.</paragraph>
+    <paragraph index="858">Example 3: Composition and chain rule</paragraph>
+    <paragraph index="859">Let f(x)=x2+1, g(u)=ln⁡uwith domain u&gt;0. Then g∘f(x)=ln⁡(x2+1).</paragraph>
+    <paragraph index="860">Derivative: (g∘f)'(x)=1x2+1⋅2x=2xx2+1.</paragraph>
+    <paragraph index="861">Example 4: Range via monotonicity</paragraph>
+    <paragraph index="862">f(x)=ex-e-x=2sinh⁡x. Strictly increasing; lim⁡x→-∞f=-∞, lim⁡x→∞f=∞. So range is R.</paragraph>
+    <paragraph index="863">Example 5: Preimage of an interval</paragraph>
+    <paragraph index="864">For f(x)=x2, find f-1([1,4])={x:x2∈[1,4]}=[-2,-1]∪[1,2].</paragraph>
+    <paragraph index="865">9.One-to-One Functions</paragraph>
+    <paragraph index="866">What is a One-to-One Function?</paragraph>
+    <paragraph index="867">A one-to-one function (also called an injective function) is a mathematical mapping where each element in the domain corresponds to exactly one distinct element in the codomain, and crucially, no two different domain elements map to the same codomain element.</paragraph>
+    <paragraph index="868">Formal Mathematical Definition:</paragraph>
+    <paragraph index="869">A function f: A → B is said to be one-to-one (injective) if and only if:</paragraph>
+    <paragraph index="870">For all x₁, x₂ ∈ A: If f(x₁) = f(x₂), then x₁ = x₂</paragraph>
+    <paragraph index="871">Equivalent Statement:</paragraph>
+    <paragraph index="872">For all x₁, x₂ ∈ A: If x₁ ≠ x₂, then f(x₁) ≠ f(x₂)</paragraph>
+    <paragraph index="873">This means that distinct inputs always produce distinct outputs-there is no "collision" where two different input values produce the same output value.</paragraph>
+    <paragraph index="874">Intuitive Understanding</paragraph>
+    <paragraph index="875">Imagine a one-to-one function as a perfect matchmaking system. If we have a set of students (domain) and a set of scholarship awards (codomain), a one-to-one function ensures that:</paragraph>
+    <paragraph index="876">Each student receives at most one award</paragraph>
+    <paragraph index="877">No two students receive the same award</paragraph>
+    <paragraph index="878">Domain and Codomain Distinction</paragraph>
+    <paragraph index="879">Domain: The set of all possible input values (x-values)</paragraph>
+    <paragraph index="880">Codomain: The set of all possible output values (the "target" set)</paragraph>
+    <paragraph index="881">Range: The set of all actual outputs (subset of codomain)</paragraph>
+    <paragraph index="882">For a function to be one-to-one, the codomain must have at least as many elements as the domain.</paragraph>
+    <paragraph index="883">2. Methods for Identifying One-to-One Functions</paragraph>
+    <paragraph index="884">Method 1: Using the Definition (Algebraic Verification)</paragraph>
+    <paragraph index="885">To prove a function f: A → B is one-to-one:</paragraph>
+    <paragraph index="886">Step 1: Assume f(x₁) = f(x₂) Step 2: Manipulate the equation algebraically Step 3: Show that x₁ = x₂</paragraph>
+    <paragraph index="887">Example 1: Verify f(x) = 3x + 7 is one-to-one (where f: ℝ → ℝ)</paragraph>
+    <paragraph index="888">Assume f(x₁) = f(x₂) ⟹ 3x₁ + 7 = 3x₂ + 7 ⟹ 3x₁ = 3x₂ ⟹ x₁ = x₂</paragraph>
+    <paragraph index="889">Therefore, f is one-to-one.</paragraph>
+    <paragraph index="890">Method 2: Horizontal Line Test (Graphical Method)</paragraph>
+    <paragraph index="891">A function is one-to-one if and only if every horizontal line intersects the graph at most once.</paragraph>
+    <paragraph index="892">Why does this work? A horizontal line at height y = k represents all inputs that produce output k. If the line intersects the graph at two or more points, it means multiple distinct x-values produce the same y-value, violating the one-to-one condition.</paragraph>
+    <paragraph index="893">Application:</paragraph>
+    <paragraph index="894">Linear functions with non-zero slope: Always one-to-one</paragraph>
+    <paragraph index="895">Quadratic functions (parabolas): NOT one-to-one</paragraph>
+    <paragraph index="896">Cubic functions: Usually one-to-one</paragraph>
+    <paragraph index="897">Absolute value functions: NOT one-to-one</paragraph>
+    <paragraph index="898">Exponential functions: Always one-to-one</paragraph>
+    <paragraph index="899">Logarithmic functions: Always one-to-one</paragraph>
+    <paragraph index="900">Method 3: Derivative Test (Calculus Approach)</paragraph>
+    <paragraph index="901">For differentiable functions on an interval:</paragraph>
+    <paragraph index="902">If f'(x) &gt; 0 for all x in the domain (strictly increasing), then f is one-to-one.</paragraph>
+    <paragraph index="903">If f'(x) &lt; 0 for all x in the domain (strictly decreasing), then f is one-to-one.</paragraph>
+    <paragraph index="904">If f'(x) changes sign (has local maxima or minima), then f is NOT one-to-one.</paragraph>
+    <paragraph index="905">Example: For f(x) = 2x + 5</paragraph>
+    <paragraph index="906">f'(x) = 2 &gt; 0 for all x</paragraph>
+    <paragraph index="907">Therefore, f is strictly increasing and hence one-to-one</paragraph>
+    <paragraph index="908">Example: For f(x) = x² - 4x + 3</paragraph>
+    <paragraph index="909">f'(x) = 2x - 4</paragraph>
+    <paragraph index="910">f'(x) = 0 when x = 2</paragraph>
+    <paragraph index="911">f'(x) changes sign (negative for x &lt; 2, positive for x &gt; 2)</paragraph>
+    <paragraph index="912">Therefore, f is NOT one-to-one</paragraph>
+    <paragraph index="913">3. Comprehensive Examples</paragraph>
+    <paragraph index="914">Example Set A: Linear Functions</paragraph>
+    <paragraph index="915">Problem 1: Is f(x) = -5x + 12 one-to-one? (f: ℝ → ℝ)</paragraph>
+    <paragraph index="916">Solution: Using the definition: Assume f(x₁) = f(x₂) ⟹ -5x₁ + 12 = -5x₂ + 12 ⟹ -5x₁ = -5x₂ ⟹ x₁ = x₂</paragraph>
+    <paragraph index="917">Conclusion: YES, f is one-to-one because all linear functions with non-zero slope are one-to-one.</paragraph>
+    <paragraph index="918">Example Set B: Polynomial Functions</paragraph>
+    <paragraph index="919">Problem 2: Determine if f(x) = x³ - 3x + 2 is one-to-one. (f: ℝ → ℝ)</paragraph>
+    <paragraph index="920">Solution: Using the derivative test: f'(x) = 3x² - 3 = 3(x² - 1) = 3(x - 1)(x + 1)</paragraph>
+    <paragraph index="921">Critical points: x = -1 and x = 1</paragraph>
+    <paragraph index="922">Sign analysis:</paragraph>
+    <paragraph index="923">For x &lt; -1: f'(x) &gt; 0 (increasing)</paragraph>
+    <paragraph index="924">For -1 &lt; x &lt; 1: f'(x) &lt; 0 (decreasing)</paragraph>
+    <paragraph index="925">For x &gt; 1: f'(x) &gt; 0 (increasing)</paragraph>
+    <paragraph index="926">Conclusion: NO, f is NOT one-to-one because f'(x) changes sign (the function has a local maximum at x = -1 and local minimum at x = 1).</paragraph>
+    <paragraph index="927">Example Set C: Rational Functions</paragraph>
+    <paragraph index="928">Problem 3: Is f(x) = (2x + 3)/(x - 1) one-to-one? (f: ℝ{1} → ℝ)</paragraph>
+    <paragraph index="929">Solution: Assume f(x₁) = f(x₂): (2x₁ + 3)/(x₁ - 1) = (2x₂ + 3)/(x₂ - 1)</paragraph>
+    <paragraph index="930">Cross-multiply: (2x₁ + 3)(x₂ - 1) = (2x₂ + 3)(x₁ - 1)</paragraph>
+    <paragraph index="931">Expand: 2x₁x₂ - 2x₁ + 3x₂ - 3 = 2x₁x₂ - 2x₂ + 3x₁ - 3</paragraph>
+    <paragraph index="932">Simplify: -2x₁ + 3x₂ = -2x₂ + 3x₁ 5x₂ = 5x₁ x₁ = x₂</paragraph>
+    <paragraph index="933">Conclusion: YES, f is one-to-one.</paragraph>
+    <paragraph index="934">Example Set D: Exponential and Logarithmic Functions</paragraph>
+    <paragraph index="935">Problem 4: Is f(x) = 3^(2x) one-to-one? (f: ℝ → ℝ⁺)</paragraph>
+    <paragraph index="936">Solution: Assume f(x₁) = f(x₂): 3^(2x₁) = 3^(2x₂)</paragraph>
+    <paragraph index="937">Taking logarithms: 2x₁ log(3) = 2x₂ log(3) 2x₁ = 2x₂ x₁ = x₂</paragraph>
+    <paragraph index="938">Conclusion: YES, f is one-to-one because exponential functions are strictly monotonic.</paragraph>
+    <paragraph index="939">Problem 5: Is f(x) = log₂(x + 5) one-to-one? (f: (-5, ∞) → ℝ)</paragraph>
+    <paragraph index="940">Solution: Logarithmic functions are strictly increasing on their domain, so f'(x) = 1/((x+5)ln(2)) &gt; 0 for all x &gt; -5.</paragraph>
+    <paragraph index="941">Conclusion: YES, f is one-to-one.</paragraph>
+    <paragraph index="942">Example Set E: Composite Functions</paragraph>
+    <paragraph index="943">Problem 6: If f(x) = x³ and g(x) = 2x + 1, is h(x) = (f ∘ g)(x) = (2x + 1)³ one-to-one?</paragraph>
+    <paragraph index="944">Solution: Since both f and g are one-to-one functions, their composition is also one-to-one.</paragraph>
+    <paragraph index="945">Verification using derivative: h(x) = (2x + 1)³ h'(x) = 3(2x + 1)² · 2 = 6(2x + 1)² ≥ 0 for all x</paragraph>
+    <paragraph index="946">Since (2x + 1)² ≥ 0, and h'(x) = 0 only when 2x + 1 = 0 (isolated point), the function is strictly increasing and hence one-to-one.</paragraph>
+    <paragraph index="947">Conclusion: YES, h is one-to-one.</paragraph>
+    <paragraph index="948">4. Key Properties of One-to-One Functions</paragraph>
+    <paragraph index="949">Property 1: Invertibility</paragraph>
+    <paragraph index="950">A function f: A → B is invertible if and only if it is both one-to-one AND onto (bijective). If f is one-to-one, we can always create an inverse function f⁻¹ by restricting the codomain to the range of f.</paragraph>
+    <paragraph index="951">Example: f(x) = 2x + 3 (ℝ → ℝ) is one-to-one, so its inverse exists: f⁻¹(x) = (x - 3)/2</paragraph>
+    <paragraph index="952">Property 2: Composition Rule</paragraph>
+    <paragraph index="953">If f and g are both one-to-one, then (f ∘ g) is one-to-one</paragraph>
+    <paragraph index="954">If (g ∘ f) is one-to-one, then f must be one-to-one, but g may not be</paragraph>
+    <paragraph index="955">Proof Sketch: If f and g are injective and (f ∘ g)(x₁) = (f ∘ g)(x₂), then f(g(x₁)) = f(g(x₂)). Since f is injective, g(x₁) = g(x₂). Since g is injective, x₁ = x₂.</paragraph>
+    <paragraph index="956">Property 3: Restriction Property</paragraph>
+    <paragraph index="957">If f: A → B is one-to-one and S ⊆ A, then f|ₛ: S → B (the restriction of f to S) is also one-to-one.</paragraph>
+    <paragraph index="958">Example: f(x) = x² is not one-to-one on ℝ, but f|₍₀,∞₎: [0, ∞) → [0, ∞) is one-to-one.</paragraph>
+    <paragraph index="959">Property 4: Intersection Property</paragraph>
+    <paragraph index="960">If f: X → Y is one-to-one and A, B ⊆ X, then f(A ∩ B) = f(A) ∩ f(B)</paragraph>
+    <paragraph index="961">5. Counting One-to-One Functions (Combinatorial Approach)</paragraph>
+    <paragraph index="962">The Counting Formula</paragraph>
+    <paragraph index="963">If |A| = m and |B| = n (finite sets), the number of one-to-one functions from A to B is:</paragraph>
+    <paragraph index="964">N = n(n-1)(n-2)...(n-m+1) = n!/(n-m)! when m ≤ n</paragraph>
+    <paragraph index="965">N = 0 when m &gt; n (no one-to-one function exists)</paragraph>
+    <paragraph index="966">Why This Formula Works</paragraph>
+    <paragraph index="967">For the first element of A: n choices in B For the second element of A: (n-1) remaining choices For the third element of A: (n-2) remaining choices ... For the m-th element of A: (n-m+1) remaining choices</paragraph>
+    <paragraph index="968">Total = n × (n-1) × (n-2) × ... × (n-m+1)</paragraph>
+    <paragraph index="969">Example Problems</paragraph>
+    <paragraph index="970">Problem 7: Find the number of one-to-one functions from set A = {1, 2, 3} to set B = {a, b, c, d, e}</paragraph>
+    <paragraph index="971">Solution: |A| = 3, |B| = 5 Number of one-to-one functions = 5 × 4 × 3 = 60</paragraph>
+    <paragraph index="972">First element maps to one of 5 elements in B Second element maps to one of 4 remaining elements Third element maps to one of 3 remaining elements Total = 5 × 4 × 3 = 60</paragraph>
+    <paragraph index="973">Problem 8: How many one-to-one functions exist from A = {x, y, z, w} to B = {1, 2, 3}?</paragraph>
+    <paragraph index="974">Solution: |A| = 4, |B| = 3 Since 4 &gt; 3, no one-to-one function exists. Answer: 0</paragraph>
+    <paragraph index="975">6. Special Cases and Important Patterns</paragraph>
+    <paragraph index="976">Linear Functions: f(x) = mx + c</paragraph>
+    <paragraph index="977">Always one-to-one if m ≠ 0</paragraph>
+    <paragraph index="978">Not one-to-one if m = 0 (constant function)</paragraph>
+    <paragraph index="979">Polynomial Functions</paragraph>
+    <paragraph index="980">Odd-degree polynomials: Always one-to-one on ℝ</paragraph>
+    <paragraph index="981">Even-degree polynomials: Never one-to-one on ℝ (but can be restricted to [a, ∞) or (-∞, b] to make one-to-one)</paragraph>
+    <paragraph index="982">Trigonometric Functions</paragraph>
+    <paragraph index="983">sin(x) is NOT one-to-one on ℝ, but IS one-to-one on [-π/2, π/2]</paragraph>
+    <paragraph index="984">cos(x) is NOT one-to-one on ℝ, but IS one-to-one on [0, π]</paragraph>
+    <paragraph index="985">tan(x) is one-to-one on (-π/2, π/2)</paragraph>
+    <paragraph index="986">Exponential and Logarithmic Functions</paragraph>
+    <paragraph index="987">f(x) = aˣ (a &gt; 0, a ≠ 1) is always one-to-one</paragraph>
+    <paragraph index="988">f(x) = logₐ(x) is always one-to-one</paragraph>
+    <paragraph index="989">10.Into and Onto Functions</paragraph>
+    <paragraph index="990">Into and onto functions represent two fundamental classifications based on how domain elements map to codomain elements.</paragraph>
+    <paragraph index="991">An onto (surjective) function ensures every codomain element receives at least one mapping from the domain, while an into (non-surjective) function leaves at least one codomain element unmapped.</paragraph>
+    <paragraph index="992">Understanding that the same function can be classified as into or onto depending on the codomain definition is essential for mastering function problems.</paragraph>
+    <paragraph index="993">1. Foundational Definitions and Core Concepts</paragraph>
+    <paragraph index="994">Part A: Onto Function (Surjective Function)</paragraph>
+    <paragraph index="995">Definition: A function f: A → B is called onto (or surjective) if and only if every element in the codomain B has at least one preimage in the domain A.</paragraph>
+    <paragraph index="996">Mathematical Condition: ∀ b ∈ B, ∃ a ∈ A: f(a) = b</paragraph>
+    <paragraph index="997">Intuitive Meaning: Imagine the codomain B as a group of people and the domain A as a distribution center. An onto function ensures every person in B receives at least one package from the center. No person is left without a package.</paragraph>
+    <paragraph index="998">Key Defining Characteristic:</paragraph>
+    <paragraph index="999">Range = Codomain</paragraph>
+    <paragraph index="1000">This is the essential feature: the set of actual outputs equals the target set explicitly declared in the function notation f: A → B.</paragraph>
+    <paragraph index="1001">Part B: Into Function (Non-Surjective Function)</paragraph>
+    <paragraph index="1002">Definition: A function f: A → B is called into (or non-surjective) if at least one element in the codomain B has no preimage in the domain A.</paragraph>
+    <paragraph index="1003">Mathematical Condition: ∃ b ∈ B: ∀ a ∈ A, f(a) ≠ b</paragraph>
+    <paragraph index="1004">Intuitive Meaning: In the same distribution analogy, an into function means at least one person in B receives nothing from the center. Some codomain elements remain "untouched" by any domain element.</paragraph>
+    <paragraph index="1005">Key Defining Characteristic: Range ⊂ Codomain (proper subset)</paragraph>
+    <paragraph index="1006">The range is a strict subset of the codomain-there are elements in the codomain that are never produced as outputs.</paragraph>
+    <paragraph index="1007">Part C: The Critical Domain, Codomain, and Range Distinction</paragraph>
+    <paragraph index="1008">Part D: The Codomain Choice Determines Everything</paragraph>
+    <paragraph index="1009">Example: The Same Function, Different Classifications</paragraph>
+    <paragraph index="1010">Consider f(x) = x²</paragraph>
+    <paragraph index="1011">Scenario 1: When problem declares f: ℝ → ℝ</paragraph>
+    <paragraph index="1012">Range =</paragraph>
+    <paragraph index="1013">Scenario 2: When problem declares **f: ℝ →</paragraph>
+    <paragraph index="1014">Same function, different arrow notation → different classification!</paragraph>
+    <paragraph index="1015">2. Identifying Onto Functions: Three Systematic Methods</paragraph>
+    <paragraph index="1016">Method 1: Range vs Codomain Comparison (Most Reliable)</paragraph>
+    <paragraph index="1017">Procedure:</paragraph>
+    <paragraph index="1018">Identify the declared codomain B from f: A → B</paragraph>
+    <paragraph index="1019">Find the Range of f (all possible outputs)</paragraph>
+    <paragraph index="1020">Apply the decision rule:</paragraph>
+    <paragraph index="1021">If Range = Codomain → ONTO</paragraph>
+    <paragraph index="1022">If Range ⊂ Codomain (proper subset) → INTO</paragraph>
+    <paragraph index="1023">Worked Example 1: f: ℝ → ℝ, f(x) = sin(x)</paragraph>
+    <paragraph index="1024">Analysis:</paragraph>
+    <paragraph index="1025">Codomain: ℝ (all real numbers)</paragraph>
+    <paragraph index="1026">Range: [-1, 1] (sine is bounded)</paragraph>
+    <paragraph index="1027">Comparison: [-1, 1] is a proper subset of ℝ</paragraph>
+    <paragraph index="1028">Numbers like 2, 10, -100, π are in the codomain but never achieved</paragraph>
+    <paragraph index="1029">Classification: INTO</paragraph>
+    <paragraph index="1030">Method 2: Algebraic Verification (Step-by-Step Process)</paragraph>
+    <paragraph index="1031">Procedure:</paragraph>
+    <paragraph index="1032">Set y = f(x) where y is an arbitrary element of codomain B</paragraph>
+    <paragraph index="1033">Solve this equation for x in terms of y</paragraph>
+    <paragraph index="1034">Check if the solution x belongs to domain A</paragraph>
+    <paragraph index="1035">If solution exists for ALL y ∈ B → ONTO</paragraph>
+    <paragraph index="1036">If NO solution exists for some y ∈ B → INTO</paragraph>
+    <paragraph index="1037">Worked Example : f: (0, ∞) → ℝ, f(x) = ln(x)</paragraph>
+    <paragraph index="1038">Solution Process: Set y = ln(x) where y ∈ ℝ Solve for x: x = e^y</paragraph>
+    <paragraph index="1039">For ANY y ∈ ℝ (codomain):</paragraph>
+    <paragraph index="1040">x = e^y &gt; 0 for all y ∈ ℝ</paragraph>
+    <paragraph index="1041">So x ∈ (0, ∞) = domain</paragraph>
+    <paragraph index="1042">Every real y has a preimage in the domain.</paragraph>
+    <paragraph index="1043">Range = ℝ = Codomain</paragraph>
+    <paragraph index="1044">Classification: ONTO</paragraph>
+    <paragraph index="1045">Method 3: Horizontal Line Test (Graphical Method)</paragraph>
+    <paragraph index="1046">Principle: A function is onto if and only if every horizontal line y = k intersects the graph at least once.</paragraph>
+    <paragraph index="1047">Why This Works: Each horizontal line represents one possible output value. If a horizontal line doesn't intersect the graph, that output level is never achieved.</paragraph>
+    <paragraph index="1048">Worked Example 5: f(x) = x² analyzed graphically</paragraph>
+    <paragraph index="1049">Graph Analysis:</paragraph>
+    <paragraph index="1050">The parabola opens upward with vertex at origin</paragraph>
+    <paragraph index="1051">For y &lt; 0 (below x-axis): NO intersection occurs</paragraph>
+    <paragraph index="1052">For y ≥ 0: intersections occur</paragraph>
+    <paragraph index="1053">3. Essential Properties and Theorems</paragraph>
+    <paragraph index="1054">Property 1: Onto Functions Always Have Right Inverses</paragraph>
+    <paragraph index="1055">Theorem: A function f: A → B is onto if and only if there exists a right inverse.</paragraph>
+    <paragraph index="1056">Right Inverse Definition: A function g: B → A such that: f(g(b)) = b for all b ∈ B</paragraph>
+    <paragraph index="1057">Example: f: ℝ → ℝ, f(x) = 2x + 1 is onto. Right inverse: g(y) = (y - 1)/2 Verification: f(g(y)) = f((y-1)/2) = 2·(y-1)/2 + 1 = y - 1 + 1 = y</paragraph>
+    <paragraph index="1058">Contrapositive: If a function is into (not onto), it has NO right inverse.</paragraph>
+    <paragraph index="1059">Property 2: Composition of Onto Functions Remains Onto</paragraph>
+    <paragraph index="1060">Theorem: If f: A → B is onto AND g: B → C is onto, then (g ∘ f): A → C is onto.</paragraph>
+    <paragraph index="1061">Proof:</paragraph>
+    <paragraph index="1062">Take any c ∈ C</paragraph>
+    <paragraph index="1063">Since g is onto: ∃ b ∈ B such that g(b) = c</paragraph>
+    <paragraph index="1064">Since f is onto: ∃ a ∈ A such that f(a) = b</paragraph>
+    <paragraph index="1065">Therefore: (g ∘ f)(a) = g(f(a)) = g(b) = c</paragraph>
+    <paragraph index="1066">Thus every element of C has a preimage in A</paragraph>
+    <paragraph index="1067">Important Caveat: If EITHER f or g is into (not onto), we CANNOT guarantee (g ∘ f) is onto.</paragraph>
+    <paragraph index="1068">Property 3: Range-Codomain Equality Characterizes Onto</paragraph>
+    <paragraph index="1069">Theorem: A function f: A → B is onto if and only if Range(f) = B.</paragraph>
+    <paragraph index="1070">Equivalent Formulation: f is onto ⟺ for every y ∈ B, the equation f(x) = y has at least one solution x ∈ A.</paragraph>
+    <paragraph index="1071">Application Strategy: Always compare Range with the declared Codomain in the function definition.</paragraph>
+    <paragraph index="1072">Property 4: Bijection Requires Both Onto and One-to-One</paragraph>
+    <paragraph index="1073">Theorem: f: A → B is bijective ⟺ f is onto (surjective) AND one-to-one (injective)</paragraph>
+    <paragraph index="1074">Invertibility Requirements:</paragraph>
+    <paragraph index="1075">Onto alone: Has right inverse, but NOT uniquely invertible</paragraph>
+    <paragraph index="1076">One-to-one alone: Has left inverse, but NOT uniquely invertible</paragraph>
+    <paragraph index="1077">Both (Bijective): Has unique inverse f⁻¹</paragraph>
+    <paragraph index="1078">Example (Bijective): f: ℝ → ℝ, f(x) = 3x - 5</paragraph>
+    <paragraph index="1079">One-to-one? 3x₁ - 5 = 3x₂ - 5 ⟹ x₁ = x₂</paragraph>
+    <paragraph index="1080">Onto? For any y ∈ ℝ, solve y = 3x - 5 ⟹ x = (y+5)/3 ∈ ℝ</paragraph>
+    <paragraph index="1081">Bijective! Unique inverse: f⁻¹(y) = (y+5)/3</paragraph>
+    <paragraph index="1082">Example Set A: Polynomial and Rational Functions</paragraph>
+    <paragraph index="1083">Problem 1: Determine if f: ℝ → ℝ, f(x) = 5x - 3 is onto or into.</paragraph>
+    <paragraph index="1084">Algebraic Solution: Set y = 5x - 3 (where y ∈ ℝ) Solve: x = (y + 3)/5</paragraph>
+    <paragraph index="1085">For every y ∈ ℝ, x = (y + 3)/5 ∈ ℝ</paragraph>
+    <paragraph index="1086">Classification: ONTO (Also injective, so bijective)</paragraph>
+    <paragraph index="1087">Problem 2: Analyze f: ℝ → ℝ, f(x) = x⁴ + x² + 1</paragraph>
+    <paragraph index="1088">Range Analysis:</paragraph>
+    <paragraph index="1089">f(x) = x⁴ + x² + 1</paragraph>
+    <paragraph index="1090">Since x⁴ ≥ 0 and x² ≥ 0 for all x ∈ ℝ</paragraph>
+    <paragraph index="1091">f(x) ≥ 1 for all x ∈ ℝ</paragraph>
+    <paragraph index="1092">Minimum value: f(0) = 1</paragraph>
+    <paragraph index="1093">Range =</paragraph>
+    <paragraph index="1094">Example Set B: Trigonometric and Exponential Functions</paragraph>
+    <paragraph index="1095">Problem 4: Is f: [0, π/2] →, f(x) = sin(x) onto or into?​</paragraph>
+    <paragraph index="1096">Range Analysis:</paragraph>
+    <paragraph index="1097">For x ∈ [0, π/2]:</paragraph>
+    <paragraph index="1098">sin(0) = 0</paragraph>
+    <paragraph index="1099">sin(π/2) = 1</paragraph>
+    <paragraph index="1100">sin is strictly increasing on this interval</paragraph>
+    <paragraph index="1101">Range =​</paragraph>
+    <paragraph index="1102">Comparison: Range = Codomain​</paragraph>
+    <paragraph index="1103">Classification: ONTO</paragraph>
+    <paragraph index="1104">Problem 5: Is f: ℝ → (0, ∞), f(x) = 2^x onto or into?</paragraph>
+    <paragraph index="1105">Algebraic Solution: Set y = 2^x (where y ∈ (0, ∞)) Solve: x = log₂(y)</paragraph>
+    <paragraph index="1106">For every y ∈ (0, ∞), x = log₂(y) ∈ ℝ</paragraph>
+    <paragraph index="1107">Comparison: Range (0, ∞) = Codomain (0, ∞)</paragraph>
+    <paragraph index="1108">Classification: ONTO</paragraph>
+    <paragraph index="1109">Note: If codomain were ℝ instead of (0, ∞), this would be INTO because exponential never reaches ≤ 0.</paragraph>
+    <paragraph index="1110">5. Counting Onto Functions Using Inclusion-Exclusion</paragraph>
+    <paragraph index="1111">The Combinatorial Challenge</paragraph>
+    <paragraph index="1112">Unlike one-to-one functions, counting onto functions requires the inclusion-exclusion principle to avoid double-counting.</paragraph>
+    <paragraph index="1113">The Formula</paragraph>
+    <paragraph index="1114">For finite sets |A| = m and |B| = n, the number of onto functions from A to B is:</paragraph>
+    <paragraph index="1115">of Onto Functions = Σ(i=0 to n-1) (-1)^i · C(n,i) · (n-i)^m</paragraph>
+    <paragraph index="1116">Or equivalently: n^m - C(n,1)(n-1)^m + C(n,2)(n-2)^m - C(n,3)(n-3)^m + ... + (-1)^(n-1)C(n,n-1)(1)^m</paragraph>
+    <paragraph index="1117">Why This Formula Works</paragraph>
+    <paragraph index="1118">Logic: Total onto functions = (All functions) - (Functions that miss ≥ 1 codomain element)</paragraph>
+    <paragraph index="1119">Using inclusion-exclusion:</paragraph>
+    <paragraph index="1120">Total functions: n^m (each of m elements maps to one of n choices)</paragraph>
+    <paragraph index="1121">Subtract: Functions that miss at least one element = C(n,1)·(n-1)^m</paragraph>
+    <paragraph index="1122">Add back: Functions that miss at least two elements = C(n,2)·(n-2)^m (correcting double subtraction)</paragraph>
+    <paragraph index="1123">Continue alternating...</paragraph>
+    <paragraph index="1124">Problem Applications</paragraph>
+    <paragraph index="1125">Problem 1: Count onto functions from A = {1, 2, 3, 4} to B = {a, b, c}</paragraph>
+    <paragraph index="1126">Calculation: m = 4, n = 3</paragraph>
+    <paragraph index="1127">Number = 3^4 - C(3,1)·2^4 + C(3,2)·1^4 - C(3,3)·0^4</paragraph>
+    <paragraph index="1128">= 81 - 3·16 + 3·1 - 0 = 81 - 48 + 3 = 36</paragraph>
+    <paragraph index="1129">Problem 2: How many onto functions from {1, 2, 3} to {x, y}?</paragraph>
+    <paragraph index="1130">Calculation: m = 3, n = 2</paragraph>
+    <paragraph index="1131">Number = 2^3 - C(2,1)·1^3 = 8 - 2·1 = 6</paragraph>
+    <paragraph index="1132">11.The composition of functions</paragraph>
+    <paragraph index="1133">composition of functions is a fundamental operation where two functions combine to create a new function. When f: A → B and g: B → C, the composition g∘f produces a new function that maps from A to C, where the output of f becomes the input to g.</paragraph>
+    <paragraph index="1134">The critical insight is understanding the right-to-left order: g∘f means apply f first, then apply g to the result.</paragraph>
+    <paragraph index="1135">1. Foundational Concepts and Definitions</paragraph>
+    <paragraph index="1136">Definition of Function Composition</paragraph>
+    <paragraph index="1137">Formal Definition:</paragraph>
+    <paragraph index="1138">Let f: A → B and g: B → C be two functions. The composition of f and g, denoted by g∘f, is defined as:</paragraph>
+    <paragraph index="1139">(g∘f): A → C such that (g∘f)(x) = g(f(x)) for all x ∈ A</paragraph>
+    <paragraph index="1140">The circle symbol (∘) represents the composition operator. Importantly, it is NOT multiplication-we cannot replace it with a dot (·).</paragraph>
+    <paragraph index="1141">The Order: Right-to-Left Reading</paragraph>
+    <paragraph index="1142">This is the most critical concept: In the notation g∘f, read from right to left:</paragraph>
+    <paragraph index="1143">f is on the right → apply f first</paragraph>
+    <paragraph index="1144">g is on the left → apply g second</paragraph>
+    <paragraph index="1145">When Can We Compose?</paragraph>
+    <paragraph index="1146">Composition g∘f is only defined when:</paragraph>
+    <paragraph index="1147">The codomain of f is a subset of the domain of g</paragraph>
+    <paragraph index="1148">Mathematically: Range(f) ⊆ Domain(g)</paragraph>
+    <paragraph index="1149">Example of When Composition Fails:</paragraph>
+    <paragraph index="1150">f(x) = x², codomain =</paragraph>
+    <paragraph index="1151">Domain of Composite Functions</paragraph>
+    <paragraph index="1152">Theorem: The domain of (g∘f) is:</paragraph>
+    <paragraph index="1153">Domain(g∘f) = {x ∈ Domain(f) | f(x) ∈ Domain(g)}</paragraph>
+    <paragraph index="1154">This means x must satisfy both conditions simultaneously:</paragraph>
+    <paragraph index="1155">x must be in the domain of f</paragraph>
+    <paragraph index="1156">f(x) must be in the domain of g</paragraph>
+    <paragraph index="1157">Worked Example:</paragraph>
+    <paragraph index="1158">f(x) = √(x - 1), Domain(f)</paragraph>
+    <paragraph index="1159">2. Computing Composite Functions: The Systematic Process</paragraph>
+    <paragraph index="1160">Step-by-Step Evaluation Method</paragraph>
+    <paragraph index="1161">Given: f(x) and g(x), find (g∘f)(x)</paragraph>
+    <paragraph index="1162">Procedure:</paragraph>
+    <paragraph index="1163">Write: (g∘f)(x) = g(f(x))</paragraph>
+    <paragraph index="1164">Replace every x in g's formula with the entire expression f(x)</paragraph>
+    <paragraph index="1165">Simplify completely</paragraph>
+    <paragraph index="1166">Step-by-Step: How to Evaluate Composite Functions fog(x)</paragraph>
+    <paragraph index="1167">Worked Examples with Detailed Solutions</paragraph>
+    <paragraph index="1168">Example 1: Linear Composition</paragraph>
+    <paragraph index="1169">Given: f(x) = 2x - 3, g(x) = 5x + 1</paragraph>
+    <paragraph index="1170">Find: (g∘f)(x)</paragraph>
+    <paragraph index="1171">Solution: (g∘f)(x) = g(f(x)) = g(2x - 3)</paragraph>
+    <paragraph index="1172">Substitute (2x - 3) for x in g(x) = 5x + 1: = 5(2x - 3) + 1 = 10x - 15 + 1 = 10x - 14</paragraph>
+    <paragraph index="1173">Find: (f∘g)(x)</paragraph>
+    <paragraph index="1174">Solution: (f∘g)(x) = f(g(x)) = f(5x + 1)</paragraph>
+    <paragraph index="1175">Substitute (5x + 1) for x in f(x) = 2x - 3: = 2(5x + 1) - 3 = 10x + 2 - 3 = 10x - 1</paragraph>
+    <paragraph index="1176">Observation: (g∘f)(x) = 10x - 14 ≠ 10x - 1 = (f∘g)(x)</paragraph>
+    <paragraph index="1177">This clearly demonstrates composition is NOT commutative.</paragraph>
+    <paragraph index="1178">Example 2: Polynomial Composition</paragraph>
+    <paragraph index="1179">Given: f(x) = x² + 1, g(x) = x - 2</paragraph>
+    <paragraph index="1180">Find: (f∘g)(x)</paragraph>
+    <paragraph index="1181">Solution: (f∘g)(x) = f(g(x)) = f(x - 2) = (x - 2)² + 1 = x² - 4x + 4 + 1 = x² - 4x + 5</paragraph>
+    <paragraph index="1182">Find: (g∘f)(x)</paragraph>
+    <paragraph index="1183">Solution: (g∘f)(x) = g(f(x)) = g(x² + 1) = (x² + 1) - 2 = x² - 1</paragraph>
+    <paragraph index="1184">Again, different results: x² - 4x + 5 ≠ x² - 1</paragraph>
+    <paragraph index="1185">3. The Non-Commutativity Property: Why Order Matters</paragraph>
+    <paragraph index="1186">Fundamental Principle: In general, g∘f ≠ f∘g</paragraph>
+    <paragraph index="1187">This is one of the most important distinctions in composition of functions. The order is NOT interchangeable.</paragraph>
+    <paragraph index="1188">Non-Commutativity of Function Composition: fog(x) ≠ gof(x)</paragraph>
+    <paragraph index="1189">Why Composition Fails to Be Commutative</paragraph>
+    <paragraph index="1190">Mathematical Reasoning:</paragraph>
+    <paragraph index="1191">When we evaluate g∘f, we:</paragraph>
+    <paragraph index="1192">Apply f to an input</paragraph>
+    <paragraph index="1193">Apply g to the result of f</paragraph>
+    <paragraph index="1194">When we evaluate f∘g, we:</paragraph>
+    <paragraph index="1195">Apply g to the input</paragraph>
+    <paragraph index="1196">Apply f to the result of g</paragraph>
+    <paragraph index="1197">Since typically f and g perform different operations, the order produces different intermediate values, leading to different final results.</paragraph>
+    <paragraph index="1198">Rare Exception: When Composition IS Commutative</paragraph>
+    <paragraph index="1199">This occurs in special cases:</paragraph>
+    <paragraph index="1200">Case 1: Composition with Identity</paragraph>
+    <paragraph index="1201">f∘I = I∘f = f (always true)</paragraph>
+    <paragraph index="1202">Example: f(x) = 3x + 2, I(x) = x</paragraph>
+    <paragraph index="1203">(f∘I)(x) = f(x) = 3x + 2</paragraph>
+    <paragraph index="1204">(I∘f)(x) = f(x) = 3x + 2</paragraph>
+    <paragraph index="1205">Case 2: Inverse Function Pairs</paragraph>
+    <paragraph index="1206">f∘f⁻¹ = f⁻¹∘f = I (by definition of inverse)</paragraph>
+    <paragraph index="1207">Case 3: Special Function Relationships</paragraph>
+    <paragraph index="1208">When f(x) = ax and g(x) = bx (both linear through origin)</paragraph>
+    <paragraph index="1209">(f∘g)(x) = a(bx) = abx</paragraph>
+    <paragraph index="1210">(g∘f)(x) = b(ax) = abx</paragraph>
+    <paragraph index="1211">Both equal! (Rare case)</paragraph>
+    <paragraph index="1212">4. Key Properties of Composition</paragraph>
+    <paragraph index="1213">Key Properties of Function Composition</paragraph>
+    <paragraph index="1214">Property 1: Associativity</paragraph>
+    <paragraph index="1215">Theorem: Function composition is associative.</paragraph>
+    <paragraph index="1216">If f: A → B, g: B → C, h: C → D, then:</paragraph>
+    <paragraph index="1217">(h∘g)∘f = h∘(g∘f)</paragraph>
+    <paragraph index="1218">Significance: When composing three or more functions, grouping doesn't matter. The final result is the same regardless of how we parenthesize.</paragraph>
+    <paragraph index="1219">Proof Sketch: For any x ∈ A:</paragraph>
+    <paragraph index="1220">Left: (h∘g)∘f = (h∘g)(f(x)) = h(g(f(x)))</paragraph>
+    <paragraph index="1221">Right: h∘(g∘f) = h((g∘f)(x)) = h(g(f(x)))</paragraph>
+    <paragraph index="1222">Both equal</paragraph>
+    <paragraph index="1223">Example:</paragraph>
+    <paragraph index="1224">f(x) = x + 1</paragraph>
+    <paragraph index="1225">g(x) = 2x</paragraph>
+    <paragraph index="1226">h(x) = x²</paragraph>
+    <paragraph index="1227">Method 1: (h∘g)∘f = (h∘g)(f(x)) = (h∘g)(x+1) = h(2(x+1)) = h(2x+2) = (2x+2)² = 4x² + 8x + 4</paragraph>
+    <paragraph index="1228">Method 2: h∘(g∘f) = h((g∘f)(x)) = h(g(x+1)) = h(2(x+1)) = h(2x+2) = (2x+2)² = 4x² + 8x + 4</paragraph>
+    <paragraph index="1229">Both methods give 4x² + 8x + 4</paragraph>
+    <paragraph index="1230">Property 2: Identity Property</paragraph>
+    <paragraph index="1231">Theorem: For any function f: A → B with identity functions I_A: A → A and I_B: B → B:</paragraph>
+    <paragraph index="1232">f∘I_A = f and I_B∘f = f</paragraph>
+    <paragraph index="1233">Explanation: The identity function "does nothing"-it leaves the argument unchanged. Composing with identity doesn't change the original function.</paragraph>
+    <paragraph index="1234">Example: f(x) = 3x + 2, I(x) = x</paragraph>
+    <paragraph index="1235">(f∘I)(x) = f(I(x)) = f(x) = 3x + 2 = f(x) (I∘f)(x) = I(f(x)) = f(x) = 3x + 2 = f(x)</paragraph>
+    <paragraph index="1236">Property 3: Bijection Preservation</paragraph>
+    <paragraph index="1237">Theorem: If f: A → B and g: B → C are both bijections (one-to-one and onto), then g∘f: A → C is also a bijection.</paragraph>
+    <paragraph index="1238">Components of Proof:</paragraph>
+    <paragraph index="1239">(i) g∘f is one-to-one (injective):</paragraph>
+    <paragraph index="1240">Assume (g∘f)(x₁) = (g∘f)(x₂)</paragraph>
+    <paragraph index="1241">⟹ g(f(x₁)) = g(f(x₂))</paragraph>
+    <paragraph index="1242">Since g is injective: f(x₁) = f(x₂)</paragraph>
+    <paragraph index="1243">Since f is injective: x₁ = x₂</paragraph>
+    <paragraph index="1244">(ii) g∘f is onto (surjective):</paragraph>
+    <paragraph index="1245">Take any z ∈ C</paragraph>
+    <paragraph index="1246">Since g is surjective: ∃ y ∈ B such that g(y) = z</paragraph>
+    <paragraph index="1247">Since f is surjective: ∃ x ∈ A such that f(x) = y</paragraph>
+    <paragraph index="1248">Therefore: (g∘f)(x) = g(f(x)) = g(y) = z</paragraph>
+    <paragraph index="1249">Implication: The composition of two bijections is bijective, so it has a unique inverse.</paragraph>
+    <paragraph index="1250">Property 4: Inverse of Composition</paragraph>
+    <paragraph index="1251">Theorem: If g∘f is bijective (hence invertible), then:</paragraph>
+    <paragraph index="1252">(g∘f)⁻¹ = f⁻¹∘g⁻¹</paragraph>
+    <paragraph index="1253">Key Point: The order reverses! When taking the inverse of a composition, the functions swap positions.</paragraph>
+    <paragraph index="1254">Verification: = (g∘f)((f⁻¹∘g⁻¹)(x)) = (g∘f)(f⁻¹(g⁻¹(x))) = g(f(f⁻¹(g⁻¹(x)))) = g(g⁻¹(x)) = x</paragraph>
+    <paragraph index="1255">Example:</paragraph>
+    <paragraph index="1256">f(x) = 2x - 1 ⟹ f⁻¹(x) = (x+1)/2</paragraph>
+    <paragraph index="1257">g(x) = x + 3 ⟹ g⁻¹(x) = x - 3</paragraph>
+    <paragraph index="1258">(g∘f)(x) = g(2x-1) = (2x-1) + 3 = 2x + 2</paragraph>
+    <paragraph index="1259">(g∘f)⁻¹(x) = (x-2)/2</paragraph>
+    <paragraph index="1260">Using the theorem: (f⁻¹∘g⁻¹)(x) = f⁻¹(g⁻¹(x)) = f⁻¹(x-3) = ((x-3)+1)/2 = (x-2)/2</paragraph>
+    <paragraph index="1261">Property 5: Injectivity Preservation</paragraph>
+    <paragraph index="1262">Theorem: If f and g are both injective (one-to-one), then g∘f is injective.</paragraph>
+    <paragraph index="1263">Converse (Important): If g∘f is injective, then f must be injective, but g may not be.</paragraph>
+    <paragraph index="1264">Property 6: Surjectivity Preservation</paragraph>
+    <paragraph index="1265">Theorem: If f and g are both surjective (onto), then g∘f is surjective.</paragraph>
+    <paragraph index="1266">Converse (Important): If g∘f is surjective, then g must be surjective, but f may not be.</paragraph>
+    <paragraph index="1267">5. Multiple Composition: Three or More Functions</paragraph>
+    <paragraph index="1268">Evaluating Three-Function Compositions</paragraph>
+    <paragraph index="1269">When composing three functions, maintain the right-to-left evaluation order:</paragraph>
+    <paragraph index="1270">(f∘g∘h)(x) = f(g(h(x)))</paragraph>
+    <paragraph index="1271">Process:</paragraph>
+    <paragraph index="1272">Apply h first (rightmost)</paragraph>
+    <paragraph index="1273">Apply g to the result of h</paragraph>
+    <paragraph index="1274">Apply f to the result of g</paragraph>
+    <paragraph index="1275">Worked Example: Three-Function Composition</paragraph>
+    <paragraph index="1276">Given: f(x) = x + 2, g(x) = 3x, h(x) = x²</paragraph>
+    <paragraph index="1277">Find: (f∘g∘h)(x)</paragraph>
+    <paragraph index="1278">Solution - Method 1 (Right to Left): Start with h: h(x) = x² Apply g: g(x²) = 3x² Apply f: f(3x²) = 3x² + 2</paragraph>
+    <paragraph index="1279">Answer: (f∘g∘h)(x) = 3x² + 2</paragraph>
+    <paragraph index="1280">Solution - Method 2 (Direct Substitution): (f∘g∘h)(x) = f(g(h(x))) = f(g(x²)) = f(3x²) = 3x² + 2</paragraph>
+    <paragraph index="1281">Verification at x = 2:</paragraph>
+    <paragraph index="1282">h(2) = 4</paragraph>
+    <paragraph index="1283">g(4) = 12</paragraph>
+    <paragraph index="1284">f(12) = 14</paragraph>
+    <paragraph index="1285">Direct: 3(4) + 2 = 14</paragraph>
+    <paragraph index="1286">Four-Function Composition</paragraph>
+    <paragraph index="1287">Follow the same principle: (f∘g∘h∘k)(x) = f(g(h(k(x))))</paragraph>
+    <paragraph index="1288">Strategy: Always work from the innermost (rightmost) function outward.</paragraph>
+    <paragraph index="1289">Example : Composite Function Determination</paragraph>
+    <paragraph index="1290">Problem: If f(x) = x/(x-1) and g(x) = (2x+3)/(x+1), find (f∘g)(x).</paragraph>
+    <paragraph index="1291">Solution: (f∘g)(x) = f(g(x)) = f((2x+3)/(x+1))</paragraph>
+    <paragraph index="1292">Substitute (2x+3)/(x+1) into f's formula (where x is replaced by (2x+3)/(x+1)):</paragraph>
+    <paragraph index="1293">Numerator: (2x+3)/(x+1) Denominator: (2x+3)/(x+1) - 1 = [(2x+3) - (x+1)]/(x+1) = (x+2)/(x+1)</paragraph>
+    <paragraph index="1294">Therefore: (f∘g)(x) = [(2x+3)/(x+1)] / [(x+2)/(x+1)] = [(2x+3)/(x+1)] × [(x+1)/(x+2)] = (2x+3)/(x+2)</paragraph>
+    <paragraph index="1295">Answer: (2x+3)/(x+2)</paragraph>
+    <paragraph index="1296">Example : Inverse Composition</paragraph>
+    <paragraph index="1297">Problem: If f(x) = 3x - 2 and g(x) = x + 1, find (g∘f)⁻¹ and verify using (g∘f)⁻¹ = f⁻¹∘g⁻¹.</paragraph>
+    <paragraph index="1298">Solution:</paragraph>
+    <paragraph index="1299">Step 1: Find inverses</paragraph>
+    <paragraph index="1300">f(x) = 3x - 2 ⟹ y = 3x - 2 ⟹ x = (y+2)/3 ⟹ f⁻¹(x) = (x+2)/3</paragraph>
+    <paragraph index="1301">g(x) = x + 1 ⟹ y = x + 1 ⟹ x = y - 1 ⟹ g⁻¹(x) = x - 1</paragraph>
+    <paragraph index="1302">Step 2: Find (g∘f)⁻¹ directly</paragraph>
+    <paragraph index="1303">(g∘f)(x) = g(3x-2) = (3x-2) + 1 = 3x - 1</paragraph>
+    <paragraph index="1304">Let y = 3x - 1 ⟹ x = (y+1)/3</paragraph>
+    <paragraph index="1305">(g∘f)⁻¹(x) = (x+1)/3</paragraph>
+    <paragraph index="1306">Step 3: Verify using theorem: (g∘f)⁻¹ = f⁻¹∘g⁻¹ (f⁻¹∘g⁻¹)(x) = f⁻¹(g⁻¹(x)) = f⁻¹(x-1) = ((x-1)+2)/3 = (x+1)/3</paragraph>
+    <paragraph index="1307">Both methods give (x+1)/3, confirming the theorem</paragraph>
+  </full_content><images />
+  <full_text>1.SETS AND THEIR REPRESENTATION INTRODUCTION: A set is a well-defined collection of distinct objects (called elements) considered as a single entity. Sets form the foundational language of modern mathematics, letting us talk clearly about membership, size, structure, and relationships between collections. Core vocabulary and notation Element: If a belongs to a set A, write a∈A; if not, a∉A. Set equality: A=B if every element of A is in B and vice versa, i.e. A⊆B and B⊆A. Subset: A⊆B means every element of A lies in B. Proper subset is A⊂B with A≠B. Empty set: ∅ is the set with no elements. Universal set: U is the ambient set under discussion; complements are taken with respect to U. Cardinality: ∣A∣ is the number of elements of A (finite sets) or their "size" in a generalized sense (infinite sets). Representations of sets Roster (listing) form Definition: Explicitly lists elements, separated by commas, inside braces. A={1,2,3,5,8} Pros: Concrete and clear for finite sets or simple patterns. Cons: Impractical or ambiguous for large or infinite sets. Set-builder form Definition: Describes elements by a property (predicate). B={x∈Z∣x is even and 2≤x≤10} Predicate structure: Property must be well-defined so membership is decidable. Equivalence with roster: If the property produces finitely many values, you can list them. Interval notation (for subsets of R) Closed interval: [a,b]={x∈R∣a≤x≤b} Open interval: (a,b)={x∈R∣a&lt;x&lt;b} Half-open: [a,b)={x∈R∣a≤x&lt;b},(a,b]={x∈R∣a&lt;x≤b} Rays: (a,∞), [a,∞), (-∞,b), (-∞,b] Venn diagrams (conceptual representation) Definition: Regions in a plane showing sets and their overlaps inside a universal rectangle. Use: Visualize union, intersection, and complement; count elements via disjoint regions. Note: For precise work, pair with algebraic identities to avoid misinterpretation. Standard sets and examples Natural numbers: N= {1,2, 3… } or {0,1, 2, } by convention. Integers: Z= {…, −2, −1,0,1, 2 … }. Rational numbers: Q={pq∣p∈Z,q∈Z∖{0}}. Real numbers: R includes rationales and irrationals. Even integers: E={2k∣k∈Z}. Operations on sets Union and intersection Union: A∪B={x∣x∈A or x∈B} Intersection: A∩B={x∣x∈A and x∈B} Key laws: Commutative: A∪B=B∪A, A∩B=B∩A. Associative: (A∪B)∪C=A∪(B∪C); (A∩B)∩C=A∩(B∩C). Idempotent: A∪A=A; A∩A=A. Difference and complement Difference: A∖B={x∣x∈A and x∉B} Complement (relative to U): Ac=U∖A={x∈U∣x∉A} De Morgan's laws: (A∪B)c=Ac∩Bc,(A∩B)c=Ac∪Bc Symmetric difference Definition: A△B=(A∖B)∪(B∖A) Alternative form: A△B=(A∪B)∖(A∩B) Algebra of sets and identities Absorption: A∪(A∩B)=A,A∩(A∪B)=A Distributive: A∩(B∪C)=(A∩B)∪(A∩C) A∪(B∩C)=(A∪B)∩(A∪C) Double complement: (Ac)c=A Complementation with universal/empty: A∪U=U,A∩U=A,A∪∅=A,A∩∅=∅ Membership logic equivalences: Union: x∈A∪B ⟺ (x∈A)∨(x∈B). Intersection: x∈A∩B ⟺ (x∈A)∧(x∈B). Difference:x∈A∖B ⟺ x∈A∧x∉B. Counting with sets (cardinality formulas) Finite sets Union of two sets: ∣A∪B∣=∣A∣+∣B∣−∣A∩B∣ Union of three sets: ∣A∪B∪C∣=∣A∣+∣B∣+∣C∣−∣A∩B∣−∣A∩C∣−∣B∩C∣+∣A∩B∩C∣ Disjoint sets: If A∩B=∅, then ∣A∪B∣=∣A∣+∣B∣. Principle of inclusion-exclusion (PIE) General form for n sets: ∣⋃i=1nAi∣=∑i∣Ai∣-∑i&lt;j∣Ai∩Aj∣+∑i&lt;j&lt;k∣Ai∩Aj∩Ak∣-⋯+(-1)n+1∣⋂i=1nAi∣ Advanced structures related to sets Power set Definition: P(A) is the set of all subsets of A. Cardinality: ∣P(A)∣=2∣A∣ Example: A={1,2}⇒P(A)={∅,{1},{2},{1,2}} Cartesian product Definition: A×B={(a,b)∣a∈A, b∈B} Cardinality (finite): ∣A×B∣=∣A∣⋅∣B∣ Extension: An=A×A×⋯×A (n times). Relations and functions Relation: Any subset R⊆A×B. Function: A relation f⊆A×B with exactly one b for each a, i.e. ∀a∈A ∃! b∈B such that (a,b)∈f. Image and preimage: f(S)={f(s)∣s∈S},f-1(T)={a∈A∣f(a)∈T} Typical pitfalls and precision tips Well-defined Ness: Ensure predicates don't rely on subjective terms. "Small numbers" is not well-defined; "integers x with 1≤x≤10" is. Distinctness: Sets ignore multiplicity. {1,1,2}={1,2}. Order irrelevance: {a,b}={b,a}. Universe clarity: Always state U before taking complements. Worked examples Example 1: Roster vs set-builder Task: Express the set of squares from 1 to 100 in both forms. S={1,4,9,16,25,36,49,64,81,100} S={n2∣n∈Z, 1≤n≤10} Example 2: Interval and intersection Given: A=[0,5], B=(3,7). Compute: A∩B=(3,5],A∪B=[0,7) Reasoning: Intersection keeps points common to both; union spans the smallest interval covering both, respecting endpoints. Example 3: Inclusion-exclusion with counts Scenario: In a class of 50, ∣A∣=30 like math, ∣B∣=25 like physics, and ∣A∩B∣=15. Find ∣A∪B∣: ∣A∪B∣=30+25-15=40 Interpretation: 40 students like at least one of the two subjects. Example 4: Symmetric difference identity Prove: A△B=(A∪B)∖(A∩B). Sketch: If x lies in exactly one of A, B, it is in the union but not in the intersection, and vice versa by membership logic. Example 5: Power set size Given: A={a,b,c}. Compute: ∣P(A)∣=23=8. List: ∅, {a}, {b}, {c}, {a,b}, {a,c}, {b,c}, {a,b,c} Practice problems (with answers) Problem 1 Prompt: Let U=Z. Define A={x∈Z∣x is divisible by 3}, B={x∈Z∣x is divisible by 6}. Find A∖B. Answer: Integers divisible by 3 but not by 6, i.e. multiples of 3 with odd quotient: {3(2k+1)∣k∈Z}. Problem 2 Prompt: For A,B⊆U, prove A∩(B△C)=(A∩B)△(A∩C). Answer: Expand both sides using definitions and distributive laws: B△C=(B∖C)∪(C∖B) Intersect with A and distribute; regroup to obtain the RHS. Problem 3 Prompt: If ∣A∣=12, ∣B∣=9, and ∣A∪B∣=17, find ∣A∩B∣. Answer: ∣A∩B∣=∣A∣+∣B∣-∣A∪B∣=12+9-17=4 Problem 4 Prompt: Let A=[-2,3] and B=(-∞,1). Compute Ac and A∩B with respect to U=R. Answer: Ac=(-∞,-2)∪(3,∞). A∩B=[-2,1). Problem 5 Prompt: Show P(A∩B)⊆P(A)∩P(B) and give a condition when equality holds. Answer: Any subset of A∩B is simultaneously a subset of A and B; equality holds if every subset common to A and B is a subset of A∩B, which occurs precisely when A⊆B or B⊆A. Quick revision sheet Membership: x∈A, x∉A. Subset relations: A⊆B, A⊂B, A=B. Core operations: ∪, ∩, ∖, (⋅)c, △ Key laws: Commutative, associative, distributive, absorption, De Morgan. Counting: ∣A∪B∣=∣A∣+∣B∣-∣A∩B∣. Power set: ∣P(A)∣=2∣A∣. Cartesian product: ∣A×B∣=∣A∣⋅∣B∣. 2. UNION INTRODUCTION Union captures the idea of "combining everything from both sets." It is the fundamental way to merge collections without duplicating shared elements, forming the backbone of counting, probability, and logic. Definition and notation Formal definition: A∪B={x∣x∈A or x∈B} Membership rule: Or condition: An element belongs to A∪B if it satisfies at least one of the memberships x∈A or x∈B. Visual intuition: Venn diagram: The union is the entire region covered by both circles representing A and B, including overlap. Core properties of union Commutative law: A∪B=B∪A Reason: "x∈A or x∈B" is symmetric in A,B. Associative law: (A∪B)∪C=A∪(B∪C) Reason: Grouping does not change the set of elements satisfying at least one membership. Idempotence: A∪A=A Reason: Combining a set with itself adds nothing new. Identity elements: A∪∅=A,A∪U=U Reason: The empty set contributes no elements; the universal set contributes all. Absorption with intersection: A∪(A∩B)=A Reason: Everything in A∩B is already in A. Distributive pairings: A∪(B∩C)=(A∪B)∩(A∪C) Reason: Membership logic distributes "or" over "and." Monotonicity: If A⊆B, then A∪C⊆B∪C Reason: Replacing a set by a larger one cannot shrink the union. Constructing unions in common representations Roster form (finite sets) Mechanics: List distinct elements appearing in either set and remove duplicates. Example: {1,3,5}∪{3,4,5,6}={1,3,4,5,6} Set-builder form (predicate-based) Mechanics: Combine predicates using logical "or." Example: A={x∈Z∣x is even},B={x∈Z∣x≡1 (mod 3)} A∪B={x∈Z∣(x even)∨(x≡1 (mod 3))} Intervals on the real line Adjacent or overlapping intervals: Example: [1,4]∪(3,7)=[1,7) Separated intervals: Example: [1,2]∪[4,5]=[1,2]∪[4,5] Note: If there is a gap, the union remains a disjoint collection of intervals. Counting unions (cardinality) Finite sets Two-set formula: ∣A∪B∣=∣A∣+∣B∣−∣A∩B∣ Interpretation: Subtract overlap once to avoid double-counting. Disjoint case: If A∩B=∅, then ∣A∪B∣=∣A∣+∣B∣ Three-set formula: ∣A∪B∪C∣=∣A∣+∣B∣+∣C∣−∣A∩B∣−∣A∩C∣−∣B∩C∣+∣A∩B∩C∣ General inclusion-exclusion: For sets A1,,An, ∣⋃i=1nAi∣=∑i∣Ai∣-∑i&lt;j∣Ai∩Aj∣+∑i&lt;j&lt;k∣Ai∩Aj∩Ak∣-⋯+(-1)n+1∣⋂i=1nAi∣ Infinite sets No fixed numeric rule: ∣A∣ and ∣B∣ may be infinite; union's cardinality depends on structure. Example: N∪{0}=N(under the convention N={1,2,… }) Example: Q∪R=R Algebra with union and complements De Morgan's law: (A∪B)c=Ac∩Bc Meaning: An element fails to be in the union iff it fails to be in both sets. Symmetric difference link: A△B=(A∪B)∖(A∩B) Meaning: Elements in exactly one of the sets are the union minus the overlap. Difference decomposition: A∖B=A∩Bc,B∖A=B∩Ac Union of differences: (A∖B)∪(B∖A)=A△B Problem-driven examples Worked example 1: Mixed numeric predicates Setup: A={x∈Z∣x is a multiple of 4},B={x∈Z∣x≡1 (mod 4)} Union in builder form: A∪B={x∈Z∣(x≡0 (mod 4))∨(x≡1 (mod 4))} Observation: Every integer is congruent to 0,1,2, or 3 mod 4; this union captures half the residue classes. Worked example 2: Intervals and endpoints Setup: A=(2,6],B=[6,9) Union: A∪B=(2,9) Reasoning: The shared endpoint 6 is included (right-closed in A, left-closed in B), bridging the intervals. Worked example 3: Counting students with inclusion-exclusion Data: ∣A∣=28 like biology, ∣B∣=25 like chemistry, ∣A∩B∣=13. Union count: ∣A∪B∣=28+25-13=40 Interpretation: 40 students like at least one of the subjects. Worked example 4: Union of function domains Setup: Define f(x)=1x-2 on R∖{2}, g(x)=x-1 on [1,∞). Combined domain for h(x)=f(x)+g(x): dom⁡(h)=(R∖{2})∩[1,∞)=[1,∞)∖{2} But union context: If you consider all x where either f or g is defined, dom⁡(f)∪dom⁡(g)=(R∖{2})∪[1,∞)=R Insight: Union expands availability; intersection restricts. Precision tips and common pitfalls Bold boundary awareness: Endpoints matter for intervals. An endpoint included by either set is included in the union. Example: [a,b]∪(b,c)=[a,c). Duplicate elements vanish: Sets do not track multiplicity; union only records "presence." Example: {1,1,2}∪{2,2,3}={1,2,3}. State the universe: Complements and difference statements depend on the chosen universal set U. Predicate clarity: When using set-builder form, join properties with logical "or" (∨); avoid vague descriptors. Practice problems Union identification (finite): Given A={2,4,6,8}, B={1,2,3,5,8}, find A∪B. Solution: {1,2,3,4,5,6,8}. Predicate union: Let A={x∈Z∣x even}, B={x∈Z∣x≡0 (mod 3)}. Express A∪B in builder form. Solution: {x∈Z∣(x even)∨(x≡0 (mod 3))}. Interval union bridging: Compute (-∞,0)∪[0,5). Solution: (-∞,5). Counting with overlap: If ∣A∣=35, ∣B∣=29, ∣A∩B∣=16, find ∣A∪B∣. Solution: 35+29-16=48. De Morgan check: Verify (A∪B)c=Ac∩Bc using element-wise logic. Hint: Negate "x∈A or x∈B" and translate to "x∉A and x∉B." 3. INTERSECTION AND COMPLEMENT OF SETS AND THEIR ALGEBRAIC PROPERTIES Intersection and complement of sets When you strip away the noise, intersection and complement are about precision: what's shared, and what's excluded. Together, they form the core of set algebra and mirror "and" and "not" in logic. Definitions and notation Intersection (common elements): A∩B={x∣x∈A∧x∈B} Complement (relative to a universe): Ac=U∖A={x∈U∣x∉A} Here U is the declared universal set. Complements are always taken with respect to U. Membership equivalences: x∈A∩B ⟺ (x∈A)∧(x∈B),x∈Ac ⟺ x∉A Core properties of intersection and complement Commutativity (intersection): A∩B=B∩A Associativity (intersection): (A∩B)∩C=A∩(B∩C) Idempotence (intersection): A∩A=A Identity and annihilation (intersection): A∩U=A,A∩∅=∅ Monotonicity (intersection): If A⊆B, then A∩C⊆B∩C Double complement: (Ac)c=A Complement extremes: Uc=∅,∅c=U Algebraic laws linking intersection, union, and complement De Morgan's laws: (A∩B)c=Ac∪Bc,(A∪B)c=Ac∩Bc Distributive laws (intersection): A∩(B∪C)=(A∩B)∪(A∩C) Distributive laws (union over intersection): A∪(B∩C)=(A∪B)∩(A∪C) Absorption laws: A∩(A∪B)=A,A∪(A∩B)=A Difference via complement: A∖B=A∩Bc,B∖A=B∩Ac Symmetric difference decomposition: A△B=(A∪B)∖(A∩B) Working with representations and intervals Roster form (finite sets): To compute A∩B, list elements common to both; for complements, list elements of U not in A. Example: {1,3,4,6}∩{2,3,6,7}={3,6} Set-builder form (predicates): Combine predicates using logical "and" for intersection and negate predicates for complement. Example: A={x∈Z∣x≡1 (mod 4)},B={x∈Z∣x is prime} A∩B={x∈Z∣(x≡1 (mod 4))∧(x prime)} Intervals on R: Intersections respect endpoints; complements split the line into rays. Example: [1,5]∩(3,7)=(3,5],[1,5]c=(-∞,1)∪(5,∞) Counting and logic perspectives Cardinality of intersections (finite sets): ∣A∩B∣=∣A∣+∣B∣−∣A∪B∣ Useful when union and individual sizes are known. Inclusion-exclusion (three sets): ∣A∪B∪C∣=∣A∣+∣B∣+∣C∣−∣A∩B∣−∣A∩C∣−∣B∩C∣+∣A∩B∩C∣ Propositional logic mapping: Intersection ↔ AND: A∩B corresponds to ϕ∧ψ. Complement ↔ NOT: Ac corresponds to ¬ϕ. De Morgan's laws match logical negation of conjunction and disjunction. Precision tips and common pitfalls Bold universe declaration: Complements depend on U. Changing U Changes Ac. Always specify U before taking complements. Endpoint sensitivity: For intervals, one included endpoint suffices to include that boundary in the intersection only if both include it; for union, inclusion by either side is enough. Multiplicity and order: Sets ignore duplicates and order. Intersection keeps only presence in both; complement keeps only absence from the set within U. Predicate clarity: Avoid vague descriptors. Use decidable properties (e.g., "x is an even integer with 2≤x≤20"). Worked examples Example 1: Intersection of arithmetic progressions Setup: A={x∈Z∣x≡2 (mod 6)},B={x∈Z∣x≡8 (mod 12)} Observation: x≡2(mod6) means x=6k+2. x≡8(mod12) means x=12m+8=6(2m)+8≡2(mod6). Intersection: A∩B={x∈Z∣x≡8 (mod 12)} Since every solution to the second congruence satisfies the first, the intersection is the tighter progression. Example 2: Complement with structured universe Setup: U=Z. A={x∈Z∣x is a multiple of 3} Complement: Ac={x∈Z∣x≢0 (mod 3)}={x∈Z∣x≡1 or 2 (mod 3)} Example 3: Intervals and precise boundaries Setup: A=(2,6],B=[1,6) Intersection: A∩B=(2,6) The point 6 is excluded because it is not in B; 2 is excluded because it is not in A. Example 4: Counting via intersection Data: ∣A∣=40, ∣B∣=35, ∣A∪B∣=60. Compute: ∣A∩B∣=∣A∣+∣B∣-∣A∪B∣=40+35-60=15 Example 5: De Morgan verification (element-wise) Goal: Show (A∩B)c=Ac∪Bc. Check: x∈(A∩B)c ⟺ ¬(x∈A∧x∈B) ⟺ (x∉A)∨(x∉B) ⟺ x∈Ac∪Bc Practice problems Intersection in finite sets: Given A= {1,2,4,7,8} and B= {2,3,4,8,9}, find A∩B. - Answer: {2,4,8}. Complement in integers: With U=Z, A= {x∈Z∣x even}. Describe Ac. - Answer: The odd integers: {x∈Z∣x≡1 (mod 2)}. Intervals intersection: Compute [0,4) ∩ (2, ∞). - Answer: (2,4). Counting overlap: If ∣A∣=28, ∣B∣=31, and ∣A∪B∣=49, find ∣A∩B∣. - Answer: 28+31−49=10. Predicate intersection: Let A= {x∈Z∣x≡1 (mod 5)}, B= {x∈Z∣x≡6 (mod 10)}. Express A∩B. - Answer: {x∈Z∣x≡6 (mod 10)}, since 6≡1 (mod 5). Quick revision sheet Intersection: A∩B={x∣x∈A∧x∈B} Complement (w.r.t. U): Ac=U∖A Key laws: (A∩B)c=Ac∪Bc,A∩(B∪C)=(A∩B)∪(A∩C),(Ac)c=A Counting: ∣A∩B∣=∣A∣+∣B∣-∣A∪B∣ 4. POWER SET Power set The power set collects every possible subset of a set into a single, structured whole. It's the canonical playground for combinatorics, logic, and algebraic structures like Boolean algebras. Understanding its size, order, and operations unlocks deep results from counting to Cantor's theorem. Definition and basic notation Definition: P(A)={ S∣S⊆A } It includes the empty set and A itself. Membership rule: S∈P(A) ⟺ S⊆A Examples: P(∅)={∅},P({a})={∅,{a}} P({a,b})={∅,{a},{b},{a,b}} Cardinality and combinatorial structure Finite sets: If ∣A∣=n (finite), then ∣P(A)∣=2n Each element of A can be either "included" or "excluded" - 2 choices per element, multiplying to 2n. Subsets by size: The number of k-element subsets is the binomial coefficient (nk) Thus P(A) partitions into levels of sizes (n0),(n1),…,(nn) and ∑k=0n(nk)=2n Cantor's theorem (infinite case): For any set A, ∣P(A)∣&gt;∣A∣ In particular, ∣P(N)∣ is uncountable. Characteristic functions viewpoint: Every subset S⊆A corresponds to a function χS:A→{0,1} where χS(a)=1 iff a∈S. Hence P(A)≅{0,1}A giving another proof that ∣P(A)∣=2∣A∣ when cardinal arithmetic is defined. Operations lifted to the power set Consider P(A) equipped with the usual set operations applied elementwise to its members. Union and intersection (pointwise on subsets): For X,Y∈P(A), X∪Y∈P(A),X∩Y∈P(A) Closure holds because X,Y⊆A⇒X∪Y,X∩Y⊆A. Complement (relative to A): For X∈P(A), Xc=A∖X∈P(A) Difference and symmetric difference: X∖Y=X∩Yc,X△Y=(X∪Y)∖(X∩Y) Images under functions: For f: A→B, f(S)={ f(a)∣a∈S }∈P(B),S∈P(A) The preimage operator f−1:P(B)→P(A) is order-preserving and satisfies f-1(X∪Y)=f-1(X)∪f-1(Y),f-1(X∩Y)=f-1(X)∩f-1(Y) Algebraic properties and lattice structure Partial order by inclusion: X≤YiffX⊆Y With this order, P(A) forms a distributive lattice where X∨Y=X∪Y,X∧Y=X∩Y Extremal elements: bottom ∅, top A. Boolean algebra: P(A) with ∪, ∩ and complement X↦A∖X is a Boolean algebra. It satisfies: Commutativity: X∪Y=Y∪X,X∩Y=Y∩X Associativity: (X∪Y)∪Z=X∪(Y∪Z),(X∩Y)∩Z=X∩(Y∩Z) Distributivity: X∩(Y∪Z)=(X∩Y)∪(X∩Z) X∪(Y∩Z)=(X∪Y)∩(X∪Z) Identity: X∪∅=X,X∩A=X Complementation: X∪Xc=A,X∩Xc=∅,(Xc)c=X De Morgan laws: (X∪Y)c=Xc∩Yc,(X∩Y)c=Xc∪Yc Ranked levels (subset lattice): The Hasse diagram of P(A) is an n-dimensional Boolean cube when ∣A∣=n. Level k contains all k-element subsets; edges connect subsets that differ by a single element. Encoding subsets: bit vectors and indicator maps Bit-vector representation: Fix an ordering A={a1,…,an}. Map S⊆A to a binary vector v(S)=(b1,…,bn),bi={1ai∈S0ai∉S Union and intersection correspond to bitwise OR and; complement is bitwise NOT. Counting via bits: The number of subsets is the number of n-bit strings: 2n. The number of k-subsets equals the number of n-bit strings with exactly k ones: (nk). Interaction with functions and images Direct image and preimage: For f: A→B and S⊆A, f(S)⊆f(A) For T⊆B, f-1(T)={ a∈A∣f(a)∈T } Key inclusions: Monotonicity: S1⊆S2⇒f(S1)⊆f(S2),T1⊆T2⇒f-1(T1)⊆f-1(T2) Preservation: f(S1∪S2)=f(S1)∪f(S2) f(S1∩S2)⊆f(S1)∩f(S2) Equality holds for intersections when f is injective on S1∪S2. Power set functor idea: The mapping A↦P(A) and f↦f−1 behaves functorially: identities and composition are preserved (idA)-1=idP(A),(g∘f)-1=f-1∘g-1 Worked examples Example 1: Enumerating a small power set Given: A={x,y,z}. Power set: P(A)={∅,{x},{y},{z},{x,y},{x,z},{y,z},{x,y,z}} Counts: ∣P(A)∣=23=8; one subset per binary pattern over {x,y,z}. Example 2: Levels and binomial coefficients Given: ∣A∣=5. Level sizes: ∣{S⊆A∣∣S∣=k}∣=(5k),k=0,…,5 Check: ∑k=05(5k)=25=32. Example 3: Complement inside the power set Given: A={1,2,3,4}, S={2,4}. Complement: Sc=A∖S={1,3}∈P(A) Properties: S∪Sc=A, S∩Sc=∅. Example 4: Function preimage behavior Given: f:{1,2,3}→{a,b} with f(1)=a,f(2)=a,f(3)=b. Compute: For T={a}, f-1(T)={1,2}∈P({1,2,3}) For T'={a,b}, f-1(T')={1,2,3} Example 5: Cantor's diagonal idea (intuition) Claim: No surjection g:A→P(A). Sketch: Assuming subjectivity, define D={a∈A∣a∉g(a)}. Then D is a subset of A, hence equals g(d) for some d. Contradiction: d∈D ⟺ d∉g(d)=D. Practice problems Counting subsets: Prompt: If ∣A∣=7, how many subsets of size 3 does A have? Answer: (73)=35. Total power set size: Prompt: For B with ∣B∣=10, compute ∣P(B)∣. Answer: 210=1024. Bit-vector mapping: Prompt: Let A={a,b,c,d} and S={b,d}. Write v(S). Answer: With order (a,b,c,d), v(S)=(0,1,0,1). Lattice levels: Prompt: How many subsets in P(A) lie at level k=2 when ∣A∣=6? Answer: (62)=15. Function preimage: Prompt: If f:R→R, f(x)=x2, find f-1([1,4]). Answer:-2,-1∪1,2. 5.Relations Relations formalize "is connected to" between elements of sets. They power algebra, order theory, combinatorics, logic, and computer science (graphs, databases). Viewing a relation as a set of ordered pairs unlocks algebraic operations, properties (like symmetry and transitivity), and matrix/graph representations. Basic definitions Binary relation on a set: A binary relation Ron a set A is any subset of A×A. We write (x,y)∈Ras x R y. Binary relation between sets: A relation R⊆A×B connects elements of A(the domain) to elements of B(the codomain). Image, domain, range: Dom(R)={a∈A∣∃b∈B, (a,b)∈R} Ran(R)={b∈B∣∃a∈A, (a,b)∈R} For X⊆A, the image under Ris R[X]={b∈B∣∃a∈X, (a,b)∈R}. Inverse relation: R-1={(y,x)∣(x,y)∈R}⊆B×A Restriction and extension: R∣X=R∩(X×B)for X⊆A. Extending Rto a superset A'⊇A: any R'⊆A'×Bwith R'∩(A×B)=R. Operations on relations Union and intersection: R∪S={(x,y)∣(x,y)∈R or (x,y)∈S},R∩S={(x,y)∣(x,y)∈R and (x,y)∈S} Set difference and complement (on A×B): R∖S={(x,y)∣(x,y)∈R, (x,y)∉S},Rc=(A×B)∖R Composition: S∘R={(x,z)∣∃y, (x,y)∈R∧(y,z)∈S} Composition is associative: T∘(S∘R)=(T∘S)∘R Powers of a relation on A: R1=R,Rn+1=Rn∘R,R0={(x,x)∣x∈A}=IdA Properties and classes of relations on a set Let R⊆A×A. Reflexive: ∀x∈A, (x,x)∈R. Irreflexive: ∀x∈A, (x,x)∉R. Symmetric: ∀x,y, (x,y)∈R⇒(y,x)∈R. Antisymmetric: ∀x,y, (x,y)∈R∧(y,x)∈R⇒x=y. Transitive: ∀x,y,z, (x,y)∈R∧(y,z)∈R⇒(x,z)∈R. Total (connected): ∀x≠y, (x,y)∈R∨(y,x)∈R. Equivalence relation: Reflexive, symmetric, transitive. It partitions Ainto equivalence classes: [x]R={y∈A∣x R y} The quotient set A/Ris the set of all classes. Partial order: Reflexive, antisymmetric, transitive. The poset (A,≤)can be visualized by a Hasse diagram (edges for covering relations, dropping transitive edges). Total order: A partial order that is total/connected. Closures: minimal super-relations enforcing a property Given R⊆A×A: Reflexive closure: Rref=R∪IdA,IdA={(x,x)∣x∈A} Symmetric closure: Rsym=R∪R-1 Transitive closure (Warshall/Floyd-Warshall conceptually): R+=n=1∞Rn The reflexive-transitive closure is: R*=IdA∪R+ Equivalence closure: Minimal equivalence relation containing Ris obtained by combining the three closures (reflexive, symmetric, transitive) iteratively until fixed point: Eq(R)=(Rref)sym+* where +*denotes transitive then reflexive closure; in practice, compute connected components in the undirected graph of Rsym. Representations: matrices and digraphs Assume A={a1,…,an}. Adjacency matrix MR: (MR)ij={1if (ai,aj)∈R,0otherwise. Reflexivity ↔ ones on the diagonal; symmetry ↔ MRequals its transpose; transitivity ↔ MRis covered by Boolean powers (see below). Boolean product (composition via matrices): (MS∘R)ij=k=1n ((MR)ik∧(MS)kj) Boolean power: MRm=(MR)[m]using Boolean multiplication Transitive closure matrix: MR*=I∨MR∨MR[2]∨⋯∨MR[n] Digraph GR: Vertices A, directed edges x→yiff (x,y)∈R. Symmetric relations ↔ undirected graphs. Equivalence classes ↔ connected components in the undirected view. Partial orders ↔ acyclic digraphs (DAGs); Hasse diagram removes transitive edges. Functions as special relations Uniqueness and total assignment distinguish functions from general relations. Injective, surjective, bijective: Using images and inverse images: Injective: a1≠a2⇒f(a1)≠f(a2). Surjective: Ran(F)=B. Bijective: both; inverse function f-1is a function. Equivalence from functions: The kernel under f, x∼y ⟺ f(x)=f(y), is an equivalence relation. Its classes are the fibers of f. Orders and lattices Chains and antichains in a poset (A,≤): Chain: a totally ordered subset. Antichain: no two distinct elements are comparable. Upper/lower bounds, supremum/infimum: For S⊆A, a lattice has binary meets and joins: x∧y=inf⁡{x,y},x∨y=sup⁡{x,y} Distributive lattices satisfy: x∧(y∨z)=(x∧y)∨(x∧z) Relational algebra (database perspective) Given relations R⊆A×B, S⊆B×C: Natural join (set-theoretic view): Produces triples consistent on B: R⋈S={(a,b,c)∣(a,b)∈R, (b,c)∈S} Projection to coordinates: πA,C(R⋈S)=S∘R. Selection, union, intersection: Mirror set operations above; underpin SQL semantics. Worked examples Example 1: Properties check Let A={1,2,3}and R={(1,1),(1,2),(2,1),(2,2),(3,3)}. Reflexive? Yes, all (x,x)present. Symmetric? Yes, since (1,2)and (2,1)both in R. Transitive? Check triples: (1,2)and (2,1)imply (1,1)(present); similarly other combinations hold. So Ris an equivalence rela Example 2: Composition via matrices Let A={a,b,c}. Define R={(a,b),(b,c)}, S={(b,a),(c,c)}. Matrices (ordering a,b,c): MR=(010001000),MS=(000100001). Boolean product: MS∘R=MR then MS ⇒ (100001000) So S∘R={(a,a),(b,c)}. Example 3: Transitive closure For R={(1,2),(2,3)}on {1,2,3}, R2={(1,3)}, R3=∅. R+=R∪R2={(1,2),(2,3),(1,3)}. R*=Id∪R+={(1,1),(2,2),(3,3),(1,2),(2,3),(1,3)}. Example 4: Partial order verification Define ⪯on P({x,y,z})by set inclusion ⊆. Reflexive: S⊆S. Antisymmetric: S⊆Tand T⊆Simply S=T. Transitive: S⊆T⊆U⇒S⊆U. Hence (P({x,y,z}),⊆)is a poset; its Hasse diagram is the 3cube. Example 5: Equivalence from a function Let f:Z→Znbe reduction mod n. Kernel relation x∼y ⟺ f(x)=f(y)is "congruence mod n": Reflexive: x≡x(modn). Symmetric: x≡y⇒y≡x. Transitive: ≡y, y≡z⇒x≡z. Classes: [k]={k+mn∣m∈Z},Z/∼≅Zn. 6. Types of Relations Relations are fundamental in mathematics, especially in set theory and discrete mathematics. A relation is essentially a rule that connects elements of one set with elements of another (or the same) set. When we study relations on a set, we classify them based on properties like reflexivity, symmetry, transitivity, etc. 1. Reflexive Relation Definition: A relation Ron a set Ais reflexive if every element is related to itself. Formula: ∀a∈A, (a,a)∈R Example: On A={1,2,3}, the relation R={(1,1),(2,2),(3,3)}is reflexive. 2. Irreflexive Relation Definition: A relation Ris irreflexive if no element is related to itself. Formula: ∀a∈A, (a,a)∉R Example: On A={1,2}, R={(1,2),(2,1)}is irreflexive. 3. Symmetric Relation Definition: A relation Ris symmetric if whenever (a,b)∈R, then (b,a)∈R. Formula: ∀a,b∈A, (a,b)∈R⇒(b,a)∈R Example: "is married to" is symmetric: if xis married to y, then yis married to x. 4. Asymmetric Relation Definition: A relation Ris asymmetric if whenever (a,b)∈R, then (b,a)∉R. Formula: ∀a,b∈A, (a,b)∈R⇒(b,a)∉R Example: "is parent of" is asymmetric: if xis parent of y, then ycannot be parent of x. 5. Antisymmetric Relation Definition: A relation Ris antisymmetric if whenever (a,b)∈Rand (b,a)∈R, then a=b. Formula: ∀a,b∈A, (a,b)∈R∧(b,a)∈R⇒a=b Example: "is subset of" is antisymmetric: if A⊆Band B⊆A, then A=B. 6. Transitive Relation Definition: A relation Ris transitive if whenever (a,b)∈Rand (b,c)∈R, then (a,c)∈R. Formula: ∀a,b,c∈A, (a,b)∈R∧(b,c)∈R⇒(a,c)∈R Example: "is ancestor of" is transitive: if xis ancestor of y, and yis ancestor of z, then xis ancestor of z. 7. Equivalence Relation Definition: A relation Ris an equivalence relation if it is reflexive, symmetric, and transitive. Formula: R is equivalence ⟺ R is reflexive ∧R is symmetric ∧R is transitive Example: "congruence modulo n" on integers: a≡b(modn) ⟺ n∣(a-b) 8. Partial Order Relation Definition: A relation Ris a partial order if it is reflexive, antisymmetric, and transitive. Formula: R is partial order ⟺ R is reflexive ∧R is antisymmetric ∧R is transitive Example: "is less than or equal to" (≤) on integers. 9. Total Order Relation Definition: A partial order is called a total order if every pair of elements is comparable. Formula: ∀a,b∈A, (a≤b)∨(b≤a) Example: Natural numbers with ≤form a total order. 10. Empty Relation Definition: A relation Ris empty if R=∅. Formula: R=∅⊆A×A Example: On A={1,2}, the empty relation has no pairs. 11. Universal Relation Definition: A relation Ris universal if R=A×A. Formula: R=A×A Example: On A={1,2}, R={(1,1),(1,2),(2,1),(2,2)}. 7.Equivalence relations Equivalence relations formalize "sameness" on a set. They group elements into disjoint blocks called equivalence classes, producing a partition and a quotient set. Definitions and core properties Binary relation: On a set A, a relation R⊆A×Ais written x R ywhen (x,y)∈R. Equivalence relation: A relation Ron Ais an equivalence relation iff it is: Reflexive: ∀x∈A, (x,x)∈R Symmetric: ∀x,y∈A, (x,y)∈R⇒(y,x)∈R Transitive: ∀x,y,z∈A, (x,y)∈R∧(y,z)∈R⇒(x,z)∈R Equivalence class of x: [x]R={ y∈A∣x R y } Quotient set: A/R={ [x]R∣x∈A } The elements are the classes; each element of Abelongs to exactly one class. Partitions and equivalence classes Partition definition: A family P={Pi}i∈Iof nonempty subsets of Asuch that: Cover: i∈IPi=A Pairwise disjoint: i≠j⇒Pi∩Pj=∅ Equivalence ⇄ partition correspondence: From relation to classes: For an equivalence relation R, the set {[x]R∣x∈A}is a partition of A. From partition to relation: Given a partition P, define x RP y ⟺ ∃P∈P with x,y∈P Then RPis an equivalence relation whose classes are exactly the blocks P∈P. Class intersection property: For an equivalence relation R, either [x]R=[y]Ror [x]R∩[y]R=∅. Canonical examples and formulas Congruence modulo non Z: a≡b(modn) ⟺ n∣(a-b) This is reflexive, symmetric, transitive; classes are residue classes [0],[1],…,[n-1]. Class formula: [k]={ k+mn∣m∈Z } Quotient set: Z/ ⁣≡ ≅ Zn Kernel of a function f:A→B: Define x∼fy ⟺ f(x)=f(y) Then ∼fis reflexive, symmetric, transitive; classes are fibers f-1(b). Surjection-quotient link: If fis surjective, A/ ⁣∼f ≅ Bvia [x]↦f(x). Equality of strings "up to reordering" (multiset equality): Two finite sequences are equivalent if they contain the same elements with the same multiplicities; classes are multisets. Graph connectivity (undirected): On vertices V, define u∼vif there is a path from uto v; classes are connected components. Constructing equivalence relations and closures Symmetric and transitive closure with reflexive base: Given any relation R, its smallest equivalence relation containing Rcan be built by: Reflexive closure: Rref=R∪{(x,x)∣x∈A} Symmetric closure: Rsym=Rref∪Rref-1 Transitive closure: Req=(Rsym)*=IdA∪k≥1(Rsym)k yielding the minimal equivalence relation containing the original R. Path composition formula (on adjacency matrix MR): Boolean product: (MS∘R)ij=k((MR)ik∧(MS)kj) Transitive closure (finite A): MR*=I∨MR∨MR[2]∨⋯∨MR[n] Quotient sets, canonical surjection, and induced structure Canonical surjection: π:A→A/R,π(x)=[x]R This is surjective; its fibers are exactly the classes. For any map f:A→Bconstant on classes (i.e., xRy⇒f(x)=f(y)), there exists a unique g:A/R→Bsuch that: f=g∘π This is the universal property of the quotient. Operations descending to the quotient: If an operation ⋆on Ais compatible with R(congruent), i.e., x1Rx2 ∧ y1Ry2 ⇒ x1⋆y1 R x2⋆y2, then ⋆induces a welldefined operation on A/Rvia: [x] ⋆ [y]:=[ x⋆y ] Counting classes (finite sets): If all classes have the same size m(regular partition) and ∣A∣=N, then: ∣A/R∣=Nm In general, ∣A∣=C∈A/R∣C∣ by disjoint union of classes. Proof patterns and problem techniques Show a relation is equivalence: Prove the three properties directly from the definition. For functions, use equalities preserved by the mapping. Identify classes: Fix an element xand characterize [x]by algebraic or combinatorial invariants (e.g., residue modulo n, multiset content). Quotient mapping use: To define a function on classes, first define it on representatives and check welldefinedness: Welldefinedness criterion: xRx'⇒f(x)=f(x') ensures the same value for any representative of a class. Use transitive closure: When Ris given by generating relations (e.g., swaps in permutations), argue that any sequence of generators connects precisely the elements in a class. Worked examples Example 1: Congruence classes modulo 6Label: On Z, a≡b(mod6)iff 6∣(a-b). Classes: [0],[1],[2],[3],[4],[5]. Addition descends: [a]+[b]:=[a+b],[a][b]:=[ab] These are welldefined because divisibility is preserved under +and ×. Example 2: Kernel of a map and quotient Label: Let f:R2→Rbe f(x,y)=x+y. Define x∼y ⟺ f(x)=f(y). Classes: all pairs with the same sum; each class is a line x+y=c. Quotient: R2/ ⁣∼ ≅Rvia [(x,y)]↦x+y. Example 3: Equivalence from graph connectivity Label: In an undirected graph G=(V,E), define u∼vif connected by a path. Properties: Reflexive (zerolength path), symmetric (reverse path), transitive (concatenate paths). Classes: connected components; quotient partitions Vby components. Example 4: Strings up to permutation Label: Two lengthn strings over alphabet Σare equivalent if they have identical letter counts. Classes: determined by the vector of counts (cσ)σ∈Σ with ∑cσ=n. Counting classes (fixed n): number of classes equals the number of weak compositions of ninto ∣Σ∣parts: (n+∣Σ∣-1∣Σ∣-1) 8.Functions Functions formalize "input → output" rules: every input in a domain is assigned exactly one output in a codomain. They power algebra, calculus, optimization, and modeling across science and engineering.. Core definitions and notation Mapping: A function ffrom a set Ato a set Bis a rule assigning each x∈Aexactly one value f(x)∈B. We write f:A→B, and graphically use (x,f(x))pairs. A function may be described by a formula, table, graph, or algorithm; uniqueness of output is the key criterion. Domain, codomain, range: Domain: the set of all admissible inputs A. Codomain: the set declared for outputs B. Range/image: Im(f)={f(x):x∈A}⊆B. Well-definedness: If a rule depends on representation of inputs (e.g., fractions), it must give the same output for equal inputs to be a valid function. Representation and operations on functions Functional form and evaluation: For a real function, y=f(x). Example: f(x)=2xmaps R→Rby doubling. Composition chains rules: g∘f(x)=g(f(x)). Algebra of functions (pointwise on common domain D): Sum: (f+g)(x)=f(x)+g(x) Difference: (f-g)(x)=f(x)-g(x) Product: (fg)(x)=f(x)g(x) Quotient: (f/g)(x)=f(x)g(x)where g(x)≠0 Composition properties: Associative: h∘(g∘f)=(h∘g)∘f Generally non-commutative: f∘g≠g∘funless special structure holds. Inverse function: If f:A→Bis bijective, its inverse f-1:B→Asatisfies f-1(f(x))=x,f(f-1(y))=y. Many elementary texts present functions as rules f:A→Bwith operations and composition as above; these conventions are standard. Structural properties: injective, surjective, bijective Injective (one-to-one): Distinct inputs yield distinct outputs. f(x1)=f(x2) ⇒ x1=x2. Surjective (onto): Every element of Bis hit by some input. ∀y∈B, ∃x∈A: f(x)=y. Bijective: Both injective and surjective; admits an inverse. Monotonicity (real functions): Strictly increasing if x1&lt;x2⇒f(x1)&lt;f(x2); strictly decreasing similarly. Strict monotonicity implies injectivity on intervals. Graphs, domain restrictions, and piecewise definitions Graph: {(x,f(x)):x∈A}in the plane for real-valued f. Domain constraints: Algebraic rules impose: Polynomials: domain R. Rational: exclude zeros of denominator. Radicals: require nonnegative radicands for even roots. Logarithms: x&gt;0for lnx. Piecewise functions: Defined by cases; continuity hinges on agreement at boundaries. Continuity, limits, and differentiability (real analysis view) Limit at a point a: lim⁡x→af(x)=Lmeans ∀ε&gt;0, ∃δ&gt;0: ∣x-a∣&lt;δ⇒∣f(x)-L∣&lt;ε. Continuity at a: fis continuous if lim⁡x→af(x)=f(a). Derivative (rate of change): f'(x)=lim⁡h→0f(x+h)-f(x)h. Chain rule for composition: (g∘f)'(x)=g'(f(x))⋅f'(x). Inverse function derivative (when fis invertible and differentiable): (f-1)'(y)=1f'(x)with y=f(x). Common function classes and canonical formulas Polynomials: p(x)=k=0nakxk. Continuous and differentiable everywhere; degree ndominates end behavior. Rational functions: r(x)=p(x)q(x)with poles at q(x)=0. Exponentials and logs: ax=exln⁡a, ln⁡(x)inverse of ex. Derivatives: ddxex=ex, ddxln⁡x=1x. Trigonometric: sin⁡x,cos⁡x; identities: sin⁡2x+cos⁡2x=1,sin⁡(x+y)=sin⁡xcos⁡y+cos⁡xsin⁡y. Absolute value: ∣x∣={x,x≥0-x,x&lt;0; Lipschitz continuous with constant 1. These exemplars and their domains/graphs are standard across educational references on functions. Transformations and function composition geometry Affine transform: g(x)=ax+bshifts and scales the graph. Horizontal/vertical scaling: f(kx)compresses/expands horizontally by factor k; kf(x)scales vertically. Even/odd symmetry: Even if f(-x)=f(x); odd if f(-x)=-f(x). Even functions are symmetric about the y-axis; odd about the origin. Inverses, images, and preimages (set-theoretic view) Image of a set S⊆A: f(S)={f(x):x∈S}. Preimage of T⊆B: f-1(T)={x∈A:f(x)∈T}. Composition on sets: (g∘f)(S)=g(f(S)),(g∘f)-1(T)=f-1(g-1(T)). Invertibility criterion (finite sets): If ∣A∣=∣B∣and fis injective, then it is bijective; similarly, surjective implies bijective. Function equations and growth rates Functional equations: Seek fsatisfying identities, e.g., f(x+y)=f(x)f(y)⇒f(x)=ax under regularity conditions. Asymptotic growth: For x→∞, polynomials ≺ exponentials,ln⁡x≺xα,ex dominates. BigO notation: f(x)=O(g(x))if ∃C,x0: ∣f(x)∣≤C∣g(x)∣for x≥x0. Function spaces and norms (brief) Vector space structure: Continuous functions on [a,b]form a vector space under pointwise operations. Norms: Sup norm ∥f∥∞=sup⁡x∈[a,b]∣f(x)∣; Lpnorms ∥f∥p=(∫∣f∣p)1/p. Inner product (on L2): ⟨f,g⟩=∫f(x)g(x) dx enables orthogonality and expansions (e.g., Fourier series). Worked examples Example 1: Injectivity test Problem: Is f(x)=x3-3xinjective on R? Insight: f'(x)=3x2-3. Changes sign (negative on (-1,1), positive outside), so fis not monotone on Rand fails injectivity globally. Restrict to [1,∞)or (-∞,-1]to get injectivity. Example 2: Inverse of an affine function Given f(x)=3x-7on R, bijective. Solve y=3x-7⇒x=y+73. So f-1(y)=y+73. Example 3: Composition and chain rule Let f(x)=x2+1, g(u)=ln⁡uwith domain u&gt;0. Then g∘f(x)=ln⁡(x2+1). Derivative: (g∘f)'(x)=1x2+1⋅2x=2xx2+1. Example 4: Range via monotonicity f(x)=ex-e-x=2sinh⁡x. Strictly increasing; lim⁡x→-∞f=-∞, lim⁡x→∞f=∞. So range is R. Example 5: Preimage of an interval For f(x)=x2, find f-1([1,4])={x:x2∈[1,4]}=[-2,-1]∪[1,2]. 9.One-to-One Functions What is a One-to-One Function? A one-to-one function (also called an injective function) is a mathematical mapping where each element in the domain corresponds to exactly one distinct element in the codomain, and crucially, no two different domain elements map to the same codomain element. Formal Mathematical Definition: A function f: A → B is said to be one-to-one (injective) if and only if: For all x₁, x₂ ∈ A: If f(x₁) = f(x₂), then x₁ = x₂ Equivalent Statement: For all x₁, x₂ ∈ A: If x₁ ≠ x₂, then f(x₁) ≠ f(x₂) This means that distinct inputs always produce distinct outputs-there is no "collision" where two different input values produce the same output value. Intuitive Understanding Imagine a one-to-one function as a perfect matchmaking system. If we have a set of students (domain) and a set of scholarship awards (codomain), a one-to-one function ensures that: Each student receives at most one award No two students receive the same award Domain and Codomain Distinction Domain: The set of all possible input values (x-values) Codomain: The set of all possible output values (the "target" set) Range: The set of all actual outputs (subset of codomain) For a function to be one-to-one, the codomain must have at least as many elements as the domain. 2. Methods for Identifying One-to-One Functions Method 1: Using the Definition (Algebraic Verification) To prove a function f: A → B is one-to-one: Step 1: Assume f(x₁) = f(x₂) Step 2: Manipulate the equation algebraically Step 3: Show that x₁ = x₂ Example 1: Verify f(x) = 3x + 7 is one-to-one (where f: ℝ → ℝ) Assume f(x₁) = f(x₂) ⟹ 3x₁ + 7 = 3x₂ + 7 ⟹ 3x₁ = 3x₂ ⟹ x₁ = x₂ Therefore, f is one-to-one. Method 2: Horizontal Line Test (Graphical Method) A function is one-to-one if and only if every horizontal line intersects the graph at most once. Why does this work? A horizontal line at height y = k represents all inputs that produce output k. If the line intersects the graph at two or more points, it means multiple distinct x-values produce the same y-value, violating the one-to-one condition. Application: Linear functions with non-zero slope: Always one-to-one Quadratic functions (parabolas): NOT one-to-one Cubic functions: Usually one-to-one Absolute value functions: NOT one-to-one Exponential functions: Always one-to-one Logarithmic functions: Always one-to-one Method 3: Derivative Test (Calculus Approach) For differentiable functions on an interval: If f'(x) &gt; 0 for all x in the domain (strictly increasing), then f is one-to-one. If f'(x) &lt; 0 for all x in the domain (strictly decreasing), then f is one-to-one. If f'(x) changes sign (has local maxima or minima), then f is NOT one-to-one. Example: For f(x) = 2x + 5 f'(x) = 2 &gt; 0 for all x Therefore, f is strictly increasing and hence one-to-one Example: For f(x) = x² - 4x + 3 f'(x) = 2x - 4 f'(x) = 0 when x = 2 f'(x) changes sign (negative for x &lt; 2, positive for x &gt; 2) Therefore, f is NOT one-to-one 3. Comprehensive Examples Example Set A: Linear Functions Problem 1: Is f(x) = -5x + 12 one-to-one? (f: ℝ → ℝ) Solution: Using the definition: Assume f(x₁) = f(x₂) ⟹ -5x₁ + 12 = -5x₂ + 12 ⟹ -5x₁ = -5x₂ ⟹ x₁ = x₂ Conclusion: YES, f is one-to-one because all linear functions with non-zero slope are one-to-one. Example Set B: Polynomial Functions Problem 2: Determine if f(x) = x³ - 3x + 2 is one-to-one. (f: ℝ → ℝ) Solution: Using the derivative test: f'(x) = 3x² - 3 = 3(x² - 1) = 3(x - 1)(x + 1) Critical points: x = -1 and x = 1 Sign analysis: For x &lt; -1: f'(x) &gt; 0 (increasing) For -1 &lt; x &lt; 1: f'(x) &lt; 0 (decreasing) For x &gt; 1: f'(x) &gt; 0 (increasing) Conclusion: NO, f is NOT one-to-one because f'(x) changes sign (the function has a local maximum at x = -1 and local minimum at x = 1). Example Set C: Rational Functions Problem 3: Is f(x) = (2x + 3)/(x - 1) one-to-one? (f: ℝ{1} → ℝ) Solution: Assume f(x₁) = f(x₂): (2x₁ + 3)/(x₁ - 1) = (2x₂ + 3)/(x₂ - 1) Cross-multiply: (2x₁ + 3)(x₂ - 1) = (2x₂ + 3)(x₁ - 1) Expand: 2x₁x₂ - 2x₁ + 3x₂ - 3 = 2x₁x₂ - 2x₂ + 3x₁ - 3 Simplify: -2x₁ + 3x₂ = -2x₂ + 3x₁ 5x₂ = 5x₁ x₁ = x₂ Conclusion: YES, f is one-to-one. Example Set D: Exponential and Logarithmic Functions Problem 4: Is f(x) = 3^(2x) one-to-one? (f: ℝ → ℝ⁺) Solution: Assume f(x₁) = f(x₂): 3^(2x₁) = 3^(2x₂) Taking logarithms: 2x₁ log(3) = 2x₂ log(3) 2x₁ = 2x₂ x₁ = x₂ Conclusion: YES, f is one-to-one because exponential functions are strictly monotonic. Problem 5: Is f(x) = log₂(x + 5) one-to-one? (f: (-5, ∞) → ℝ) Solution: Logarithmic functions are strictly increasing on their domain, so f'(x) = 1/((x+5)ln(2)) &gt; 0 for all x &gt; -5. Conclusion: YES, f is one-to-one. Example Set E: Composite Functions Problem 6: If f(x) = x³ and g(x) = 2x + 1, is h(x) = (f ∘ g)(x) = (2x + 1)³ one-to-one? Solution: Since both f and g are one-to-one functions, their composition is also one-to-one. Verification using derivative: h(x) = (2x + 1)³ h'(x) = 3(2x + 1)² · 2 = 6(2x + 1)² ≥ 0 for all x Since (2x + 1)² ≥ 0, and h'(x) = 0 only when 2x + 1 = 0 (isolated point), the function is strictly increasing and hence one-to-one. Conclusion: YES, h is one-to-one. 4. Key Properties of One-to-One Functions Property 1: Invertibility A function f: A → B is invertible if and only if it is both one-to-one AND onto (bijective). If f is one-to-one, we can always create an inverse function f⁻¹ by restricting the codomain to the range of f. Example: f(x) = 2x + 3 (ℝ → ℝ) is one-to-one, so its inverse exists: f⁻¹(x) = (x - 3)/2 Property 2: Composition Rule If f and g are both one-to-one, then (f ∘ g) is one-to-one If (g ∘ f) is one-to-one, then f must be one-to-one, but g may not be Proof Sketch: If f and g are injective and (f ∘ g)(x₁) = (f ∘ g)(x₂), then f(g(x₁)) = f(g(x₂)). Since f is injective, g(x₁) = g(x₂). Since g is injective, x₁ = x₂. Property 3: Restriction Property If f: A → B is one-to-one and S ⊆ A, then f|ₛ: S → B (the restriction of f to S) is also one-to-one. Example: f(x) = x² is not one-to-one on ℝ, but f|₍₀,∞₎: [0, ∞) → [0, ∞) is one-to-one. Property 4: Intersection Property If f: X → Y is one-to-one and A, B ⊆ X, then f(A ∩ B) = f(A) ∩ f(B) 5. Counting One-to-One Functions (Combinatorial Approach) The Counting Formula If |A| = m and |B| = n (finite sets), the number of one-to-one functions from A to B is: N = n(n-1)(n-2)...(n-m+1) = n!/(n-m)! when m ≤ n N = 0 when m &gt; n (no one-to-one function exists) Why This Formula Works For the first element of A: n choices in B For the second element of A: (n-1) remaining choices For the third element of A: (n-2) remaining choices ... For the m-th element of A: (n-m+1) remaining choices Total = n × (n-1) × (n-2) × ... × (n-m+1) Example Problems Problem 7: Find the number of one-to-one functions from set A = {1, 2, 3} to set B = {a, b, c, d, e} Solution: |A| = 3, |B| = 5 Number of one-to-one functions = 5 × 4 × 3 = 60 First element maps to one of 5 elements in B Second element maps to one of 4 remaining elements Third element maps to one of 3 remaining elements Total = 5 × 4 × 3 = 60 Problem 8: How many one-to-one functions exist from A = {x, y, z, w} to B = {1, 2, 3}? Solution: |A| = 4, |B| = 3 Since 4 &gt; 3, no one-to-one function exists. Answer: 0 6. Special Cases and Important Patterns Linear Functions: f(x) = mx + c Always one-to-one if m ≠ 0 Not one-to-one if m = 0 (constant function) Polynomial Functions Odd-degree polynomials: Always one-to-one on ℝ Even-degree polynomials: Never one-to-one on ℝ (but can be restricted to [a, ∞) or (-∞, b] to make one-to-one) Trigonometric Functions sin(x) is NOT one-to-one on ℝ, but IS one-to-one on [-π/2, π/2] cos(x) is NOT one-to-one on ℝ, but IS one-to-one on [0, π] tan(x) is one-to-one on (-π/2, π/2) Exponential and Logarithmic Functions f(x) = aˣ (a &gt; 0, a ≠ 1) is always one-to-one f(x) = logₐ(x) is always one-to-one 10.Into and Onto Functions Into and onto functions represent two fundamental classifications based on how domain elements map to codomain elements. An onto (surjective) function ensures every codomain element receives at least one mapping from the domain, while an into (non-surjective) function leaves at least one codomain element unmapped. Understanding that the same function can be classified as into or onto depending on the codomain definition is essential for mastering function problems. 1. Foundational Definitions and Core Concepts Part A: Onto Function (Surjective Function) Definition: A function f: A → B is called onto (or surjective) if and only if every element in the codomain B has at least one preimage in the domain A. Mathematical Condition: ∀ b ∈ B, ∃ a ∈ A: f(a) = b Intuitive Meaning: Imagine the codomain B as a group of people and the domain A as a distribution center. An onto function ensures every person in B receives at least one package from the center. No person is left without a package. Key Defining Characteristic: Range = Codomain This is the essential feature: the set of actual outputs equals the target set explicitly declared in the function notation f: A → B. Part B: Into Function (Non-Surjective Function) Definition: A function f: A → B is called into (or non-surjective) if at least one element in the codomain B has no preimage in the domain A. Mathematical Condition: ∃ b ∈ B: ∀ a ∈ A, f(a) ≠ b Intuitive Meaning: In the same distribution analogy, an into function means at least one person in B receives nothing from the center. Some codomain elements remain "untouched" by any domain element. Key Defining Characteristic: Range ⊂ Codomain (proper subset) The range is a strict subset of the codomain-there are elements in the codomain that are never produced as outputs. Part C: The Critical Domain, Codomain, and Range Distinction Part D: The Codomain Choice Determines Everything Example: The Same Function, Different Classifications Consider f(x) = x² Scenario 1: When problem declares f: ℝ → ℝ Range = Scenario 2: When problem declares **f: ℝ → Same function, different arrow notation → different classification! 2. Identifying Onto Functions: Three Systematic Methods Method 1: Range vs Codomain Comparison (Most Reliable) Procedure: Identify the declared codomain B from f: A → B Find the Range of f (all possible outputs) Apply the decision rule: If Range = Codomain → ONTO If Range ⊂ Codomain (proper subset) → INTO Worked Example 1: f: ℝ → ℝ, f(x) = sin(x) Analysis: Codomain: ℝ (all real numbers) Range: [-1, 1] (sine is bounded) Comparison: [-1, 1] is a proper subset of ℝ Numbers like 2, 10, -100, π are in the codomain but never achieved Classification: INTO Method 2: Algebraic Verification (Step-by-Step Process) Procedure: Set y = f(x) where y is an arbitrary element of codomain B Solve this equation for x in terms of y Check if the solution x belongs to domain A If solution exists for ALL y ∈ B → ONTO If NO solution exists for some y ∈ B → INTO Worked Example : f: (0, ∞) → ℝ, f(x) = ln(x) Solution Process: Set y = ln(x) where y ∈ ℝ Solve for x: x = e^y For ANY y ∈ ℝ (codomain): x = e^y &gt; 0 for all y ∈ ℝ So x ∈ (0, ∞) = domain Every real y has a preimage in the domain. Range = ℝ = Codomain Classification: ONTO Method 3: Horizontal Line Test (Graphical Method) Principle: A function is onto if and only if every horizontal line y = k intersects the graph at least once. Why This Works: Each horizontal line represents one possible output value. If a horizontal line doesn't intersect the graph, that output level is never achieved. Worked Example 5: f(x) = x² analyzed graphically Graph Analysis: The parabola opens upward with vertex at origin For y &lt; 0 (below x-axis): NO intersection occurs For y ≥ 0: intersections occur 3. Essential Properties and Theorems Property 1: Onto Functions Always Have Right Inverses Theorem: A function f: A → B is onto if and only if there exists a right inverse. Right Inverse Definition: A function g: B → A such that: f(g(b)) = b for all b ∈ B Example: f: ℝ → ℝ, f(x) = 2x + 1 is onto. Right inverse: g(y) = (y - 1)/2 Verification: f(g(y)) = f((y-1)/2) = 2·(y-1)/2 + 1 = y - 1 + 1 = y Contrapositive: If a function is into (not onto), it has NO right inverse. Property 2: Composition of Onto Functions Remains Onto Theorem: If f: A → B is onto AND g: B → C is onto, then (g ∘ f): A → C is onto. Proof: Take any c ∈ C Since g is onto: ∃ b ∈ B such that g(b) = c Since f is onto: ∃ a ∈ A such that f(a) = b Therefore: (g ∘ f)(a) = g(f(a)) = g(b) = c Thus every element of C has a preimage in A Important Caveat: If EITHER f or g is into (not onto), we CANNOT guarantee (g ∘ f) is onto. Property 3: Range-Codomain Equality Characterizes Onto Theorem: A function f: A → B is onto if and only if Range(f) = B. Equivalent Formulation: f is onto ⟺ for every y ∈ B, the equation f(x) = y has at least one solution x ∈ A. Application Strategy: Always compare Range with the declared Codomain in the function definition. Property 4: Bijection Requires Both Onto and One-to-One Theorem: f: A → B is bijective ⟺ f is onto (surjective) AND one-to-one (injective) Invertibility Requirements: Onto alone: Has right inverse, but NOT uniquely invertible One-to-one alone: Has left inverse, but NOT uniquely invertible Both (Bijective): Has unique inverse f⁻¹ Example (Bijective): f: ℝ → ℝ, f(x) = 3x - 5 One-to-one? 3x₁ - 5 = 3x₂ - 5 ⟹ x₁ = x₂ Onto? For any y ∈ ℝ, solve y = 3x - 5 ⟹ x = (y+5)/3 ∈ ℝ Bijective! Unique inverse: f⁻¹(y) = (y+5)/3 Example Set A: Polynomial and Rational Functions Problem 1: Determine if f: ℝ → ℝ, f(x) = 5x - 3 is onto or into. Algebraic Solution: Set y = 5x - 3 (where y ∈ ℝ) Solve: x = (y + 3)/5 For every y ∈ ℝ, x = (y + 3)/5 ∈ ℝ Classification: ONTO (Also injective, so bijective) Problem 2: Analyze f: ℝ → ℝ, f(x) = x⁴ + x² + 1 Range Analysis: f(x) = x⁴ + x² + 1 Since x⁴ ≥ 0 and x² ≥ 0 for all x ∈ ℝ f(x) ≥ 1 for all x ∈ ℝ Minimum value: f(0) = 1 Range = Example Set B: Trigonometric and Exponential Functions Problem 4: Is f: [0, π/2] →, f(x) = sin(x) onto or into?​ Range Analysis: For x ∈ [0, π/2]: sin(0) = 0 sin(π/2) = 1 sin is strictly increasing on this interval Range =​ Comparison: Range = Codomain​ Classification: ONTO Problem 5: Is f: ℝ → (0, ∞), f(x) = 2^x onto or into? Algebraic Solution: Set y = 2^x (where y ∈ (0, ∞)) Solve: x = log₂(y) For every y ∈ (0, ∞), x = log₂(y) ∈ ℝ Comparison: Range (0, ∞) = Codomain (0, ∞) Classification: ONTO Note: If codomain were ℝ instead of (0, ∞), this would be INTO because exponential never reaches ≤ 0. 5. Counting Onto Functions Using Inclusion-Exclusion The Combinatorial Challenge Unlike one-to-one functions, counting onto functions requires the inclusion-exclusion principle to avoid double-counting. The Formula For finite sets |A| = m and |B| = n, the number of onto functions from A to B is: of Onto Functions = Σ(i=0 to n-1) (-1)^i · C(n,i) · (n-i)^m Or equivalently: n^m - C(n,1)(n-1)^m + C(n,2)(n-2)^m - C(n,3)(n-3)^m + ... + (-1)^(n-1)C(n,n-1)(1)^m Why This Formula Works Logic: Total onto functions = (All functions) - (Functions that miss ≥ 1 codomain element) Using inclusion-exclusion: Total functions: n^m (each of m elements maps to one of n choices) Subtract: Functions that miss at least one element = C(n,1)·(n-1)^m Add back: Functions that miss at least two elements = C(n,2)·(n-2)^m (correcting double subtraction) Continue alternating... Problem Applications Problem 1: Count onto functions from A = {1, 2, 3, 4} to B = {a, b, c} Calculation: m = 4, n = 3 Number = 3^4 - C(3,1)·2^4 + C(3,2)·1^4 - C(3,3)·0^4 = 81 - 3·16 + 3·1 - 0 = 81 - 48 + 3 = 36 Problem 2: How many onto functions from {1, 2, 3} to {x, y}? Calculation: m = 3, n = 2 Number = 2^3 - C(2,1)·1^3 = 8 - 2·1 = 6 11.The composition of functions composition of functions is a fundamental operation where two functions combine to create a new function. When f: A → B and g: B → C, the composition g∘f produces a new function that maps from A to C, where the output of f becomes the input to g. The critical insight is understanding the right-to-left order: g∘f means apply f first, then apply g to the result. 1. Foundational Concepts and Definitions Definition of Function Composition Formal Definition: Let f: A → B and g: B → C be two functions. The composition of f and g, denoted by g∘f, is defined as: (g∘f): A → C such that (g∘f)(x) = g(f(x)) for all x ∈ A The circle symbol (∘) represents the composition operator. Importantly, it is NOT multiplication-we cannot replace it with a dot (·). The Order: Right-to-Left Reading This is the most critical concept: In the notation g∘f, read from right to left: f is on the right → apply f first g is on the left → apply g second When Can We Compose? Composition g∘f is only defined when: The codomain of f is a subset of the domain of g Mathematically: Range(f) ⊆ Domain(g) Example of When Composition Fails: f(x) = x², codomain = Domain of Composite Functions Theorem: The domain of (g∘f) is: Domain(g∘f) = {x ∈ Domain(f) | f(x) ∈ Domain(g)} This means x must satisfy both conditions simultaneously: x must be in the domain of f f(x) must be in the domain of g Worked Example: f(x) = √(x - 1), Domain(f) 2. Computing Composite Functions: The Systematic Process Step-by-Step Evaluation Method Given: f(x) and g(x), find (g∘f)(x) Procedure: Write: (g∘f)(x) = g(f(x)) Replace every x in g's formula with the entire expression f(x) Simplify completely Step-by-Step: How to Evaluate Composite Functions fog(x) Worked Examples with Detailed Solutions Example 1: Linear Composition Given: f(x) = 2x - 3, g(x) = 5x + 1 Find: (g∘f)(x) Solution: (g∘f)(x) = g(f(x)) = g(2x - 3) Substitute (2x - 3) for x in g(x) = 5x + 1: = 5(2x - 3) + 1 = 10x - 15 + 1 = 10x - 14 Find: (f∘g)(x) Solution: (f∘g)(x) = f(g(x)) = f(5x + 1) Substitute (5x + 1) for x in f(x) = 2x - 3: = 2(5x + 1) - 3 = 10x + 2 - 3 = 10x - 1 Observation: (g∘f)(x) = 10x - 14 ≠ 10x - 1 = (f∘g)(x) This clearly demonstrates composition is NOT commutative. Example 2: Polynomial Composition Given: f(x) = x² + 1, g(x) = x - 2 Find: (f∘g)(x) Solution: (f∘g)(x) = f(g(x)) = f(x - 2) = (x - 2)² + 1 = x² - 4x + 4 + 1 = x² - 4x + 5 Find: (g∘f)(x) Solution: (g∘f)(x) = g(f(x)) = g(x² + 1) = (x² + 1) - 2 = x² - 1 Again, different results: x² - 4x + 5 ≠ x² - 1 3. The Non-Commutativity Property: Why Order Matters Fundamental Principle: In general, g∘f ≠ f∘g This is one of the most important distinctions in composition of functions. The order is NOT interchangeable. Non-Commutativity of Function Composition: fog(x) ≠ gof(x) Why Composition Fails to Be Commutative Mathematical Reasoning: When we evaluate g∘f, we: Apply f to an input Apply g to the result of f When we evaluate f∘g, we: Apply g to the input Apply f to the result of g Since typically f and g perform different operations, the order produces different intermediate values, leading to different final results. Rare Exception: When Composition IS Commutative This occurs in special cases: Case 1: Composition with Identity f∘I = I∘f = f (always true) Example: f(x) = 3x + 2, I(x) = x (f∘I)(x) = f(x) = 3x + 2 (I∘f)(x) = f(x) = 3x + 2 Case 2: Inverse Function Pairs f∘f⁻¹ = f⁻¹∘f = I (by definition of inverse) Case 3: Special Function Relationships When f(x) = ax and g(x) = bx (both linear through origin) (f∘g)(x) = a(bx) = abx (g∘f)(x) = b(ax) = abx Both equal! (Rare case) 4. Key Properties of Composition Key Properties of Function Composition Property 1: Associativity Theorem: Function composition is associative. If f: A → B, g: B → C, h: C → D, then: (h∘g)∘f = h∘(g∘f) Significance: When composing three or more functions, grouping doesn't matter. The final result is the same regardless of how we parenthesize. Proof Sketch: For any x ∈ A: Left: (h∘g)∘f = (h∘g)(f(x)) = h(g(f(x))) Right: h∘(g∘f) = h((g∘f)(x)) = h(g(f(x))) Both equal Example: f(x) = x + 1 g(x) = 2x h(x) = x² Method 1: (h∘g)∘f = (h∘g)(f(x)) = (h∘g)(x+1) = h(2(x+1)) = h(2x+2) = (2x+2)² = 4x² + 8x + 4 Method 2: h∘(g∘f) = h((g∘f)(x)) = h(g(x+1)) = h(2(x+1)) = h(2x+2) = (2x+2)² = 4x² + 8x + 4 Both methods give 4x² + 8x + 4 Property 2: Identity Property Theorem: For any function f: A → B with identity functions I_A: A → A and I_B: B → B: f∘I_A = f and I_B∘f = f Explanation: The identity function "does nothing"-it leaves the argument unchanged. Composing with identity doesn't change the original function. Example: f(x) = 3x + 2, I(x) = x (f∘I)(x) = f(I(x)) = f(x) = 3x + 2 = f(x) (I∘f)(x) = I(f(x)) = f(x) = 3x + 2 = f(x) Property 3: Bijection Preservation Theorem: If f: A → B and g: B → C are both bijections (one-to-one and onto), then g∘f: A → C is also a bijection. Components of Proof: (i) g∘f is one-to-one (injective): Assume (g∘f)(x₁) = (g∘f)(x₂) ⟹ g(f(x₁)) = g(f(x₂)) Since g is injective: f(x₁) = f(x₂) Since f is injective: x₁ = x₂ (ii) g∘f is onto (surjective): Take any z ∈ C Since g is surjective: ∃ y ∈ B such that g(y) = z Since f is surjective: ∃ x ∈ A such that f(x) = y Therefore: (g∘f)(x) = g(f(x)) = g(y) = z Implication: The composition of two bijections is bijective, so it has a unique inverse. Property 4: Inverse of Composition Theorem: If g∘f is bijective (hence invertible), then: (g∘f)⁻¹ = f⁻¹∘g⁻¹ Key Point: The order reverses! When taking the inverse of a composition, the functions swap positions. Verification: = (g∘f)((f⁻¹∘g⁻¹)(x)) = (g∘f)(f⁻¹(g⁻¹(x))) = g(f(f⁻¹(g⁻¹(x)))) = g(g⁻¹(x)) = x Example: f(x) = 2x - 1 ⟹ f⁻¹(x) = (x+1)/2 g(x) = x + 3 ⟹ g⁻¹(x) = x - 3 (g∘f)(x) = g(2x-1) = (2x-1) + 3 = 2x + 2 (g∘f)⁻¹(x) = (x-2)/2 Using the theorem: (f⁻¹∘g⁻¹)(x) = f⁻¹(g⁻¹(x)) = f⁻¹(x-3) = ((x-3)+1)/2 = (x-2)/2 Property 5: Injectivity Preservation Theorem: If f and g are both injective (one-to-one), then g∘f is injective. Converse (Important): If g∘f is injective, then f must be injective, but g may not be. Property 6: Surjectivity Preservation Theorem: If f and g are both surjective (onto), then g∘f is surjective. Converse (Important): If g∘f is surjective, then g must be surjective, but f may not be. 5. Multiple Composition: Three or More Functions Evaluating Three-Function Compositions When composing three functions, maintain the right-to-left evaluation order: (f∘g∘h)(x) = f(g(h(x))) Process: Apply h first (rightmost) Apply g to the result of h Apply f to the result of g Worked Example: Three-Function Composition Given: f(x) = x + 2, g(x) = 3x, h(x) = x² Find: (f∘g∘h)(x) Solution - Method 1 (Right to Left): Start with h: h(x) = x² Apply g: g(x²) = 3x² Apply f: f(3x²) = 3x² + 2 Answer: (f∘g∘h)(x) = 3x² + 2 Solution - Method 2 (Direct Substitution): (f∘g∘h)(x) = f(g(h(x))) = f(g(x²)) = f(3x²) = 3x² + 2 Verification at x = 2: h(2) = 4 g(4) = 12 f(12) = 14 Direct: 3(4) + 2 = 14 Four-Function Composition Follow the same principle: (f∘g∘h∘k)(x) = f(g(h(k(x)))) Strategy: Always work from the innermost (rightmost) function outward. Example : Composite Function Determination Problem: If f(x) = x/(x-1) and g(x) = (2x+3)/(x+1), find (f∘g)(x). Solution: (f∘g)(x) = f(g(x)) = f((2x+3)/(x+1)) Substitute (2x+3)/(x+1) into f's formula (where x is replaced by (2x+3)/(x+1)): Numerator: (2x+3)/(x+1) Denominator: (2x+3)/(x+1) - 1 = [(2x+3) - (x+1)]/(x+1) = (x+2)/(x+1) Therefore: (f∘g)(x) = [(2x+3)/(x+1)] / [(x+2)/(x+1)] = [(2x+3)/(x+1)] × [(x+1)/(x+2)] = (2x+3)/(x+2) Answer: (2x+3)/(x+2) Example : Inverse Composition Problem: If f(x) = 3x - 2 and g(x) = x + 1, find (g∘f)⁻¹ and verify using (g∘f)⁻¹ = f⁻¹∘g⁻¹. Solution: Step 1: Find inverses f(x) = 3x - 2 ⟹ y = 3x - 2 ⟹ x = (y+2)/3 ⟹ f⁻¹(x) = (x+2)/3 g(x) = x + 1 ⟹ y = x + 1 ⟹ x = y - 1 ⟹ g⁻¹(x) = x - 1 Step 2: Find (g∘f)⁻¹ directly (g∘f)(x) = g(3x-2) = (3x-2) + 1 = 3x - 1 Let y = 3x - 1 ⟹ x = (y+1)/3 (g∘f)⁻¹(x) = (x+1)/3 Step 3: Verify using theorem: (g∘f)⁻¹ = f⁻¹∘g⁻¹ (f⁻¹∘g⁻¹)(x) = f⁻¹(g⁻¹(x)) = f⁻¹(x-1) = ((x-1)+2)/3 = (x+1)/3 Both methods give (x+1)/3, confirming the theorem</full_text>
+  <last_page_text>Solution: Step 1: Find inverses f(x) = 3x - 2 ⟹ y = 3x - 2 ⟹ x = (y+2)/3 ⟹ f⁻¹(x) = (x+2)/3 g(x) = x + 1 ⟹ y = x + 1 ⟹ x = y - 1 ⟹ g⁻¹(x) = x - 1 Step 2: Find (g∘f)⁻¹ directly (g∘f)(x) = g(3x-2) = (3x-2) + 1 = 3x - 1 Let y = 3x - 1 ⟹ x = (y+1)/3 (g∘f)⁻¹(x) = (x+1)/3 Step 3: Verify using theorem: (g∘f)⁻¹ = f⁻¹∘g⁻¹ (f⁻¹∘g⁻¹)(x) = f⁻¹(g⁻¹(x)) = f⁻¹(x-1) = ((x-1)+2)/3 = (x+1)/3 Both methods give (x+1)/3, confirming the theorem</last_page_text>
+</content>

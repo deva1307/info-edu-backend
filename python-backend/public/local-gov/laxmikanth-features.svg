@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="10" fill="#101935"/>
+  <rect x="5" y="5" width="54" height="54" rx="8" fill="#0f172a"/>
+  <text x="9" y="18" font-size="9" font-family="Arial" font-weight="700" fill="#ef4444">Polity M.</text>
+  <text x="9" y="30" font-size="7" font-family="Arial" fill="#93c5fd">Provision</text>
+  <text x="9" y="40" font-size="7" font-family="Arial" fill="#93c5fd">Features</text>
+  <text x="9" y="50" font-size="7" font-family="Arial" fill="#fde68a">Panchayats</text>
+</svg>

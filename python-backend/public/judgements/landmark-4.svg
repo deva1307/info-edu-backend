@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="10" fill="#fee2e2"/>
+  <circle cx="32" cy="24" r="12" fill="#9f1239"/>
+  <path d="M20 50c4-9 11-14 12-14s8 5 12 14" fill="#be123c"/>
+  <text x="9" y="16" font-size="7" font-family="Arial" fill="#fff">Joseph Shine</text>
+</svg>

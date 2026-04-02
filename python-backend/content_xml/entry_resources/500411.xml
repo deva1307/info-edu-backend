@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entry_resource>
+  <id>500411</id>
+  <chapter_entry_id>50041</chapter_entry_id>
+  <title>Pollution and Waste Management: Core Concepts - Summary</title>
+  <resource_type>document</resource_type>
+  <summary>Pollution and Waste Management summary page</summary>
+  <meta_text>Doc | 8 pages</meta_text>
+  <thumbnail_url>http://localhost:8000/assets/judgements/landmark-2.svg</thumbnail_url>
+  <content_text>Pollution and Waste Management: Core Concepts - Summary for Environment &amp; Ecology.</content_text>
+  <display_order>1</display_order>
+  <article_html>&lt;article class="xml-article"&gt;
+  &lt;section class="resource-section"&gt;
+    &lt;h4&gt;Pollution and Waste Management: Core Concepts - Summary&lt;/h4&gt;
+    &lt;p&gt;This XML-backed page covers the most important ideas from Pollution and Waste Management in Environment &amp; Ecology.&lt;/p&gt;
+    &lt;img class="resource-banner" src="http://localhost:8000/assets/judgements/landmark-2.svg" alt="Pollution and Waste Management"&gt;
+  &lt;/section&gt;
+  &lt;section class="resource-section"&gt;
+    &lt;h4&gt;Study Flow&lt;/h4&gt;
+    &lt;ul&gt;&lt;li&gt;Start with the conceptual core of Pollution and Waste Management.&lt;/li&gt;&lt;li&gt;Use pollution and waste management: core concepts for quick revision before MCQs.&lt;/li&gt;&lt;li&gt;Link static concepts from Environment &amp; Ecology with exam application.&lt;/li&gt;&lt;/ul&gt;
+  &lt;/section&gt;
+  &lt;section class="resource-section"&gt;
+    &lt;h4&gt;Quick Revision&lt;/h4&gt;
+    &lt;p&gt;Read the concept once, revise facts twice, then move to PYQs and elimination practice.&lt;/p&gt;
+  &lt;/section&gt;
+&lt;/article&gt;</article_html>
+  <aside_html>&lt;div class="resource-sidecard"&gt;&lt;h5&gt;Resource Info&lt;/h5&gt;&lt;p&gt;Environment &amp; Ecology&lt;/p&gt;&lt;p style="margin-top:8px"&gt;Pollution and Waste Management&lt;/p&gt;&lt;/div&gt;&lt;div class="resource-sidecard"&gt;&lt;h5&gt;How To Use&lt;/h5&gt;&lt;ul&gt;&lt;li&gt;Read the core explanation once.&lt;/li&gt;&lt;li&gt;Revise keywords and facts.&lt;/li&gt;&lt;li&gt;Use this for core concepts workflow.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;</aside_html>
+  <sections_json>[{"heading": "Overview", "body": "This resource explains Pollution and Waste Management for Environment &amp; Ecology.", "image_url": "http://localhost:8000/assets/judgements/landmark-2.svg", "bullets": ["Core coverage: Pollution and Waste Management", "Entry block: Core Concepts", "Built fully from XML source files."]}]</sections_json>
+</entry_resource>

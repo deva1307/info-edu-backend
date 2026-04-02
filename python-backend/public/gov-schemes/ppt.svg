@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="10" fill="#ffffff"/>
+  <rect x="8" y="10" width="16" height="44" rx="6" fill="#dc2626"/>
+  <rect x="28" y="10" width="28" height="44" rx="8" fill="#fff" stroke="#d1d5db"/>
+  <text x="31" y="28" font-size="7" font-family="Arial" fill="#1f2937">Govt</text>
+  <text x="31" y="38" font-size="7" font-family="Arial" fill="#1f2937">Schemes</text>
+</svg>

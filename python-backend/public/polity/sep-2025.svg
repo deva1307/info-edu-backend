@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="10" fill="#7f1d1d"/>
+  <rect x="5" y="5" width="54" height="54" rx="8" fill="#f8fafc"/>
+  <path d="M14 44c7-10 13-16 18-16 6 0 11 6 18 16" fill="#cbd5e1"/>
+  <rect x="8" y="8" width="48" height="10" rx="5" fill="#991b1b"/>
+  <text x="14" y="16" font-size="7" font-family="Arial" fill="#fff">SEP 2025</text>
+</svg>

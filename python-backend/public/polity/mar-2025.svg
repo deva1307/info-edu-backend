@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="10" fill="#7c2d12"/>
+  <rect x="8" y="8" width="48" height="48" rx="8" fill="#a16207"/>
+  <text x="14" y="34" font-size="9" font-family="Arial" fill="#fff">March 2025</text>
+</svg>

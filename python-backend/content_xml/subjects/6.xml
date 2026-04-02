@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<subject>
+  <id>6</id>
+  <name>Science &amp; Technology</name>
+  <exam_id>UPSC</exam_id>
+  <icon>🔬</icon>
+  <total_chapters>6</total_chapters>
+  <priority_level>Medium Priority</priority_level>
+  <supported_exams_json>["UPSC CSE", "SSC", "RRB"]</supported_exams_json>
+  <preview_points_json>["Space Technology - ISRO", "Defence &amp; Nuclear Programs", "Biotechnology &amp; Health"]</preview_points_json>
+  <accent_color>#F43F5E</accent_color>
+</subject>

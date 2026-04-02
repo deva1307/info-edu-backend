@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="10" fill="#fdf2f8"/>
+  <rect x="8" y="10" width="48" height="44" rx="8" fill="#831843"/>
+  <text x="12" y="24" font-size="8" font-family="Arial" fill="#fde68a">106th Amendment</text>
+  <text x="12" y="38" font-size="7" font-family="Arial" fill="#fff">Nari Shakti</text>
+</svg>

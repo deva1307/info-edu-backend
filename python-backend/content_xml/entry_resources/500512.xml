@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<entry_resource>
+  <id>500512</id>
+  <chapter_entry_id>50051</chapter_entry_id>
+  <title>Protected Areas and Species: Core Concepts - Deep Revision</title>
+  <resource_type>document</resource_type>
+  <summary>Protected Areas and Species deep revision page</summary>
+  <meta_text>Doc | 8 pages</meta_text>
+  <thumbnail_url>http://localhost:8000/assets/judgements/landmark-2.svg</thumbnail_url>
+  <content_text>Protected Areas and Species: Core Concepts - Deep Revision for Environment &amp; Ecology.</content_text>
+  <display_order>2</display_order>
+  <article_html>&lt;article class="xml-article"&gt;
+  &lt;section class="resource-section"&gt;
+    &lt;h4&gt;Protected Areas and Species: Core Concepts - Deep Revision&lt;/h4&gt;
+    &lt;p&gt;This XML-backed page covers the most important ideas from Protected Areas and Species in Environment &amp; Ecology.&lt;/p&gt;
+    &lt;img class="resource-banner" src="http://localhost:8000/assets/judgements/landmark-2.svg" alt="Protected Areas and Species"&gt;
+  &lt;/section&gt;
+  &lt;section class="resource-section"&gt;
+    &lt;h4&gt;Study Flow&lt;/h4&gt;
+    &lt;ul&gt;&lt;li&gt;Start with the conceptual core of Protected Areas and Species.&lt;/li&gt;&lt;li&gt;Use protected areas and species: core concepts for quick revision before MCQs.&lt;/li&gt;&lt;li&gt;Link static concepts from Environment &amp; Ecology with exam application.&lt;/li&gt;&lt;/ul&gt;
+  &lt;/section&gt;
+  &lt;section class="resource-section"&gt;
+    &lt;h4&gt;Quick Revision&lt;/h4&gt;
+    &lt;p&gt;Read the concept once, revise facts twice, then move to PYQs and elimination practice.&lt;/p&gt;
+  &lt;/section&gt;
+&lt;/article&gt;</article_html>
+  <aside_html>&lt;div class="resource-sidecard"&gt;&lt;h5&gt;Resource Info&lt;/h5&gt;&lt;p&gt;Environment &amp; Ecology&lt;/p&gt;&lt;p style="margin-top:8px"&gt;Protected Areas and Species&lt;/p&gt;&lt;/div&gt;&lt;div class="resource-sidecard"&gt;&lt;h5&gt;How To Use&lt;/h5&gt;&lt;ul&gt;&lt;li&gt;Read the core explanation once.&lt;/li&gt;&lt;li&gt;Revise keywords and facts.&lt;/li&gt;&lt;li&gt;Use this for core concepts workflow.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;</aside_html>
+  <sections_json>[{"heading": "Overview", "body": "This resource explains Protected Areas and Species for Environment &amp; Ecology.", "image_url": "http://localhost:8000/assets/judgements/landmark-2.svg", "bullets": ["Core coverage: Protected Areas and Species", "Entry block: Core Concepts", "Built fully from XML source files."]}]</sections_json>
+</entry_resource>

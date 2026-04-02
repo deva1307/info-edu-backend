@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="10" fill="#eef2ff"/>
+  <path d="M18 18h28l-6 6h-8l-6 6h-8z" fill="#f43f5e"/>
+  <path d="M24 46h20" stroke="#6366f1" stroke-width="3"/>
+  <text x="22" y="40" font-size="8" font-family="Arial" fill="#111827">RPA 1950</text>
+</svg>

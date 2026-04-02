@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="10" fill="#f5f3ff"/>
+  <rect x="10" y="8" width="44" height="48" rx="8" fill="#ffffff" stroke="#ddd6fe"/>
+  <path d="M24 24v16M24 24c4 0 8-3 8-7M24 40c4 0 8 3 8 7" stroke="#6366f1" stroke-width="3" fill="none"/>
+  <text x="14" y="52" font-size="7" font-family="Arial" fill="#4f46e5">Audio Notes</text>
+</svg>

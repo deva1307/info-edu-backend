@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='utf-8'?>
+<content>
+  <main_topic>Maths</main_topic>
+  <unit_title>Unit -11 3D Geometry</unit_title>
+  <side_heading>3D Geometry</side_heading>
+  <subject>Maths</subject>
+  <source_drive_folder_id>1qqH4MvBmyhj9NeASicY-haVu8sTMZXsW</source_drive_folder_id>
+  <source_file>UNIT-11 Three_Dimensional_Geometry.docx</source_file>
+  <total_pages_detected>6</total_pages_detected>
+  <last_page_number>6</last_page_number>
+  <full_paragraph_count>93</full_paragraph_count>
+  <paragraph_count>8</paragraph_count>
+  <image_count>0</image_count>
+  <last_page_image_count>0</last_page_image_count>
+  <note />
+  <last_page_content>
+    <paragraph index="1">Plane through (1,2,3) with normal (2,3,4):</paragraph>
+    <paragraph index="2">2(x−1)+3(y−2)+4(z−3)=0</paragraph>
+    <paragraph index="3">10. Distance of a Point from a Plane</paragraph>
+    <paragraph index="4">The shortest distance from a point to a plane is measured along the perpendicular.</paragraph>
+    <paragraph index="5">Formula:</paragraph>
+    <paragraph index="6">Distance = |ax₁+by₁+cz₁+d| / √(a²+b²+c²)</paragraph>
+    <paragraph index="7">Example:</paragraph>
+    <paragraph index="8">Distance of (1,2,3) from plane 2x+3y+6z−6=0= |2+6+18−6| / √49 = 20/7</paragraph>
+  </last_page_content><full_content>
+    <paragraph index="1">THREE DIMENSIONAL GEOMETRY</paragraph>
+    <paragraph index="2">1. Introduction to Three Dimensional Geometry</paragraph>
+    <paragraph index="3">Three Dimensional Geometry is an important branch of mathematics that deals with the study of objects in space.</paragraph>
+    <paragraph index="4">Unlike plane geometry, which considers only two dimensions (length and breadth), three dimensional geometry includes height or depth as the third dimension.</paragraph>
+    <paragraph index="5">This branch helps us understand the position, shape, and size of objects in real life, such as buildings, satellites, machines, and physical systems.</paragraph>
+    <paragraph index="6">In competitive examinations three dimensional geometry plays a crucial role due to its applications in physics, engineering, and vector algebra.</paragraph>
+    <paragraph index="7">The concepts learned in this unit form the foundation for advanced topics like vectors, calculus in space, and mechanics. Hence, a clear understanding of 3D geometry is essential for problem solving accuracy and speed.</paragraph>
+    <paragraph index="8">Example:</paragraph>
+    <paragraph index="9">The position of an aircraft flying at a certain height cannot be represented in 2D geometry but requires 3D coordinates.</paragraph>
+    <paragraph index="10">2. Coordinate System in Three Dimensions</paragraph>
+    <paragraph index="11">In three dimensional coordinate geometry, the position of a point is described with reference to three mutually perpendicular axes.</paragraph>
+    <paragraph index="12">These axes are called the X-axis, Y-axis, and Z-axis.</paragraph>
+    <paragraph index="13">All three axes intersect at a common point known as the origin, represented by O(0,0,0).</paragraph>
+    <paragraph index="14">The axes divide the space into eight regions known as octants.</paragraph>
+    <paragraph index="15">Each octant represents a unique combination of positive and negative values of x, y, and z.</paragraph>
+    <paragraph index="16">A point in space is represented as P(x, y, z), where x, y, and z are distances from YZ-plane, ZX-plane, and XY-plane respectively.</paragraph>
+    <paragraph index="17">This system allows us to uniquely locate any point in space.</paragraph>
+    <paragraph index="18">Example:</paragraph>
+    <paragraph index="19">The point (3, −2, 5) lies in the octant where x and z are positive while y is negative.</paragraph>
+    <paragraph index="20">3. Distance Between Two Points in Space</paragraph>
+    <paragraph index="21">The distance between two points in three dimensional space represents the shortest path connecting them.</paragraph>
+    <paragraph index="22">This distance is calculated using the three dimensional distance formula, which is an extension of the two dimensional distance formula.</paragraph>
+    <paragraph index="23">It is derived using the Pythagoras theorem applied successively.</paragraph>
+    <paragraph index="24">This concept is widely used in problems involving shortest distance, magnitude of vectors, and geometry of space.</paragraph>
+    <paragraph index="25">Formula:</paragraph>
+    <paragraph index="26">If A(x₁, y₁, z₁) and B(x₂, y₂, z₂) are two points,</paragraph>
+    <paragraph index="27">AB = √[(x₂−x₁)² + (y₂−y₁)² + (z₂−z₁)²]</paragraph>
+    <paragraph index="28">Example:</paragraph>
+    <paragraph index="29">Find the distance between A(2,3,4) and B(6,7,8).</paragraph>
+    <paragraph index="30">Solution:</paragraph>
+    <paragraph index="31">AB = √[(6−2)² + (7−3)² + (8−4)²] = √(16 + 16 + 16)= √48 = 4√3</paragraph>
+    <paragraph index="32">4. Section Formula in Three Dimensions</paragraph>
+    <paragraph index="33">The section formula is used to find the coordinates of a point that divides the line joining two given points in a given ratio. This division may be internal or external.</paragraph>
+    <paragraph index="34">The formula is based on the concept of weighted averages of coordinates.</paragraph>
+    <paragraph index="35">This concept is very useful in coordinate geometry and vector problems.</paragraph>
+    <paragraph index="36">Formula:</paragraph>
+    <paragraph index="37">If point P divides the line joining A(x₁,y₁,z₁) and B(x₂,y₂,z₂) internally in the ratio m:n, then P = ((mx₂+nx₁)/(m+n), (my₂+ny₁)/(m+n), (mz₂+nz₁)/(m+n))</paragraph>
+    <paragraph index="38">Example:</paragraph>
+    <paragraph index="39">Find the point dividing A(1,2,3) and B(4,5,6) in the ratio 2:1.</paragraph>
+    <paragraph index="40">P = ((2×4+1×1)/3, (2×5+1×2)/3, (2×6+1×3)/3)= (3, 4, 5)</paragraph>
+    <paragraph index="41">5. Direction Ratios of a Line</paragraph>
+    <paragraph index="42">Direction ratios are a set of three numbers that are proportional to the direction of a line in space.</paragraph>
+    <paragraph index="43">They indicate how much the line moves along each axis.</paragraph>
+    <paragraph index="44">Direction ratios are not unique; multiplying them by any non-zero constant gives another valid set. They are very useful in finding angles between lines and equations of lines.</paragraph>
+    <paragraph index="45">Formula:</paragraph>
+    <paragraph index="46">If a line passes through A(x₁,y₁,z₁) and B(x₂,y₂,z₂),</paragraph>
+    <paragraph index="47">Direction ratios = (x₂−x₁, y₂−y₁, z₂−z₁)</paragraph>
+    <paragraph index="48">Example:</paragraph>
+    <paragraph index="49">For points A(1,1,1) and B(3,5,7),</paragraph>
+    <paragraph index="50">DRs = (2,4,6)</paragraph>
+    <paragraph index="51">6. Direction Cosines of a Line</paragraph>
+    <paragraph index="52">Direction cosines are the cosines of the angles made by a line with the coordinate axes.</paragraph>
+    <paragraph index="53">If a line makes angles α, β, γ with X, Y, and Z axes respectively, then its direction cosines are l, m, and n.</paragraph>
+    <paragraph index="54">Unlike direction ratios, direction cosines are unique. They satisfy an important relation.</paragraph>
+    <paragraph index="55">Formula:</paragraph>
+    <paragraph index="56">l = cosα, m = cosβ, n = cosγ</paragraph>
+    <paragraph index="57">l² + m² + n² = 1</paragraph>
+    <paragraph index="58">Example:</paragraph>
+    <paragraph index="59">If DRs of a line are (2,3,6),</paragraph>
+    <paragraph index="60">DCs = (2/7, 3/7, 6/7)</paragraph>
+    <paragraph index="61">7. Angle Between Two Lines</paragraph>
+    <paragraph index="62">The angle between two lines in space is determined using their direction ratios or direction cosines.</paragraph>
+    <paragraph index="63">This concept helps in identifying whether lines are parallel, perpendicular, or inclined.</paragraph>
+    <paragraph index="64">Formula:</paragraph>
+    <paragraph index="65">cosθ = (a₁a₂ + b₁b₂ + c₁c₂) / [√(a₁²+b₁²+c₁²) √(a₂²+b₂²+c₂²)]</paragraph>
+    <paragraph index="66">Example:</paragraph>
+    <paragraph index="67">For lines with DRs (1,2,3) and (3,2,1),</paragraph>
+    <paragraph index="68">cosθ = (3+4+3)/(√14 × √14) = 10/14 = 5/7</paragraph>
+    <paragraph index="69">8. Equation of a Line in Space</paragraph>
+    <paragraph index="70">The equation of a line in space represents all points lying on that line.</paragraph>
+    <paragraph index="71">It can be written in vector form or Cartesian form.</paragraph>
+    <paragraph index="72">The equation requires a point on the line and a direction vector.</paragraph>
+    <paragraph index="73">Vector Form:</paragraph>
+    <paragraph index="74">r = a + λb</paragraph>
+    <paragraph index="75">Cartesian Form:(x−x₁)/a = (y−y₁)/b = (z−z₁)/c</paragraph>
+    <paragraph index="76">Example:</paragraph>
+    <paragraph index="77">Line passing through (1,2,3) with direction ratios (2,3,4):(x−1)/2 = (y−2)/3 = (z−3)/4</paragraph>
+    <paragraph index="78">9. Equation of a Plane</paragraph>
+    <paragraph index="79">A plane is a flat two-dimensional surface extending infinitely in space.</paragraph>
+    <paragraph index="80">The equation of a plane is written using its normal vector.</paragraph>
+    <paragraph index="81">General Form:</paragraph>
+    <paragraph index="82">ax + by + cz + d = 0</paragraph>
+    <paragraph index="83">Plane through a point:</paragraph>
+    <paragraph index="84">a(x−x₁)+b(y−y₁)+c(z−z₁)=0</paragraph>
+    <paragraph index="85">Example:</paragraph>
+    <paragraph index="86">Plane through (1,2,3) with normal (2,3,4):</paragraph>
+    <paragraph index="87">2(x−1)+3(y−2)+4(z−3)=0</paragraph>
+    <paragraph index="88">10. Distance of a Point from a Plane</paragraph>
+    <paragraph index="89">The shortest distance from a point to a plane is measured along the perpendicular.</paragraph>
+    <paragraph index="90">Formula:</paragraph>
+    <paragraph index="91">Distance = |ax₁+by₁+cz₁+d| / √(a²+b²+c²)</paragraph>
+    <paragraph index="92">Example:</paragraph>
+    <paragraph index="93">Distance of (1,2,3) from plane 2x+3y+6z−6=0= |2+6+18−6| / √49 = 20/7</paragraph>
+  </full_content><images />
+  <full_text>THREE DIMENSIONAL GEOMETRY 1. Introduction to Three Dimensional Geometry Three Dimensional Geometry is an important branch of mathematics that deals with the study of objects in space. Unlike plane geometry, which considers only two dimensions (length and breadth), three dimensional geometry includes height or depth as the third dimension. This branch helps us understand the position, shape, and size of objects in real life, such as buildings, satellites, machines, and physical systems. In competitive examinations three dimensional geometry plays a crucial role due to its applications in physics, engineering, and vector algebra. The concepts learned in this unit form the foundation for advanced topics like vectors, calculus in space, and mechanics. Hence, a clear understanding of 3D geometry is essential for problem solving accuracy and speed. Example: The position of an aircraft flying at a certain height cannot be represented in 2D geometry but requires 3D coordinates. 2. Coordinate System in Three Dimensions In three dimensional coordinate geometry, the position of a point is described with reference to three mutually perpendicular axes. These axes are called the X-axis, Y-axis, and Z-axis. All three axes intersect at a common point known as the origin, represented by O(0,0,0). The axes divide the space into eight regions known as octants. Each octant represents a unique combination of positive and negative values of x, y, and z. A point in space is represented as P(x, y, z), where x, y, and z are distances from YZ-plane, ZX-plane, and XY-plane respectively. This system allows us to uniquely locate any point in space. Example: The point (3, −2, 5) lies in the octant where x and z are positive while y is negative. 3. Distance Between Two Points in Space The distance between two points in three dimensional space represents the shortest path connecting them. This distance is calculated using the three dimensional distance formula, which is an extension of the two dimensional distance formula. It is derived using the Pythagoras theorem applied successively. This concept is widely used in problems involving shortest distance, magnitude of vectors, and geometry of space. Formula: If A(x₁, y₁, z₁) and B(x₂, y₂, z₂) are two points, AB = √[(x₂−x₁)² + (y₂−y₁)² + (z₂−z₁)²] Example: Find the distance between A(2,3,4) and B(6,7,8). Solution: AB = √[(6−2)² + (7−3)² + (8−4)²] = √(16 + 16 + 16)= √48 = 4√3 4. Section Formula in Three Dimensions The section formula is used to find the coordinates of a point that divides the line joining two given points in a given ratio. This division may be internal or external. The formula is based on the concept of weighted averages of coordinates. This concept is very useful in coordinate geometry and vector problems. Formula: If point P divides the line joining A(x₁,y₁,z₁) and B(x₂,y₂,z₂) internally in the ratio m:n, then P = ((mx₂+nx₁)/(m+n), (my₂+ny₁)/(m+n), (mz₂+nz₁)/(m+n)) Example: Find the point dividing A(1,2,3) and B(4,5,6) in the ratio 2:1. P = ((2×4+1×1)/3, (2×5+1×2)/3, (2×6+1×3)/3)= (3, 4, 5) 5. Direction Ratios of a Line Direction ratios are a set of three numbers that are proportional to the direction of a line in space. They indicate how much the line moves along each axis. Direction ratios are not unique; multiplying them by any non-zero constant gives another valid set. They are very useful in finding angles between lines and equations of lines. Formula: If a line passes through A(x₁,y₁,z₁) and B(x₂,y₂,z₂), Direction ratios = (x₂−x₁, y₂−y₁, z₂−z₁) Example: For points A(1,1,1) and B(3,5,7), DRs = (2,4,6) 6. Direction Cosines of a Line Direction cosines are the cosines of the angles made by a line with the coordinate axes. If a line makes angles α, β, γ with X, Y, and Z axes respectively, then its direction cosines are l, m, and n. Unlike direction ratios, direction cosines are unique. They satisfy an important relation. Formula: l = cosα, m = cosβ, n = cosγ l² + m² + n² = 1 Example: If DRs of a line are (2,3,6), DCs = (2/7, 3/7, 6/7) 7. Angle Between Two Lines The angle between two lines in space is determined using their direction ratios or direction cosines. This concept helps in identifying whether lines are parallel, perpendicular, or inclined. Formula: cosθ = (a₁a₂ + b₁b₂ + c₁c₂) / [√(a₁²+b₁²+c₁²) √(a₂²+b₂²+c₂²)] Example: For lines with DRs (1,2,3) and (3,2,1), cosθ = (3+4+3)/(√14 × √14) = 10/14 = 5/7 8. Equation of a Line in Space The equation of a line in space represents all points lying on that line. It can be written in vector form or Cartesian form. The equation requires a point on the line and a direction vector. Vector Form: r = a + λb Cartesian Form:(x−x₁)/a = (y−y₁)/b = (z−z₁)/c Example: Line passing through (1,2,3) with direction ratios (2,3,4):(x−1)/2 = (y−2)/3 = (z−3)/4 9. Equation of a Plane A plane is a flat two-dimensional surface extending infinitely in space. The equation of a plane is written using its normal vector. General Form: ax + by + cz + d = 0 Plane through a point: a(x−x₁)+b(y−y₁)+c(z−z₁)=0 Example: Plane through (1,2,3) with normal (2,3,4): 2(x−1)+3(y−2)+4(z−3)=0 10. Distance of a Point from a Plane The shortest distance from a point to a plane is measured along the perpendicular. Formula: Distance = |ax₁+by₁+cz₁+d| / √(a²+b²+c²) Example: Distance of (1,2,3) from plane 2x+3y+6z−6=0= |2+6+18−6| / √49 = 20/7</full_text>
+  <last_page_text>Plane through (1,2,3) with normal (2,3,4): 2(x−1)+3(y−2)+4(z−3)=0 10. Distance of a Point from a Plane The shortest distance from a point to a plane is measured along the perpendicular. Formula: Distance = |ax₁+by₁+cz₁+d| / √(a²+b²+c²) Example: Distance of (1,2,3) from plane 2x+3y+6z−6=0= |2+6+18−6| / √49 = 20/7</last_page_text>
+</content>

@@ -1,0 +1,529 @@
+<?xml version='1.0' encoding='utf-8'?>
+<content>
+  <main_topic>Maths</main_topic>
+  <unit_title>Unit -12 Vector Algebra</unit_title>
+  <side_heading>Vector Algebra</side_heading>
+  <subject>Maths</subject>
+  <source_drive_folder_id>1xBguxUbhCGc-4MD3Ur5t6N_gfIweb-XQ</source_drive_folder_id>
+  <source_file>UNIT-12 Vector Algebra.docx</source_file>
+  <total_pages_detected>19</total_pages_detected>
+  <last_page_number>19</last_page_number>
+  <full_paragraph_count>501</full_paragraph_count>
+  <paragraph_count>7</paragraph_count>
+  <image_count>0</image_count>
+  <last_page_image_count>0</last_page_image_count>
+  <note />
+  <last_page_content>
+    <paragraph index="1">V=∣A⋅(B×C)∣</paragraph>
+    <paragraph index="2">Properties:</paragraph>
+    <paragraph index="3">A⋅(B×C)=B⋅(C×A)=C⋅(A×B)</paragraph>
+    <paragraph index="4">If zero → vectors are coplanar</paragraph>
+    <paragraph index="5">3.2 Example: Volume Calculation</paragraph>
+    <paragraph index="6">A=i,B=j,C=k</paragraph>
+    <paragraph index="7">B×C=j×k=i A⋅(B×C)=i⋅i=1 Volume of unit cube = 1</paragraph>
+  </last_page_content><full_content>
+    <paragraph index="1">Vector Algebra</paragraph>
+    <paragraph index="2">Introduction</paragraph>
+    <paragraph index="3">Vector Algebra is an important branch of mathematics that focuses on the study and manipulation of quantities known as vectors, which possess both magnitude (size or numerical value) and direction. Many physical quantities in nature cannot be fully described using numbers alone; they also require information about the direction in which they act. Vector algebra provides a systematic mathematical framework to represent, analyze, and combine such quantities efficiently.</paragraph>
+    <paragraph index="4">In contrast to scalar quantities, which are completely described by magnitude only (such as mass, temperature, energy, and time), vector quantities require both magnitude and direction for their complete specification. Examples include displacement, velocity, acceleration, force, momentum, and electric field. For instance, a displacement of 10 m is incomplete unless the direction (north, east, upward, etc.) is also mentioned.</paragraph>
+    <paragraph index="5">Vector algebra plays a crucial role in physics and engineering, especially in areas like mechanics, electromagnetism, fluid dynamics, and rotational motion. It allows complex physical situations involving multiple forces or motions acting in different directions to be simplified into mathematical expressions that are easier to understand and solve. Using vector methods, quantities acting in three-dimensional space can be resolved into components along mutually perpendicular axes, making calculations more manageable.</paragraph>
+    <paragraph index="6">Another important feature of vector algebra is its ability to represent vectors both geometrically and analytically. Geometrically, vectors are shown as directed line segments, while analytically they are expressed using components and unit vectors along coordinate axes. This dual representation strengthens conceptual understanding and enhances problem-solving accuracy in examinations.</paragraph>
+    <paragraph index="7">Overall, vector algebra serves as a foundation for advanced topics in mathematics and physics. A strong understanding of vector concepts is essential for studying motion in a plane, laws of motion, work, energy, fields, and higher-dimensional geometry. Due to its wide range of applications and logical structure, vector algebra is considered a high-scoring .</paragraph>
+    <paragraph index="8">Representation of Vectors</paragraph>
+    <paragraph index="9">A vector is commonly represented graphically and analytically so that both its magnitude and direction are clearly conveyed. This dual representation helps in visual understanding as well as in mathematical problem-solving.</paragraph>
+    <paragraph index="10">Graphical Representation</paragraph>
+    <paragraph index="11">Graphically, a vector is represented by a directed line segment drawn from an initial point to a terminal point.</paragraph>
+    <paragraph index="12">Length of the line segment represents the magnitude of the vector.</paragraph>
+    <paragraph index="13">Arrowhead indicates the direction in which the vector acts.</paragraph>
+    <paragraph index="14">The starting point is called the tail, and the ending point is called the head.</paragraph>
+    <paragraph index="15">For example, a vector representing displacement can be drawn as an arrow pointing in the direction of motion, with its length proportional to the distance moved.</paragraph>
+    <paragraph index="16">Notation of Vectors</paragraph>
+    <paragraph index="17">Vectors are denoted in several standard ways:</paragraph>
+    <paragraph index="18">Boldface notation:</paragraph>
+    <paragraph index="19">A vector is written using bold letters, such as 𝐀, 𝐁, or 𝐯. This notation is widely used in printed texts and textbooks.</paragraph>
+    <paragraph index="20">Arrow notation:</paragraph>
+    <paragraph index="21">A vector is represented by placing an arrow above the symbol, such as →A or →AB.</paragraph>
+    <paragraph index="22">Here, →AB represents the vector directed from point A to point B.</paragraph>
+    <paragraph index="23">Both notations clearly distinguish vectors from scalar quantities.</paragraph>
+    <paragraph index="24">Analytical Representation Using Unit Vectors</paragraph>
+    <paragraph index="25">In three-dimensional Cartesian coordinates, a vector can be expressed in terms of unit vectors along the coordinate axes.</paragraph>
+    <paragraph index="26">The standard unit vectors are:</paragraph>
+    <paragraph index="27">î along the x-axis</paragraph>
+    <paragraph index="28">ĵ along the y-axis</paragraph>
+    <paragraph index="29">k̂ along the z-axis</paragraph>
+    <paragraph index="30">Each unit vector has a magnitude of 1 and points in the positive direction of its respective axis.</paragraph>
+    <paragraph index="31">A vector 𝐀 can be written as:</paragraph>
+    <paragraph index="32">A=axi+ayj+azk</paragraph>
+    <paragraph index="33">Where:</paragraph>
+    <paragraph index="34">ax, ay, and azare the components of the vector along the x, y, and z axes respectively.</paragraph>
+    <paragraph index="35">These components determine how much of the vector lies in each direction.</paragraph>
+    <paragraph index="36">Types of Vectors</paragraph>
+    <paragraph index="37">Vectors can be classified in several ways depending on their magnitude, direction, point of application, and geometric relationship with other vectors. This classification is extremely useful in physics and mathematics because it helps in simplifying vector operations and understanding physical situations such as motion, forces, and fields.</paragraph>
+    <paragraph index="38">1. Zero Vector</paragraph>
+    <paragraph index="39">A zero vector is a vector whose magnitude is zero.</paragraph>
+    <paragraph index="40">Since its magnitude is zero, it does not have a definite direction.</paragraph>
+    <paragraph index="41">It is represented by 0.</paragraph>
+    <paragraph index="42">Graphically, it is represented by a point.</paragraph>
+    <paragraph index="43">Properties</paragraph>
+    <paragraph index="44">Acts as the additive identity in vector addition.</paragraph>
+    <paragraph index="45">A+0=A</paragraph>
+    <paragraph index="46">Indicates a state of no displacement, no velocity, or no net force.</paragraph>
+    <paragraph index="47">Physical Significance</paragraph>
+    <paragraph index="48">If the net force on a body is zero, the resultant force vector is a zero vector.</paragraph>
+    <paragraph index="49">When initial and final positions are the same, displacement is a zero vector.</paragraph>
+    <paragraph index="50">2. Unit Vector</paragraph>
+    <paragraph index="51">A unit vector is a vector having a magnitude equal to unity (1).</paragraph>
+    <paragraph index="52">It specifies only direction, not magnitude.</paragraph>
+    <paragraph index="53">Represented by placing a hat (^) symbol over the vector.</paragraph>
+    <paragraph index="54">Standard Unit Vectors</paragraph>
+    <paragraph index="55">i→ along the positive x-axis</paragraph>
+    <paragraph index="56">j→ along the positive y-axis</paragraph>
+    <paragraph index="57">k→ along the positive z-axis</paragraph>
+    <paragraph index="58">Each of these has magnitude 1 and they are mutually perpendicular.</paragraph>
+    <paragraph index="59">Use of Unit Vectors</paragraph>
+    <paragraph index="60">Any vector Acan be written as:</paragraph>
+    <paragraph index="61">A=∣A∣A</paragraph>
+    <paragraph index="62">where Ais the unit vector in the direction of A.</paragraph>
+    <paragraph index="63">Importance</paragraph>
+    <paragraph index="64">Simplifies vector calculations</paragraph>
+    <paragraph index="65">Essential for expressing vectors in component form</paragraph>
+    <paragraph index="66">Widely used in mechanics and electromagnetism</paragraph>
+    <paragraph index="67">3. Equal Vectors</paragraph>
+    <paragraph index="68">Two or more vectors are called equal vectors if they have:</paragraph>
+    <paragraph index="69">Same magnitude</paragraph>
+    <paragraph index="70">Same direction</paragraph>
+    <paragraph index="71">Their initial points may differ, but their length and orientation must be identical.</paragraph>
+    <paragraph index="72">Key Point</paragraph>
+    <paragraph index="73">Position does not matter-only magnitude and direction do.</paragraph>
+    <paragraph index="74">Example</paragraph>
+    <paragraph index="75">Two cars moving with the same speed in the same direction have equal velocity vectors.</paragraph>
+    <paragraph index="76">4. Negative Vectors</paragraph>
+    <paragraph index="77">Two vectors are said to be negative vectors of each other when:</paragraph>
+    <paragraph index="78">They have equal magnitude</paragraph>
+    <paragraph index="79">They point in opposite directions</paragraph>
+    <paragraph index="80">If Ais a vector, then −A is its negative.</paragraph>
+    <paragraph index="81">Graphical Meaning</paragraph>
+    <paragraph index="82">Both vectors are of the same length</paragraph>
+    <paragraph index="83">Arrowheads point in opposite directions</paragraph>
+    <paragraph index="84">Physical Meaning</paragraph>
+    <paragraph index="85">If a force acts upward, its negative vector acts downward with the same strength.</paragraph>
+    <paragraph index="86">Used in vector subtraction:</paragraph>
+    <paragraph index="87">A-B=A+(-B)</paragraph>
+    <paragraph index="88">5. Collinear Vectors</paragraph>
+    <paragraph index="89">Vectors are called collinear vectors if they lie along the same straight line.</paragraph>
+    <paragraph index="90">They may act in the same direction or in opposite directions.</paragraph>
+    <paragraph index="91">One vector can be expressed as a scalar multiple of the other.</paragraph>
+    <paragraph index="92">Mathematical Form</paragraph>
+    <paragraph index="93">B=λA</paragraph>
+    <paragraph index="94">where λis a scalar.</paragraph>
+    <paragraph index="95">Examples</paragraph>
+    <paragraph index="96">Forces acting along a stretched rope</paragraph>
+    <paragraph index="97">Motion along a straight road</paragraph>
+    <paragraph index="98">6. Coplanar Vectors</paragraph>
+    <paragraph index="99">Vectors are said to be coplanar if they lie in the same plane.</paragraph>
+    <paragraph index="100">Their lines of action are confined to one plane.</paragraph>
+    <paragraph index="101">All vectors in two-dimensional motion are coplanar.</paragraph>
+    <paragraph index="102">Examples</paragraph>
+    <paragraph index="103">Forces acting on a book resting on a table</paragraph>
+    <paragraph index="104">Velocity vectors in circular motion in a plane</paragraph>
+    <paragraph index="105">Special Case</paragraph>
+    <paragraph index="106">Three or more vectors are coplanar if the scalar triple product is zero:</paragraph>
+    <paragraph index="107">A⋅(B×C)=0</paragraph>
+    <paragraph index="108">Position Vector</paragraph>
+    <paragraph index="109">A position vector is a vector that describes the location of a point in space with respect to a fixed reference point, usually the origin of a coordinate system. It provides both the distance of the point from the origin and the direction in which the point lies.</paragraph>
+    <paragraph index="110">Consider a three-dimensional Cartesian coordinate system with origin O(0, 0, 0). If P(x, y, z) is any point in space, then the vector drawn from O to P is called the position vector of point P and is denoted by OP.</paragraph>
+    <paragraph index="111">Mathematical Expression</paragraph>
+    <paragraph index="112">The position vector of point P(x, y, z) is given by:</paragraph>
+    <paragraph index="113">OP=xi+yj+zk</paragraph>
+    <paragraph index="114">where:</paragraph>
+    <paragraph index="115">x, y, z are the coordinates of point P</paragraph>
+    <paragraph index="116">i, j, kare unit vectors along the x-, y-, and z-axes respectively</paragraph>
+    <paragraph index="117">Each term represents the contribution of the point along a particular axis.</paragraph>
+    <paragraph index="118">Magnitude of Position Vector</paragraph>
+    <paragraph index="119">The magnitude of the position vector gives the distance of point P from the origin:</paragraph>
+    <paragraph index="120">∣OP∣=x2+y2+z2</paragraph>
+    <paragraph index="121">This shows how far the point lies from the origin in three-dimensional space.</paragraph>
+    <paragraph index="122">Geometrical Interpretation</paragraph>
+    <paragraph index="123">The position vector starts at the origin and ends at the given point.</paragraph>
+    <paragraph index="124">Its direction is from the origin toward the point.</paragraph>
+    <paragraph index="125">Its length is proportional to the distance of the point from the origin.</paragraph>
+    <paragraph index="126">Special Cases</paragraph>
+    <paragraph index="127">If the point lies on the x-axis, then y=z=0, and OP=xi</paragraph>
+    <paragraph index="128">If the point lies in the x-y plane, then z=0</paragraph>
+    <paragraph index="129">If x=y=z=0, the position vector becomes the zero vector</paragraph>
+    <paragraph index="130">Physical and Mathematical Significance</paragraph>
+    <paragraph index="131">Position vectors are used to describe the position of particles in mechanics.</paragraph>
+    <paragraph index="132">They help in defining displacement vectors, which are obtained as the difference of two position vectors.</paragraph>
+    <paragraph index="133">Position vectors form the foundation for studying motion in one, two, and three dimensions.</paragraph>
+    <paragraph index="134">Example</paragraph>
+    <paragraph index="135">If a point P(3, −2, 5) is given, its position vector is:</paragraph>
+    <paragraph index="136">OP=3i-2j+5k</paragraph>
+    <paragraph index="137">Magnitude of a Vector</paragraph>
+    <paragraph index="138">The magnitude of a vector represents its length or size and indicates how large the vector quantity is, irrespective of its direction. It is a scalar quantity, meaning it has only numerical value and no direction, even though it is derived from a vector.</paragraph>
+    <paragraph index="139">Consider a vector Aexpressed in component form as:</paragraph>
+    <paragraph index="140">A=ai+bj+ck</paragraph>
+    <paragraph index="141">where:</paragraph>
+    <paragraph index="142">a, b, and care the components of the vector along the x-axis, y-axis, and z-axis respectively,</paragraph>
+    <paragraph index="143">i, j, and kare the unit vectors along the corresponding axes.</paragraph>
+    <paragraph index="144">Formula for Magnitude</paragraph>
+    <paragraph index="145">The magnitude of vector Ais given by:</paragraph>
+    <paragraph index="146">∣A∣=a2+b2+c2</paragraph>
+    <paragraph index="147">This formula is derived using the Pythagorean theorem in three-dimensional space, as the components of the vector along the three axes are mutually perpendicular.</paragraph>
+    <paragraph index="148">Geometrical Interpretation</paragraph>
+    <paragraph index="149">Geometrically, the magnitude of a vector represents the distance between the initial point and the terminal point of the vector. In three dimensions, the components a, b, and cform the sides of a rectangular box, and the vector magnitude corresponds to the length of its space diagonal.</paragraph>
+    <paragraph index="150">Special Cases</paragraph>
+    <paragraph index="151">Two-Dimensional Vector:</paragraph>
+    <paragraph index="152">If the vector lies in the x-y plane, then c=0, and:</paragraph>
+    <paragraph index="153">∣A∣=a2+b2</paragraph>
+    <paragraph index="154">Unit Vector:</paragraph>
+    <paragraph index="155">For a unit vector, the magnitude is always:</paragraph>
+    <paragraph index="156">∣A∣=1</paragraph>
+    <paragraph index="157">Zero Vector:</paragraph>
+    <paragraph index="158">For a zero vector, all components are zero, so:</paragraph>
+    <paragraph index="159">∣0∣=0</paragraph>
+    <paragraph index="160">Physical Significance</paragraph>
+    <paragraph index="161">The magnitude of a displacement vector gives the actual distance moved in a straight line.</paragraph>
+    <paragraph index="162">The magnitude of a velocity vector gives the speed of an object.</paragraph>
+    <paragraph index="163">The magnitude of a force vector gives the strength of the force.</paragraph>
+    <paragraph index="164">Importance in Problem Solving</paragraph>
+    <paragraph index="165">Used to calculate unit vectors</paragraph>
+    <paragraph index="166">A=A∣A∣</paragraph>
+    <paragraph index="167">Essential in finding angles between vectors</paragraph>
+    <paragraph index="168">Required in dot and cross product calculations</paragraph>
+    <paragraph index="169">Example</paragraph>
+    <paragraph index="170">Given Vector</paragraph>
+    <paragraph index="171">Let the vector be:</paragraph>
+    <paragraph index="172">A=3i+4j+12k</paragraph>
+    <paragraph index="173">Formula for Magnitude</paragraph>
+    <paragraph index="174">For a vector</paragraph>
+    <paragraph index="175">A=ai+bj+ck</paragraph>
+    <paragraph index="176">The magnitude is:</paragraph>
+    <paragraph index="177">∣A∣=a2+b2+c2</paragraph>
+    <paragraph index="178">Substitute the Values</paragraph>
+    <paragraph index="179">Here:</paragraph>
+    <paragraph index="180">a=3</paragraph>
+    <paragraph index="181">b=4</paragraph>
+    <paragraph index="182">c=12</paragraph>
+    <paragraph index="183">∣A∣=32+42+122 ∣A∣=9+16+144 ∣A∣=169</paragraph>
+    <paragraph index="184">Final Answer</paragraph>
+    <paragraph index="185">∣A∣=13</paragraph>
+    <paragraph index="186">Interpretation</paragraph>
+    <paragraph index="187">The vector has a length (magnitude) of 13 units.</paragraph>
+    <paragraph index="188">This value represents how long the vector is in three-dimensional space, irrespective of its direction.</paragraph>
+    <paragraph index="189">Direction Cosines and Direction Ratios</paragraph>
+    <paragraph index="190">When a vector is placed in three-dimensional space, it makes certain angles with the coordinate axes (x, y, and z). The cosines of these angles give important information about the orientation of the vector in space. These quantities are called direction cosines, and the related proportional quantities are called direction ratios.</paragraph>
+    <paragraph index="191">Angles Made by a Vector with Coordinate Axes</paragraph>
+    <paragraph index="192">Consider a vector</paragraph>
+    <paragraph index="193">A=ai+bj+ck</paragraph>
+    <paragraph index="194">Let this vector make angles:</paragraph>
+    <paragraph index="195">α with the positive x-axis</paragraph>
+    <paragraph index="196">β with the positive y-axis</paragraph>
+    <paragraph index="197">γ with the positive z-axis</paragraph>
+    <paragraph index="198">These angles determine the direction of the vector in space.</paragraph>
+    <paragraph index="199">Direction Cosines</paragraph>
+    <paragraph index="200">The direction cosines of a vector are defined as the cosines of the angles made by the vector with the coordinate axes.</paragraph>
+    <paragraph index="201">They are given by:</paragraph>
+    <paragraph index="202">cos⁡α=a∣A∣,cos⁡β=b∣A∣,cos⁡γ=c∣A∣</paragraph>
+    <paragraph index="203">where:</paragraph>
+    <paragraph index="204">∣A∣=a2+b2+c2</paragraph>
+    <paragraph index="205">Meaning</paragraph>
+    <paragraph index="206">Direction cosines tell us how much the vector is inclined towards each axis.</paragraph>
+    <paragraph index="207">Larger cosine value → vector is closer to that axis.</paragraph>
+    <paragraph index="208">If a direction cosine is zero, the vector is perpendicular to that axis.</paragraph>
+    <paragraph index="209">Important Relation Between Direction Cosines</paragraph>
+    <paragraph index="210">The direction cosines always satisfy the identity:</paragraph>
+    <paragraph index="211">cos⁡2α+cos⁡2β+cos⁡2γ=1</paragraph>
+    <paragraph index="212">Reason</paragraph>
+    <paragraph index="213">This relation comes directly from the magnitude of the vector and ensures that the vector has a definite direction in space.</paragraph>
+    <paragraph index="214">Direction Ratios</paragraph>
+    <paragraph index="215">The numbers a, b, c in the vector</paragraph>
+    <paragraph index="216">A=ai+bj+ck</paragraph>
+    <paragraph index="217">are called the direction ratios of the vector.</paragraph>
+    <paragraph index="218">Definition</paragraph>
+    <paragraph index="219">Direction ratios are any three numbers proportional to the direction cosines of a vector.</paragraph>
+    <paragraph index="220">If:</paragraph>
+    <paragraph index="221">l=cos⁡α,m=cos⁡β,n=cos⁡γ</paragraph>
+    <paragraph index="222">Then:</paragraph>
+    <paragraph index="223">a:b:c=l:m:n</paragraph>
+    <paragraph index="224">Example 1: Finding Direction Cosines</paragraph>
+    <paragraph index="225">Given:</paragraph>
+    <paragraph index="226">A=2i-3j+6k</paragraph>
+    <paragraph index="227">Step 1: Find magnitude</paragraph>
+    <paragraph index="228">∣A∣=22+(-3)2+62=4+9+36=49=7</paragraph>
+    <paragraph index="229">Step 2: Find direction cosines</paragraph>
+    <paragraph index="230">cos⁡α=27,cos⁡β=-37,cos⁡γ=67</paragraph>
+    <paragraph index="231">Verification</paragraph>
+    <paragraph index="232">272+-372+672=4+9+3649=1</paragraph>
+    <paragraph index="233">Example 2: Finding Angles with Coordinate Axes</paragraph>
+    <paragraph index="234">Consider a vector Awhose direction cosines are given as:</paragraph>
+    <paragraph index="235">cos⁡α=27,cos⁡β=-37,cos⁡γ=67</paragraph>
+    <paragraph index="236">Step 1: Find the Angles with Axes</paragraph>
+    <paragraph index="237">The angles made by the vector with the x, y, and z axes are obtained by taking the inverse cosine of the direction cosines:</paragraph>
+    <paragraph index="238">α=cos⁡-127 β=cos⁡-1-37 γ=cos⁡-167</paragraph>
+    <paragraph index="239">Step 2: Interpretation of the Angles</paragraph>
+    <paragraph index="240">α is the angle between the vector and the positive x-axis</paragraph>
+    <paragraph index="241">β is the angle between the vector and the positive y-axis</paragraph>
+    <paragraph index="242">γ is the angle between the vector and the positive z-axis</paragraph>
+    <paragraph index="243">Since cosβis negative, the angle β is greater than 90°, indicating that the vector has a component in the negative y-direction.</paragraph>
+    <paragraph index="244">Step 3: Verification Condition</paragraph>
+    <paragraph index="245">Direction cosines must satisfy the relation:</paragraph>
+    <paragraph index="246">cos⁡2α+cos⁡2β+cos⁡2γ=1</paragraph>
+    <paragraph index="247">Substituting the values:</paragraph>
+    <paragraph index="248">272+-372+672=4+9+3649=4949=1</paragraph>
+    <paragraph index="249">Hence, the given direction cosines are valid.</paragraph>
+    <paragraph index="250">Final Answer</paragraph>
+    <paragraph index="251">The vector makes the following angles with the coordinate axes:</paragraph>
+    <paragraph index="252">α=cos⁡-127,β=cos⁡-1-37,γ=cos⁡-167</paragraph>
+    <paragraph index="253">These values represent the actual angles made by the vector with the x, y, and z axes respectively.</paragraph>
+    <paragraph index="254">Vector Operations: Algebraic Structure</paragraph>
+    <paragraph index="255">Vector operations describe how vectors can be combined, modified, and analyzed mathematically. These operations follow specific algebraic laws and form the foundation for solving problems in mechanics, electromagnetism, and geometry. The main vector operations are vector addition, vector subtraction, scalar multiplication, scalar (dot) product, and vector (cross) product.</paragraph>
+    <paragraph index="256">1. Vector Addition</paragraph>
+    <paragraph index="257">Definition</paragraph>
+    <paragraph index="258">Vector addition is the process of combining two or more vectors to obtain a resultant vector.</paragraph>
+    <paragraph index="259">If Aand Bare two vectors, then:</paragraph>
+    <paragraph index="260">R=A+B</paragraph>
+    <paragraph index="261">Geometrical Methods</paragraph>
+    <paragraph index="262">(a) Triangle Law of Vector Addition</paragraph>
+    <paragraph index="263">Place the tail of vector Bat the head of vector A.</paragraph>
+    <paragraph index="264">The resultant vector Ris drawn from the tail of Ato the head of B.</paragraph>
+    <paragraph index="265">(b) Parallelogram Law</paragraph>
+    <paragraph index="266">When two vectors act at the same point, the diagonal of the parallelogram formed represents the resultant.</paragraph>
+    <paragraph index="267">Analytical Method</paragraph>
+    <paragraph index="268">If:</paragraph>
+    <paragraph index="269">A=a1i+a2j+a3k B=b1i+b2j+b3k</paragraph>
+    <paragraph index="270">Then:</paragraph>
+    <paragraph index="271">A+B=(a1+b1)i+(a2+b2)j+(a3+b3)k</paragraph>
+    <paragraph index="272">Properties</paragraph>
+    <paragraph index="273">Commutative: A+B=B+A</paragraph>
+    <paragraph index="274">Associative: A+B)+C=A+(B+C</paragraph>
+    <paragraph index="275">Identity element: Zero vector</paragraph>
+    <paragraph index="276">2. Vector Subtraction</paragraph>
+    <paragraph index="277">Definition</paragraph>
+    <paragraph index="278">Vector subtraction is defined as the addition of the negative of a vector.</paragraph>
+    <paragraph index="279">A-B=A+(-B)</paragraph>
+    <paragraph index="280">Geometrical Interpretation</paragraph>
+    <paragraph index="281">Reverse the direction of Bto get −B.</paragraph>
+    <paragraph index="282">Add it to Ausing the triangle law.</paragraph>
+    <paragraph index="283">Analytical Form</paragraph>
+    <paragraph index="284">A-B=(a1-b1)i+(a2-b2)j+(a3-b3)k</paragraph>
+    <paragraph index="285">Physical Meaning</paragraph>
+    <paragraph index="286">Relative velocity</paragraph>
+    <paragraph index="287">Displacement between two points</paragraph>
+    <paragraph index="288">Net force calculation</paragraph>
+    <paragraph index="289">3. Multiplication by a Scalar</paragraph>
+    <paragraph index="290">Definition</paragraph>
+    <paragraph index="291">When a vector is multiplied by a scalar (real number), the magnitude changes, but the direction may remain the same or reverse.</paragraph>
+    <paragraph index="292">B=λA</paragraph>
+    <paragraph index="293">Effects</paragraph>
+    <paragraph index="294">If λ&gt;0→ magnitude changes, direction same</paragraph>
+    <paragraph index="295">If λ&lt;0→ magnitude changes, direction reverses</paragraph>
+    <paragraph index="296">If λ=0→ zero vector</paragraph>
+    <paragraph index="297">Properties</paragraph>
+    <paragraph index="298">Distributive: λ(A+B)=λA+λB</paragraph>
+    <paragraph index="299">Associative: λμ)A=λ(μA</paragraph>
+    <paragraph index="300">Scalar (Dot) Product</paragraph>
+    <paragraph index="301">Definition</paragraph>
+    <paragraph index="302">The scalar product of two vectors is defined as:</paragraph>
+    <paragraph index="303">A⋅B=∣A∣∣B∣cos⁡θ</paragraph>
+    <paragraph index="304">where θ is the angle between the vectors.</paragraph>
+    <paragraph index="305">Component Form</paragraph>
+    <paragraph index="306">A⋅B=a1b1+a2b2+a3b3</paragraph>
+    <paragraph index="307">Properties</paragraph>
+    <paragraph index="308">Result is a scalar</paragraph>
+    <paragraph index="309">Commutative</paragraph>
+    <paragraph index="310">Distributive</paragraph>
+    <paragraph index="311">Applications</paragraph>
+    <paragraph index="312">Finding angle between vectors</paragraph>
+    <paragraph index="313">Work done: W=F⋅s</paragraph>
+    <paragraph index="314">Checking perpendicularity (A⋅B=0)</paragraph>
+    <paragraph index="315">Vector (Cross) Product</paragraph>
+    <paragraph index="316">Definition</paragraph>
+    <paragraph index="317">The vector product of two vectors is:</paragraph>
+    <paragraph index="318">A×B=∣A∣∣B∣sin⁡θn</paragraph>
+    <paragraph index="319">Direction</paragraph>
+    <paragraph index="320">Given by the Right-Hand Thumb Rule</paragraph>
+    <paragraph index="321">nis perpendicular to the plane of A and B</paragraph>
+    <paragraph index="322">Component Form</paragraph>
+    <paragraph index="323">A×B=∣ijka1a2a3b1b2b3∣ Expanded (Solved) Form</paragraph>
+    <paragraph index="324">A×B=i(a2b3-a3b2)-j(a1b3-a3b1)+k(a1b2-a2b1)</paragraph>
+    <paragraph index="325">Properties</paragraph>
+    <paragraph index="326">Not commutative</paragraph>
+    <paragraph index="327">Distributive over addition</paragraph>
+    <paragraph index="328">Zero if vectors are parallel</paragraph>
+    <paragraph index="329">Applications</paragraph>
+    <paragraph index="330">Torque: τ=r×F</paragraph>
+    <paragraph index="331">Angular momentum</paragraph>
+    <paragraph index="332">Area of parallelogram</paragraph>
+    <paragraph index="333">Vector Algebra - Central Formulas and Results</paragraph>
+    <paragraph index="334">Vector Algebra consists of a set of fundamental formulas that are repeatedly used to solve problems related to geometry, mechanics, motion, forces, and fields. These results form the core toolkit for handling vectors analytically and geometrically.</paragraph>
+    <paragraph index="335">1. Basic Vector Representation</paragraph>
+    <paragraph index="336">Position Vector</paragraph>
+    <paragraph index="337">For a point P(x,y,z):</paragraph>
+    <paragraph index="338">OP=xi+yj+zk</paragraph>
+    <paragraph index="339">General Vector</paragraph>
+    <paragraph index="340">A=ai+bj+ck</paragraph>
+    <paragraph index="341">2. Magnitude of a Vector</paragraph>
+    <paragraph index="342">For</paragraph>
+    <paragraph index="343">A=ai+bj+ck</paragraph>
+    <paragraph index="344">Magnitude:</paragraph>
+    <paragraph index="345">∣A∣=a2+b2+c2 3. Unit Vector</paragraph>
+    <paragraph index="346">Unit vector in the direction of A:</paragraph>
+    <paragraph index="347">A=A∣A∣</paragraph>
+    <paragraph index="348">Standard unit vectors:</paragraph>
+    <paragraph index="349">∣i∣=∣j∣=∣k∣=1</paragraph>
+    <paragraph index="350">4. Direction Cosines</paragraph>
+    <paragraph index="351">If a vector makes angles α,β,γwith x, y, z axes:</paragraph>
+    <paragraph index="352">cos⁡α=a∣A∣,cos⁡β=b∣A∣,cos⁡γ=c∣A∣</paragraph>
+    <paragraph index="353">Important Relation</paragraph>
+    <paragraph index="354">cos⁡2α+cos⁡2β+cos⁡2γ=1 5. Vector Addition</paragraph>
+    <paragraph index="355">R=A+B</paragraph>
+    <paragraph index="356">Component form:</paragraph>
+    <paragraph index="357">A+B=(a1+b1)i+(a2+b2)j+(a3+b3)k</paragraph>
+    <paragraph index="358">6. Vector Subtraction</paragraph>
+    <paragraph index="359">A-B=A+(-B)</paragraph>
+    <paragraph index="360">7. Multiplication by a Scalar</paragraph>
+    <paragraph index="361">For scalar k:</paragraph>
+    <paragraph index="362">kA=kai+kbj+kck</paragraph>
+    <paragraph index="363">Changes magnitude</paragraph>
+    <paragraph index="364">Reverses direction if k&lt;0</paragraph>
+    <paragraph index="365">8. Scalar (Dot) Product</paragraph>
+    <paragraph index="366">Definition</paragraph>
+    <paragraph index="367">A⋅B=∣A∣∣B∣cos⁡θ</paragraph>
+    <paragraph index="368">Component Form</paragraph>
+    <paragraph index="369">A⋅B=a1b1+a2b2+a3b3</paragraph>
+    <paragraph index="370">Special Cases</paragraph>
+    <paragraph index="371">If A⋅B=0→ vectors are perpendicular</paragraph>
+    <paragraph index="372">A⋅A=∣A∣2</paragraph>
+    <paragraph index="373">9. Vector (Cross) Product</paragraph>
+    <paragraph index="374">Definition</paragraph>
+    <paragraph index="375">A×B=∣A∣∣B∣sin⁡θ n</paragraph>
+    <paragraph index="376">Component (Determinant) Form</paragraph>
+    <paragraph index="377">A×B=∣ijka1a2a3b1b2b3∣</paragraph>
+    <paragraph index="378">Expanded Form</paragraph>
+    <paragraph index="379">A×B=(a2b3-a3b2)i-(a1b3-a3b1)j+(a1b2-a2b1)k</paragraph>
+    <paragraph index="380">10. Area Using Vectors</paragraph>
+    <paragraph index="381">Area of parallelogram:</paragraph>
+    <paragraph index="382">Area=∣A×B∣</paragraph>
+    <paragraph index="383">Area of triangle:</paragraph>
+    <paragraph index="384">Area=12∣A×B∣</paragraph>
+    <paragraph index="385">11. Scalar Triple Product</paragraph>
+    <paragraph index="386">A⋅(B×C)</paragraph>
+    <paragraph index="387">Determinant Form</paragraph>
+    <paragraph index="388">=∣a1a2a3b1b2b3c1c2c3∣</paragraph>
+    <paragraph index="389">Applications</paragraph>
+    <paragraph index="390">Volume of parallelepiped</paragraph>
+    <paragraph index="391">If result = 0 → vectors are coplanar</paragraph>
+    <paragraph index="392">12. Vector Triple Product</paragraph>
+    <paragraph index="393">A×(B×C)</paragraph>
+    <paragraph index="394">Result</paragraph>
+    <paragraph index="395">=B(A⋅C)-C(A⋅B)</paragraph>
+    <paragraph index="396">13. Important Identities</paragraph>
+    <paragraph index="397">A×A=0</paragraph>
+    <paragraph index="398">A⋅B=B⋅A</paragraph>
+    <paragraph index="399">A×B=-(B×A)</paragraph>
+    <paragraph index="400">i×j=k</paragraph>
+    <paragraph index="401">Vector Algebra: Section Formula and Collinearity</paragraph>
+    <paragraph index="402">1. Section Formula in Vectors</paragraph>
+    <paragraph index="403">The section formula is a fundamental tool in vector geometry that helps find a point dividing a line segment joining two points in a given ratio.</paragraph>
+    <paragraph index="404">1.1 Concept</paragraph>
+    <paragraph index="405">Let two points in space be given by vectors:</paragraph>
+    <paragraph index="406">A=aandB=b</paragraph>
+    <paragraph index="407">A point Pdivides the line segment AB internally in the ratio m:n. Then the position vector of P, denoted as P, is given by:</paragraph>
+    <paragraph index="408">P=na+mbm+n</paragraph>
+    <paragraph index="409">Note:</paragraph>
+    <paragraph index="410">For internal division, the formula uses na+mbin the numerator.</paragraph>
+    <paragraph index="411">For external division (point lies outside AB), the formula is:</paragraph>
+    <paragraph index="412">P=-na+mbm-norna-mbn-m</paragraph>
+    <paragraph index="413">depending on which side the point lies.</paragraph>
+    <paragraph index="414">1.2 Derivation of the Section Formula</paragraph>
+    <paragraph index="415">Let Pdivide ABin the ratio m:n. By definition of ratio division:</paragraph>
+    <paragraph index="416">∣AP∣∣PB∣=mn</paragraph>
+    <paragraph index="417">Vector form:</paragraph>
+    <paragraph index="418">AP=mm+nABorP-A=mm+n(B-A)</paragraph>
+    <paragraph index="419">Simplifying:</paragraph>
+    <paragraph index="420">P=A+mm+n(B-A)=nA+mBm+n</paragraph>
+    <paragraph index="421">This is the standard section formula in vector form.</paragraph>
+    <paragraph index="422">1.3 Example (Internal Division)</paragraph>
+    <paragraph index="423">Let A=2i+3jand B=8i+7j. Find the point Pdividing AB in the ratio 2:3.</paragraph>
+    <paragraph index="424">P=3A+2B2+3=3(2i+3j)+2(8i+7j)5 =(6+16)i+(9+14)j5=22i+23j5=4.4i+4.6j</paragraph>
+    <paragraph index="425">1.4 External Division Example</paragraph>
+    <paragraph index="426">Same points Aand B. Point Pdivides AB externally in the ratio 2:3:</paragraph>
+    <paragraph index="427">P=-3A+2B2-3=-3(2i+3j)+2(8i+7j)-1 =(-6+16)i+(-9+14)j-1=10i+5j-1=-10i-5j</paragraph>
+    <paragraph index="428">2. Collinearity of Vectors</paragraph>
+    <paragraph index="429">Three or more points are collinear if they lie on a straight line.</paragraph>
+    <paragraph index="430">2.1 Condition for Collinearity</paragraph>
+    <paragraph index="431">Let points be A,B,C.</paragraph>
+    <paragraph index="432">The vectors ABand ACare collinear if:</paragraph>
+    <paragraph index="433">AC=λABfor some scalar λ</paragraph>
+    <paragraph index="434">Equivalently, for three points:</paragraph>
+    <paragraph index="435">x2-x1x3-x1=y2-y1y3-y1=z2-z1z3-z1(in 3D)</paragraph>
+    <paragraph index="436">2.2 Alternate Test Using Determinants</paragraph>
+    <paragraph index="437">In 2D: Points x1,y1),(x2,y2),(x3,y3are collinear if:</paragraph>
+    <paragraph index="438">∣x1y11x2y21x3y31∣=0</paragraph>
+    <paragraph index="439">In 3D: Points A,B,Care collinear if:</paragraph>
+    <paragraph index="440">(B-A)×(C-A)=0</paragraph>
+    <paragraph index="441">where × denotes the cross product.</paragraph>
+    <paragraph index="442">2.3 Example of Collinearity</paragraph>
+    <paragraph index="443">Let A=i+2j, B=3i+6j, C=5i+10j.</paragraph>
+    <paragraph index="444">AB=B-A=(3-1)i+(6-2)j=2i+4j AC=C-A=(5-1)i+(10-2)j=4i+8j AC=2⋅AB ⟹ Points are collinear.</paragraph>
+    <paragraph index="445">3. Key Points to Remember</paragraph>
+    <paragraph index="446">Section formula helps find a point dividing a line in a ratio.</paragraph>
+    <paragraph index="447">Internal division → numerator = nA+mB</paragraph>
+    <paragraph index="448">External division → numerator = -nA+mB</paragraph>
+    <paragraph index="449">Collinear points → vector difference of any two vectors is a scalar multiple of the other.</paragraph>
+    <paragraph index="450">Cross product = 0 in 3D for collinearity.</paragraph>
+    <paragraph index="451">Vector Algebra: Key Identities and Their Usage</paragraph>
+    <paragraph index="452">Vectors are essential in geometry, mechanics, and physics. Understanding their properties allows us to simplify complex problems efficiently.</paragraph>
+    <paragraph index="453">1. Distributive and Commutative Properties</paragraph>
+    <paragraph index="454">1.1 Commutative Property</paragraph>
+    <paragraph index="455">Dot Product (Scalar Product):</paragraph>
+    <paragraph index="456">A⋅B=B⋅A</paragraph>
+    <paragraph index="457">The order does not matter.</paragraph>
+    <paragraph index="458">Produces a scalar.</paragraph>
+    <paragraph index="459">Cross Product (Vector Product):</paragraph>
+    <paragraph index="460">A×B=-(B×A)</paragraph>
+    <paragraph index="461">Reversing the order reverses the direction of the resulting vector.</paragraph>
+    <paragraph index="462">Usage:</paragraph>
+    <paragraph index="463">Determining relative direction of vectors in physics (torque, magnetic force).</paragraph>
+    <paragraph index="464">1.2 Distributive Property</paragraph>
+    <paragraph index="465">Dot Product:</paragraph>
+    <paragraph index="466">A⋅(B+C)=A⋅B+A⋅C</paragraph>
+    <paragraph index="467">Cross Product:</paragraph>
+    <paragraph index="468">A×(B+C)=A×B+A×C</paragraph>
+    <paragraph index="469">Usage:</paragraph>
+    <paragraph index="470">Breaking down complex vector sums</paragraph>
+    <paragraph index="471">Simplifying work and torque calculations</paragraph>
+    <paragraph index="472">Example:</paragraph>
+    <paragraph index="473">A=i,B=j,C=k</paragraph>
+    <paragraph index="474">A×(B+C)=i×(j+k)=i×j+i×k=k-j</paragraph>
+    <paragraph index="475">2. Vector Triple Product Simplification</paragraph>
+    <paragraph index="476">The vector triple product involves a cross product of a vector with a cross product:</paragraph>
+    <paragraph index="477">A×(B×C)</paragraph>
+    <paragraph index="478">2.1 Formula (Lagrange's Identity)</paragraph>
+    <paragraph index="479">A×(B×C)=(A⋅C)B-(A⋅B)C</paragraph>
+    <paragraph index="480">Important Points:</paragraph>
+    <paragraph index="481">Result is a vector lying in the plane of Band C.</paragraph>
+    <paragraph index="482">It is not perpendicular to the plane (unlike a simple cross product).</paragraph>
+    <paragraph index="483">Usage:</paragraph>
+    <paragraph index="484">Simplifying vector equations in mechanics and electromagnetism</paragraph>
+    <paragraph index="485">Expressing forces and fields in terms of other vectors</paragraph>
+    <paragraph index="486">Example:</paragraph>
+    <paragraph index="487">A=i,B=j,C=k</paragraph>
+    <paragraph index="488">A×(B×C)=(A⋅C)B-(A⋅B)C=(0)j-(0)k=0 Triple product is zero if Ais perpendicular to both Band C.</paragraph>
+    <paragraph index="489">3. Scalar Triple Product Interpretation</paragraph>
+    <paragraph index="490">The scalar triple product involves one dot product and one cross product:</paragraph>
+    <paragraph index="491">A⋅(B×C)</paragraph>
+    <paragraph index="492">3.1 Key Points</paragraph>
+    <paragraph index="493">Result: Scalar</paragraph>
+    <paragraph index="494">Geometric Meaning: Volume of the parallelepiped formed by A,B,C</paragraph>
+    <paragraph index="495">V=∣A⋅(B×C)∣</paragraph>
+    <paragraph index="496">Properties:</paragraph>
+    <paragraph index="497">A⋅(B×C)=B⋅(C×A)=C⋅(A×B)</paragraph>
+    <paragraph index="498">If zero → vectors are coplanar</paragraph>
+    <paragraph index="499">3.2 Example: Volume Calculation</paragraph>
+    <paragraph index="500">A=i,B=j,C=k</paragraph>
+    <paragraph index="501">B×C=j×k=i A⋅(B×C)=i⋅i=1 Volume of unit cube = 1</paragraph>
+  </full_content><images />
+  <full_text>Vector Algebra Introduction Vector Algebra is an important branch of mathematics that focuses on the study and manipulation of quantities known as vectors, which possess both magnitude (size or numerical value) and direction. Many physical quantities in nature cannot be fully described using numbers alone; they also require information about the direction in which they act. Vector algebra provides a systematic mathematical framework to represent, analyze, and combine such quantities efficiently. In contrast to scalar quantities, which are completely described by magnitude only (such as mass, temperature, energy, and time), vector quantities require both magnitude and direction for their complete specification. Examples include displacement, velocity, acceleration, force, momentum, and electric field. For instance, a displacement of 10 m is incomplete unless the direction (north, east, upward, etc.) is also mentioned. Vector algebra plays a crucial role in physics and engineering, especially in areas like mechanics, electromagnetism, fluid dynamics, and rotational motion. It allows complex physical situations involving multiple forces or motions acting in different directions to be simplified into mathematical expressions that are easier to understand and solve. Using vector methods, quantities acting in three-dimensional space can be resolved into components along mutually perpendicular axes, making calculations more manageable. Another important feature of vector algebra is its ability to represent vectors both geometrically and analytically. Geometrically, vectors are shown as directed line segments, while analytically they are expressed using components and unit vectors along coordinate axes. This dual representation strengthens conceptual understanding and enhances problem-solving accuracy in examinations. Overall, vector algebra serves as a foundation for advanced topics in mathematics and physics. A strong understanding of vector concepts is essential for studying motion in a plane, laws of motion, work, energy, fields, and higher-dimensional geometry. Due to its wide range of applications and logical structure, vector algebra is considered a high-scoring . Representation of Vectors A vector is commonly represented graphically and analytically so that both its magnitude and direction are clearly conveyed. This dual representation helps in visual understanding as well as in mathematical problem-solving. Graphical Representation Graphically, a vector is represented by a directed line segment drawn from an initial point to a terminal point. Length of the line segment represents the magnitude of the vector. Arrowhead indicates the direction in which the vector acts. The starting point is called the tail, and the ending point is called the head. For example, a vector representing displacement can be drawn as an arrow pointing in the direction of motion, with its length proportional to the distance moved. Notation of Vectors Vectors are denoted in several standard ways: Boldface notation: A vector is written using bold letters, such as 𝐀, 𝐁, or 𝐯. This notation is widely used in printed texts and textbooks. Arrow notation: A vector is represented by placing an arrow above the symbol, such as →A or →AB. Here, →AB represents the vector directed from point A to point B. Both notations clearly distinguish vectors from scalar quantities. Analytical Representation Using Unit Vectors In three-dimensional Cartesian coordinates, a vector can be expressed in terms of unit vectors along the coordinate axes. The standard unit vectors are: î along the x-axis ĵ along the y-axis k̂ along the z-axis Each unit vector has a magnitude of 1 and points in the positive direction of its respective axis. A vector 𝐀 can be written as: A=axi+ayj+azk Where: ax, ay, and azare the components of the vector along the x, y, and z axes respectively. These components determine how much of the vector lies in each direction. Types of Vectors Vectors can be classified in several ways depending on their magnitude, direction, point of application, and geometric relationship with other vectors. This classification is extremely useful in physics and mathematics because it helps in simplifying vector operations and understanding physical situations such as motion, forces, and fields. 1. Zero Vector A zero vector is a vector whose magnitude is zero. Since its magnitude is zero, it does not have a definite direction. It is represented by 0. Graphically, it is represented by a point. Properties Acts as the additive identity in vector addition. A+0=A Indicates a state of no displacement, no velocity, or no net force. Physical Significance If the net force on a body is zero, the resultant force vector is a zero vector. When initial and final positions are the same, displacement is a zero vector. 2. Unit Vector A unit vector is a vector having a magnitude equal to unity (1). It specifies only direction, not magnitude. Represented by placing a hat (^) symbol over the vector. Standard Unit Vectors i→ along the positive x-axis j→ along the positive y-axis k→ along the positive z-axis Each of these has magnitude 1 and they are mutually perpendicular. Use of Unit Vectors Any vector Acan be written as: A=∣A∣A where Ais the unit vector in the direction of A. Importance Simplifies vector calculations Essential for expressing vectors in component form Widely used in mechanics and electromagnetism 3. Equal Vectors Two or more vectors are called equal vectors if they have: Same magnitude Same direction Their initial points may differ, but their length and orientation must be identical. Key Point Position does not matter-only magnitude and direction do. Example Two cars moving with the same speed in the same direction have equal velocity vectors. 4. Negative Vectors Two vectors are said to be negative vectors of each other when: They have equal magnitude They point in opposite directions If Ais a vector, then −A is its negative. Graphical Meaning Both vectors are of the same length Arrowheads point in opposite directions Physical Meaning If a force acts upward, its negative vector acts downward with the same strength. Used in vector subtraction: A-B=A+(-B) 5. Collinear Vectors Vectors are called collinear vectors if they lie along the same straight line. They may act in the same direction or in opposite directions. One vector can be expressed as a scalar multiple of the other. Mathematical Form B=λA where λis a scalar. Examples Forces acting along a stretched rope Motion along a straight road 6. Coplanar Vectors Vectors are said to be coplanar if they lie in the same plane. Their lines of action are confined to one plane. All vectors in two-dimensional motion are coplanar. Examples Forces acting on a book resting on a table Velocity vectors in circular motion in a plane Special Case Three or more vectors are coplanar if the scalar triple product is zero: A⋅(B×C)=0 Position Vector A position vector is a vector that describes the location of a point in space with respect to a fixed reference point, usually the origin of a coordinate system. It provides both the distance of the point from the origin and the direction in which the point lies. Consider a three-dimensional Cartesian coordinate system with origin O(0, 0, 0). If P(x, y, z) is any point in space, then the vector drawn from O to P is called the position vector of point P and is denoted by OP. Mathematical Expression The position vector of point P(x, y, z) is given by: OP=xi+yj+zk where: x, y, z are the coordinates of point P i, j, kare unit vectors along the x-, y-, and z-axes respectively Each term represents the contribution of the point along a particular axis. Magnitude of Position Vector The magnitude of the position vector gives the distance of point P from the origin: ∣OP∣=x2+y2+z2 This shows how far the point lies from the origin in three-dimensional space. Geometrical Interpretation The position vector starts at the origin and ends at the given point. Its direction is from the origin toward the point. Its length is proportional to the distance of the point from the origin. Special Cases If the point lies on the x-axis, then y=z=0, and OP=xi If the point lies in the x-y plane, then z=0 If x=y=z=0, the position vector becomes the zero vector Physical and Mathematical Significance Position vectors are used to describe the position of particles in mechanics. They help in defining displacement vectors, which are obtained as the difference of two position vectors. Position vectors form the foundation for studying motion in one, two, and three dimensions. Example If a point P(3, −2, 5) is given, its position vector is: OP=3i-2j+5k Magnitude of a Vector The magnitude of a vector represents its length or size and indicates how large the vector quantity is, irrespective of its direction. It is a scalar quantity, meaning it has only numerical value and no direction, even though it is derived from a vector. Consider a vector Aexpressed in component form as: A=ai+bj+ck where: a, b, and care the components of the vector along the x-axis, y-axis, and z-axis respectively, i, j, and kare the unit vectors along the corresponding axes. Formula for Magnitude The magnitude of vector Ais given by: ∣A∣=a2+b2+c2 This formula is derived using the Pythagorean theorem in three-dimensional space, as the components of the vector along the three axes are mutually perpendicular. Geometrical Interpretation Geometrically, the magnitude of a vector represents the distance between the initial point and the terminal point of the vector. In three dimensions, the components a, b, and cform the sides of a rectangular box, and the vector magnitude corresponds to the length of its space diagonal. Special Cases Two-Dimensional Vector: If the vector lies in the x-y plane, then c=0, and: ∣A∣=a2+b2 Unit Vector: For a unit vector, the magnitude is always: ∣A∣=1 Zero Vector: For a zero vector, all components are zero, so: ∣0∣=0 Physical Significance The magnitude of a displacement vector gives the actual distance moved in a straight line. The magnitude of a velocity vector gives the speed of an object. The magnitude of a force vector gives the strength of the force. Importance in Problem Solving Used to calculate unit vectors A=A∣A∣ Essential in finding angles between vectors Required in dot and cross product calculations Example Given Vector Let the vector be: A=3i+4j+12k Formula for Magnitude For a vector A=ai+bj+ck The magnitude is: ∣A∣=a2+b2+c2 Substitute the Values Here: a=3 b=4 c=12 ∣A∣=32+42+122 ∣A∣=9+16+144 ∣A∣=169 Final Answer ∣A∣=13 Interpretation The vector has a length (magnitude) of 13 units. This value represents how long the vector is in three-dimensional space, irrespective of its direction. Direction Cosines and Direction Ratios When a vector is placed in three-dimensional space, it makes certain angles with the coordinate axes (x, y, and z). The cosines of these angles give important information about the orientation of the vector in space. These quantities are called direction cosines, and the related proportional quantities are called direction ratios. Angles Made by a Vector with Coordinate Axes Consider a vector A=ai+bj+ck Let this vector make angles: α with the positive x-axis β with the positive y-axis γ with the positive z-axis These angles determine the direction of the vector in space. Direction Cosines The direction cosines of a vector are defined as the cosines of the angles made by the vector with the coordinate axes. They are given by: cos⁡α=a∣A∣,cos⁡β=b∣A∣,cos⁡γ=c∣A∣ where: ∣A∣=a2+b2+c2 Meaning Direction cosines tell us how much the vector is inclined towards each axis. Larger cosine value → vector is closer to that axis. If a direction cosine is zero, the vector is perpendicular to that axis. Important Relation Between Direction Cosines The direction cosines always satisfy the identity: cos⁡2α+cos⁡2β+cos⁡2γ=1 Reason This relation comes directly from the magnitude of the vector and ensures that the vector has a definite direction in space. Direction Ratios The numbers a, b, c in the vector A=ai+bj+ck are called the direction ratios of the vector. Definition Direction ratios are any three numbers proportional to the direction cosines of a vector. If: l=cos⁡α,m=cos⁡β,n=cos⁡γ Then: a:b:c=l:m:n Example 1: Finding Direction Cosines Given: A=2i-3j+6k Step 1: Find magnitude ∣A∣=22+(-3)2+62=4+9+36=49=7 Step 2: Find direction cosines cos⁡α=27,cos⁡β=-37,cos⁡γ=67 Verification 272+-372+672=4+9+3649=1 Example 2: Finding Angles with Coordinate Axes Consider a vector Awhose direction cosines are given as: cos⁡α=27,cos⁡β=-37,cos⁡γ=67 Step 1: Find the Angles with Axes The angles made by the vector with the x, y, and z axes are obtained by taking the inverse cosine of the direction cosines: α=cos⁡-127 β=cos⁡-1-37 γ=cos⁡-167 Step 2: Interpretation of the Angles α is the angle between the vector and the positive x-axis β is the angle between the vector and the positive y-axis γ is the angle between the vector and the positive z-axis Since cosβis negative, the angle β is greater than 90°, indicating that the vector has a component in the negative y-direction. Step 3: Verification Condition Direction cosines must satisfy the relation: cos⁡2α+cos⁡2β+cos⁡2γ=1 Substituting the values: 272+-372+672=4+9+3649=4949=1 Hence, the given direction cosines are valid. Final Answer The vector makes the following angles with the coordinate axes: α=cos⁡-127,β=cos⁡-1-37,γ=cos⁡-167 These values represent the actual angles made by the vector with the x, y, and z axes respectively. Vector Operations: Algebraic Structure Vector operations describe how vectors can be combined, modified, and analyzed mathematically. These operations follow specific algebraic laws and form the foundation for solving problems in mechanics, electromagnetism, and geometry. The main vector operations are vector addition, vector subtraction, scalar multiplication, scalar (dot) product, and vector (cross) product. 1. Vector Addition Definition Vector addition is the process of combining two or more vectors to obtain a resultant vector. If Aand Bare two vectors, then: R=A+B Geometrical Methods (a) Triangle Law of Vector Addition Place the tail of vector Bat the head of vector A. The resultant vector Ris drawn from the tail of Ato the head of B. (b) Parallelogram Law When two vectors act at the same point, the diagonal of the parallelogram formed represents the resultant. Analytical Method If: A=a1i+a2j+a3k B=b1i+b2j+b3k Then: A+B=(a1+b1)i+(a2+b2)j+(a3+b3)k Properties Commutative: A+B=B+A Associative: A+B)+C=A+(B+C Identity element: Zero vector 2. Vector Subtraction Definition Vector subtraction is defined as the addition of the negative of a vector. A-B=A+(-B) Geometrical Interpretation Reverse the direction of Bto get −B. Add it to Ausing the triangle law. Analytical Form A-B=(a1-b1)i+(a2-b2)j+(a3-b3)k Physical Meaning Relative velocity Displacement between two points Net force calculation 3. Multiplication by a Scalar Definition When a vector is multiplied by a scalar (real number), the magnitude changes, but the direction may remain the same or reverse. B=λA Effects If λ&gt;0→ magnitude changes, direction same If λ&lt;0→ magnitude changes, direction reverses If λ=0→ zero vector Properties Distributive: λ(A+B)=λA+λB Associative: λμ)A=λ(μA Scalar (Dot) Product Definition The scalar product of two vectors is defined as: A⋅B=∣A∣∣B∣cos⁡θ where θ is the angle between the vectors. Component Form A⋅B=a1b1+a2b2+a3b3 Properties Result is a scalar Commutative Distributive Applications Finding angle between vectors Work done: W=F⋅s Checking perpendicularity (A⋅B=0) Vector (Cross) Product Definition The vector product of two vectors is: A×B=∣A∣∣B∣sin⁡θn Direction Given by the Right-Hand Thumb Rule nis perpendicular to the plane of A and B Component Form A×B=∣ijka1a2a3b1b2b3∣ Expanded (Solved) Form A×B=i(a2b3-a3b2)-j(a1b3-a3b1)+k(a1b2-a2b1) Properties Not commutative Distributive over addition Zero if vectors are parallel Applications Torque: τ=r×F Angular momentum Area of parallelogram Vector Algebra - Central Formulas and Results Vector Algebra consists of a set of fundamental formulas that are repeatedly used to solve problems related to geometry, mechanics, motion, forces, and fields. These results form the core toolkit for handling vectors analytically and geometrically. 1. Basic Vector Representation Position Vector For a point P(x,y,z): OP=xi+yj+zk General Vector A=ai+bj+ck 2. Magnitude of a Vector For A=ai+bj+ck Magnitude: ∣A∣=a2+b2+c2 3. Unit Vector Unit vector in the direction of A: A=A∣A∣ Standard unit vectors: ∣i∣=∣j∣=∣k∣=1 4. Direction Cosines If a vector makes angles α,β,γwith x, y, z axes: cos⁡α=a∣A∣,cos⁡β=b∣A∣,cos⁡γ=c∣A∣ Important Relation cos⁡2α+cos⁡2β+cos⁡2γ=1 5. Vector Addition R=A+B Component form: A+B=(a1+b1)i+(a2+b2)j+(a3+b3)k 6. Vector Subtraction A-B=A+(-B) 7. Multiplication by a Scalar For scalar k: kA=kai+kbj+kck Changes magnitude Reverses direction if k&lt;0 8. Scalar (Dot) Product Definition A⋅B=∣A∣∣B∣cos⁡θ Component Form A⋅B=a1b1+a2b2+a3b3 Special Cases If A⋅B=0→ vectors are perpendicular A⋅A=∣A∣2 9. Vector (Cross) Product Definition A×B=∣A∣∣B∣sin⁡θ n Component (Determinant) Form A×B=∣ijka1a2a3b1b2b3∣ Expanded Form A×B=(a2b3-a3b2)i-(a1b3-a3b1)j+(a1b2-a2b1)k 10. Area Using Vectors Area of parallelogram: Area=∣A×B∣ Area of triangle: Area=12∣A×B∣ 11. Scalar Triple Product A⋅(B×C) Determinant Form =∣a1a2a3b1b2b3c1c2c3∣ Applications Volume of parallelepiped If result = 0 → vectors are coplanar 12. Vector Triple Product A×(B×C) Result =B(A⋅C)-C(A⋅B) 13. Important Identities A×A=0 A⋅B=B⋅A A×B=-(B×A) i×j=k Vector Algebra: Section Formula and Collinearity 1. Section Formula in Vectors The section formula is a fundamental tool in vector geometry that helps find a point dividing a line segment joining two points in a given ratio. 1.1 Concept Let two points in space be given by vectors: A=aandB=b A point Pdivides the line segment AB internally in the ratio m:n. Then the position vector of P, denoted as P, is given by: P=na+mbm+n Note: For internal division, the formula uses na+mbin the numerator. For external division (point lies outside AB), the formula is: P=-na+mbm-norna-mbn-m depending on which side the point lies. 1.2 Derivation of the Section Formula Let Pdivide ABin the ratio m:n. By definition of ratio division: ∣AP∣∣PB∣=mn Vector form: AP=mm+nABorP-A=mm+n(B-A) Simplifying: P=A+mm+n(B-A)=nA+mBm+n This is the standard section formula in vector form. 1.3 Example (Internal Division) Let A=2i+3jand B=8i+7j. Find the point Pdividing AB in the ratio 2:3. P=3A+2B2+3=3(2i+3j)+2(8i+7j)5 =(6+16)i+(9+14)j5=22i+23j5=4.4i+4.6j 1.4 External Division Example Same points Aand B. Point Pdivides AB externally in the ratio 2:3: P=-3A+2B2-3=-3(2i+3j)+2(8i+7j)-1 =(-6+16)i+(-9+14)j-1=10i+5j-1=-10i-5j 2. Collinearity of Vectors Three or more points are collinear if they lie on a straight line. 2.1 Condition for Collinearity Let points be A,B,C. The vectors ABand ACare collinear if: AC=λABfor some scalar λ Equivalently, for three points: x2-x1x3-x1=y2-y1y3-y1=z2-z1z3-z1(in 3D) 2.2 Alternate Test Using Determinants In 2D: Points x1,y1),(x2,y2),(x3,y3are collinear if: ∣x1y11x2y21x3y31∣=0 In 3D: Points A,B,Care collinear if: (B-A)×(C-A)=0 where × denotes the cross product. 2.3 Example of Collinearity Let A=i+2j, B=3i+6j, C=5i+10j. AB=B-A=(3-1)i+(6-2)j=2i+4j AC=C-A=(5-1)i+(10-2)j=4i+8j AC=2⋅AB ⟹ Points are collinear. 3. Key Points to Remember Section formula helps find a point dividing a line in a ratio. Internal division → numerator = nA+mB External division → numerator = -nA+mB Collinear points → vector difference of any two vectors is a scalar multiple of the other. Cross product = 0 in 3D for collinearity. Vector Algebra: Key Identities and Their Usage Vectors are essential in geometry, mechanics, and physics. Understanding their properties allows us to simplify complex problems efficiently. 1. Distributive and Commutative Properties 1.1 Commutative Property Dot Product (Scalar Product): A⋅B=B⋅A The order does not matter. Produces a scalar. Cross Product (Vector Product): A×B=-(B×A) Reversing the order reverses the direction of the resulting vector. Usage: Determining relative direction of vectors in physics (torque, magnetic force). 1.2 Distributive Property Dot Product: A⋅(B+C)=A⋅B+A⋅C Cross Product: A×(B+C)=A×B+A×C Usage: Breaking down complex vector sums Simplifying work and torque calculations Example: A=i,B=j,C=k A×(B+C)=i×(j+k)=i×j+i×k=k-j 2. Vector Triple Product Simplification The vector triple product involves a cross product of a vector with a cross product: A×(B×C) 2.1 Formula (Lagrange's Identity) A×(B×C)=(A⋅C)B-(A⋅B)C Important Points: Result is a vector lying in the plane of Band C. It is not perpendicular to the plane (unlike a simple cross product). Usage: Simplifying vector equations in mechanics and electromagnetism Expressing forces and fields in terms of other vectors Example: A=i,B=j,C=k A×(B×C)=(A⋅C)B-(A⋅B)C=(0)j-(0)k=0 Triple product is zero if Ais perpendicular to both Band C. 3. Scalar Triple Product Interpretation The scalar triple product involves one dot product and one cross product: A⋅(B×C) 3.1 Key Points Result: Scalar Geometric Meaning: Volume of the parallelepiped formed by A,B,C V=∣A⋅(B×C)∣ Properties: A⋅(B×C)=B⋅(C×A)=C⋅(A×B) If zero → vectors are coplanar 3.2 Example: Volume Calculation A=i,B=j,C=k B×C=j×k=i A⋅(B×C)=i⋅i=1 Volume of unit cube = 1</full_text>
+  <last_page_text>V=∣A⋅(B×C)∣ Properties: A⋅(B×C)=B⋅(C×A)=C⋅(A×B) If zero → vectors are coplanar 3.2 Example: Volume Calculation A=i,B=j,C=k B×C=j×k=i A⋅(B×C)=i⋅i=1 Volume of unit cube = 1</last_page_text>
+</content>

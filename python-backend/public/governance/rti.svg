@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="10" fill="#eff6ff"/>
+  <circle cx="40" cy="18" r="8" fill="#3b82f6"/>
+  <path d="M16 44c8-10 16-14 24-14" stroke="#ef4444" stroke-width="3" fill="none"/>
+  <text x="30" y="22" font-size="7" font-family="Arial" fill="#fff">RTI</text>
+</svg>

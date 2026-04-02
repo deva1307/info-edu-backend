@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="10" fill="#fff7ed"/>
+  <path d="M0 0h64v20H0z" fill="#f97316"/>
+  <text x="10" y="14" font-size="8" font-family="Arial" font-weight="700" fill="#fff">Basic Structure</text>
+  <text x="10" y="35" font-size="9" font-family="Arial" font-weight="700" fill="#111827">Kesavananda</text>
+  <text x="10" y="47" font-size="7" font-family="Arial" fill="#111827">vs State of Kerala</text>
+</svg>

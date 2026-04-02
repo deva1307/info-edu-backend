@@ -1,0 +1,1018 @@
+<?xml version='1.0' encoding='utf-8'?>
+<content>
+  <main_topic>Maths</main_topic>
+  <unit_title>Unit -3 Matrices and Determinants</unit_title>
+  <side_heading>Matrices and Determinants</side_heading>
+  <subject>Maths</subject>
+  <source_drive_folder_id>1K5vMJhmd8V1E50f2gepq0Zlu73XRjR9_</source_drive_folder_id>
+  <source_file>UNIT-3- MATRICES AND DETERMINANTS.docx</source_file>
+  <total_pages_detected>43</total_pages_detected>
+  <last_page_number>43</last_page_number>
+  <full_paragraph_count>988</full_paragraph_count>
+  <paragraph_count>9</paragraph_count>
+  <image_count>0</image_count>
+  <last_page_image_count>0</last_page_image_count>
+  <note />
+  <last_page_content>
+    <paragraph index="1">Compact formulas to remember</paragraph>
+    <paragraph index="2">Label: Rouché-Capelli condition</paragraph>
+    <paragraph index="3">rank⁡(A)=rank⁡([A∣b]) ⟺ consistent</paragraph>
+    <paragraph index="4">Label: Unique solution (square, invertible)</paragraph>
+    <paragraph index="5">x=A-1b,det⁡(A)≠0</paragraph>
+    <paragraph index="6">Label: Cramer's rule (2×2)</paragraph>
+    <paragraph index="7">x=c1b2-b1c2a1b2-a2b1,y=a1c2-c1a2a1b2-a2b1</paragraph>
+    <paragraph index="8">Label: Free variable count</paragraph>
+    <paragraph index="9">Number of free variables=n-rank⁡(A)</paragraph>
+  </last_page_content><full_content>
+    <paragraph index="1">UNIT 3- MATRICES AND DETERMINANTS</paragraph>
+    <paragraph index="2">1. MATRICES:</paragraph>
+    <paragraph index="3">You're looking for mastery, so we'll build from fundamentals to advanced ideas, anchoring each concept with precise formulas and step-by-step examples. Everything here is original and structured to be interview-ready.</paragraph>
+    <paragraph index="4">Core concepts and notation</paragraph>
+    <paragraph index="5">A matrix is a rectangular array of numbers (or symbols) arranged in rows and columns. If a matrix Ahas mrows and ncolumns, we write A∈Rm×n, and denote its entry in row i, column jby aij.</paragraph>
+    <paragraph index="6">Order:</paragraph>
+    <paragraph index="7">A∈Rm×n</paragraph>
+    <paragraph index="8">Row and column:</paragraph>
+    <paragraph index="9">Row i=(ai1,ai2,…,ain),Column j=(a1j,a2j,…,amj)⊤</paragraph>
+    <paragraph index="10">Zero and identity:</paragraph>
+    <paragraph index="11">Om×n=all zeros,In=identity with (In)ii=1,(In)ij=0 (i≠j)</paragraph>
+    <paragraph index="12">Common matrix types</paragraph>
+    <paragraph index="13">Square matrix:</paragraph>
+    <paragraph index="14">A∈Rn×n</paragraph>
+    <paragraph index="15">Diagonal:</paragraph>
+    <paragraph index="16">A diagonal ⟺ aij=0 for i≠j</paragraph>
+    <paragraph index="17">Upper/lower triangular:</paragraph>
+    <paragraph index="18">Upper: aij=0 for i&gt;j;Lower: aij=0 for i&lt;j</paragraph>
+    <paragraph index="19">Symmetric:</paragraph>
+    <paragraph index="20">A⊤=A</paragraph>
+    <paragraph index="21">Orthogonal:</paragraph>
+    <paragraph index="22">A⊤A=I</paragraph>
+    <paragraph index="23">Singular/nonsingular (invertible):</paragraph>
+    <paragraph index="24">det⁡(A)=0⇒singular;det⁡(A)≠0⇒invertible</paragraph>
+    <paragraph index="25">Tip: For square A, symmetry implies real eigenvalues; orthogonality implies norm-preserving transformations.</paragraph>
+    <paragraph index="26">Fundamental operations</paragraph>
+    <paragraph index="27">Addition and scalar multiplication</paragraph>
+    <paragraph index="28">Addition (same shape):</paragraph>
+    <paragraph index="29">A+B)ij=aij+bij</paragraph>
+    <paragraph index="30">Scalar multiplication:</paragraph>
+    <paragraph index="31">αA)ijαaij</paragraph>
+    <paragraph index="32">Example:</paragraph>
+    <paragraph index="33">A=1234,B=5-106</paragraph>
+    <paragraph index="34">A+B=61310,2A=2468</paragraph>
+    <paragraph index="35">Matrix multiplication</paragraph>
+    <paragraph index="36">Defined when A∈Rm×nand B∈Rn×p:</paragraph>
+    <paragraph index="37">AB)ijk=1naikbkj</paragraph>
+    <paragraph index="38">Properties (selected):</paragraph>
+    <paragraph index="39">Associativity: AB)C=A(BC</paragraph>
+    <paragraph index="40">Distributivity: A(B+C)=AB+AC</paragraph>
+    <paragraph index="41">Noncommutativity: Typically AB≠BA</paragraph>
+    <paragraph index="42">Example:</paragraph>
+    <paragraph index="43">A=1320,B=4-152</paragraph>
+    <paragraph index="44">Compute AB:</paragraph>
+    <paragraph index="45">AB=1⋅4+3⋅51⋅(-1)+3⋅22⋅4+0⋅52⋅(-1)+0⋅2=1958-2</paragraph>
+    <paragraph index="46">Transpose</paragraph>
+    <paragraph index="47">A⊤)ijaji</paragraph>
+    <paragraph index="48">Example:</paragraph>
+    <paragraph index="49">A=1-24035,A⊤=10-2345</paragraph>
+    <paragraph index="50">Determinant, inverse, and rank</paragraph>
+    <paragraph index="51">Determinant</paragraph>
+    <paragraph index="52">For 2×2:</paragraph>
+    <paragraph index="53">det⁡ ⁣abcd=ad-bc</paragraph>
+    <paragraph index="54">For 3×3(cofactor expansion along row 1):</paragraph>
+    <paragraph index="55">det⁡(A)=a11det⁡a22a23a32a33-a12det⁡a21a23a31a33+a13det⁡a21a22a31a32</paragraph>
+    <paragraph index="56">Key facts:</paragraph>
+    <paragraph index="57">Triangular: det⁡(A)=iaii</paragraph>
+    <paragraph index="58">Multiplicativity: det⁡(AB)=det⁡(A)det⁡(B)</paragraph>
+    <paragraph index="59">Invertibility: Ainvertible iff det⁡(A)≠0</paragraph>
+    <paragraph index="60">Example (3×3):</paragraph>
+    <paragraph index="61">A=2-10134025</paragraph>
+    <paragraph index="62">det⁡(A)=2⋅(3⋅5-4⋅2)-(-1)⋅(1⋅5-4⋅0)+0⋅(⋯ )=2(15-8)+1(5)=2⋅7+5=19</paragraph>
+    <paragraph index="63">Inverse</paragraph>
+    <paragraph index="64">For 2×2:</paragraph>
+    <paragraph index="65">A-1=1ad-bcd-b-ca,det⁡(A)≠0</paragraph>
+    <paragraph index="66">General (adjugate):</paragraph>
+    <paragraph index="67">A-1=1det⁡(A)adj⁡(A)</paragraph>
+    <paragraph index="68">where adj⁡(A)is the transpose of the cofactor matrix.</paragraph>
+    <paragraph index="69">Example (2×2):</paragraph>
+    <paragraph index="70">A=3214,det⁡(A)=3⋅4-2⋅1=10</paragraph>
+    <paragraph index="71">A-1=1104-2-13</paragraph>
+    <paragraph index="72">Tip: In practice, use Gaussian elimination (Gauss-Jordan) for stable inversion rather than adjugate for large matrices.</paragraph>
+    <paragraph index="73">Rank</paragraph>
+    <paragraph index="74">The rank of A, rank⁡(A), is the dimension of its column space (number of linearly independent columns). Equivalently, the number of nonzero pivots in row-reduced echelon form (RREF).</paragraph>
+    <paragraph index="75">Example (RREF):</paragraph>
+    <paragraph index="76">A=242121011</paragraph>
+    <paragraph index="77">Row operations:</paragraph>
+    <paragraph index="78">R2 := R2 - 0.5 R1:</paragraph>
+    <paragraph index="79">242000011</paragraph>
+    <paragraph index="80">Swap R2 and R3; R2 := R2 (identity), R1 := R1 - 4 R2:</paragraph>
+    <paragraph index="81">20-2011000</paragraph>
+    <paragraph index="82">R1 := 0.5 R1:</paragraph>
+    <paragraph index="83">10-1011000</paragraph>
+    <paragraph index="84">We have two pivots, so rank⁡(A)=2.</paragraph>
+    <paragraph index="85">Linear systems and Gaussian elimination</paragraph>
+    <paragraph index="86">To solve Ax=b, augment and reduce Ab.</paragraph>
+    <paragraph index="87">Example:</paragraph>
+    <paragraph index="88">A=12-10312-11,b=251</paragraph>
+    <paragraph index="89">Start with:</paragraph>
+    <paragraph index="90">12-1203152-111</paragraph>
+    <paragraph index="91">R3 := R3 - 2 R1:</paragraph>
+    <paragraph index="92">12-1203150-53-3</paragraph>
+    <paragraph index="93">Make pivot in col 2: R2 is pivot; eliminate R3: R3 := R3 + \tfrac{5}{3} R2</paragraph>
+    <paragraph index="94">12-12031500143163</paragraph>
+    <paragraph index="95">Normalize R3: R3 := \tfrac{3}{14} R3</paragraph>
+    <paragraph index="96">12-12031500187</paragraph>
+    <paragraph index="97">Back-substitute: eliminate above R3 and normalize R2:</paragraph>
+    <paragraph index="98">R2 := R2 - 1\cdot R3 → 0,3,0,5-87]=[0,3,0,277</paragraph>
+    <paragraph index="99">R2 := \tfrac{1}{3} R2 → 01097</paragraph>
+    <paragraph index="100">R1 := R1 + 1\cdot R3 - 2\cdot R2</paragraph>
+    <paragraph index="101">1,0,0, 2+87-2⋅97]=[1,0,0, 27</paragraph>
+    <paragraph index="102">Solution:</paragraph>
+    <paragraph index="103">x=279787</paragraph>
+    <paragraph index="104">Tip: Full RREF guarantees uniqueness if every column has a pivot; otherwise expect free variables and infinite solutions.</paragraph>
+    <paragraph index="105">Eigenvalues, eigenvectors, and diagonalization</paragraph>
+    <paragraph index="106">Eigenvalues and eigenvectors</paragraph>
+    <paragraph index="107">For A∈Rn×n, λ∈Ris an eigenvalue if there exists nonzero vwith:</paragraph>
+    <paragraph index="108">Av=λv</paragraph>
+    <paragraph index="109">Solve via characteristic polynomial:</paragraph>
+    <paragraph index="110">det⁡(A-λI)=0</paragraph>
+    <paragraph index="111">Example (2×2):</paragraph>
+    <paragraph index="112">A=4123</paragraph>
+    <paragraph index="113">det⁡ ⁣4-λ123-λ=(4-λ)(3-λ)-2=λ2-7λ+10</paragraph>
+    <paragraph index="114">Roots: λ=5,2.</paragraph>
+    <paragraph index="115">Eigenvectors:</paragraph>
+    <paragraph index="116">For λ=5: Solve (A-5I)v=0:</paragraph>
+    <paragraph index="117">-112-2v=0⇒v=11</paragraph>
+    <paragraph index="118">For λ=2: Solve (A-2I)v=0:</paragraph>
+    <paragraph index="119">2121v=0⇒v=1-2</paragraph>
+    <paragraph index="120">Diagonalization</paragraph>
+    <paragraph index="121">If Ahas nindependent eigenvectors, then:</paragraph>
+    <paragraph index="122">A=PDP-1,D=diag⁡(λ1,…,λn)</paragraph>
+    <paragraph index="123">This simplifies powers: Ak=PDkP-1.</paragraph>
+    <paragraph index="124">Tip: Symmetric matrices are orthogonally diagonalizable: A=QΛQ⊤with Qorthogonal, Λdiagonal of real eigenvalues.</paragraph>
+    <paragraph index="125">Decompositions and norms</paragraph>
+    <paragraph index="126">LU decomposition</paragraph>
+    <paragraph index="127">For nonsingular A(with pivoting if needed):</paragraph>
+    <paragraph index="128">PA=LU</paragraph>
+    <paragraph index="129">where Lis lower triangular with unit diagonal, Uis upper triangular, and Pis a permutation matrix.</paragraph>
+    <paragraph index="130">Example:</paragraph>
+    <paragraph index="131">A=2413</paragraph>
+    <paragraph index="132">We can take L=10121, U=2401so A=LU.</paragraph>
+    <paragraph index="133">QR decomposition</paragraph>
+    <paragraph index="134">For full column rank A∈Rm×n:</paragraph>
+    <paragraph index="135">A=QR</paragraph>
+    <paragraph index="136">with Qhaving orthonormal columns, Rupper triangular.</paragraph>
+    <paragraph index="137">Use in least squares: solve Ax≈bby</paragraph>
+    <paragraph index="138">x=R-1Q⊤b</paragraph>
+    <paragraph index="139">Singular value decomposition (SVD)</paragraph>
+    <paragraph index="140">For any A∈Rm×n:</paragraph>
+    <paragraph index="141">A=UΣV⊤</paragraph>
+    <paragraph index="142">where U,Vare orthogonal and Σis diagonal with nonnegative singular values σi. Best low-rank approximation:</paragraph>
+    <paragraph index="143">Ak=UkΣkVk⊤</paragraph>
+    <paragraph index="144">minimizes ∥A-X∥Fover rank-k matrices.</paragraph>
+    <paragraph index="145">Norms</paragraph>
+    <paragraph index="146">Spectral norm:</paragraph>
+    <paragraph index="147">∥A∥2=σmax(A)</paragraph>
+    <paragraph index="148">Frobenius norm:</paragraph>
+    <paragraph index="149">∥A∥F=i,jaij2</paragraph>
+    <paragraph index="150">Tip: In data compression and denoising, SVD's truncated reconstruction captures dominant structure while discarding noise.</paragraph>
+    <paragraph index="151">Applications across computing, chemistry, and plant biology</paragraph>
+    <paragraph index="152">Linear models and least squares</paragraph>
+    <paragraph index="153">Label: Problem Description: Fit parameters xin Ax≈bfrom noisy data (e.g., enzyme kinetics or sensor calibration in agriculture).</paragraph>
+    <paragraph index="154">Label: Solution Description: Use normal equations (A⊤A)x=A⊤bor QR for stability.</paragraph>
+    <paragraph index="155">Example (least squares line fit): Data points xiyiwith model y≈β0+β1x. Construct:</paragraph>
+    <paragraph index="156">A=1x1⋮⋮1xn,b=y1⋮yn</paragraph>
+    <paragraph index="157">Solve:</paragraph>
+    <paragraph index="158">x=β0β1=(A⊤A)-1A⊤b</paragraph>
+    <paragraph index="159">Stoichiometry and reaction networks</paragraph>
+    <paragraph index="160">Label: Matrix representation Description: Stoichiometric matrix S∈Rm×rwith species m, reactions r. Dynamics:</paragraph>
+    <paragraph index="161">c=Sv(c)</paragraph>
+    <paragraph index="162">where care concentrations and v(c)reaction rates.</paragraph>
+    <paragraph index="163">Label: Conservation Description: Left null space of Sencodes conserved moieties; rank determines independent reactions.</paragraph>
+    <paragraph index="164">Example: For reactions:</paragraph>
+    <paragraph index="165">A→B</paragraph>
+    <paragraph index="166">B→C</paragraph>
+    <paragraph index="167">S=-10+1-10+1</paragraph>
+    <paragraph index="168">Conservation vector l=111satisfies l⊤S=0, implying A+B+Ctotal conserved (closed system).</paragraph>
+    <paragraph index="169">Plant physiology and gene expression matrices</paragraph>
+    <paragraph index="170">Label: Expression matrix Description: Rows as genes, columns as conditions (light, nutrient). SVD/PCAs identify principal patterns.</paragraph>
+    <paragraph index="171">Label: Imaging and remote sensing Description: Matrices from multispectral images; eigenvectors reveal dominant spectral signatures related to chlorophyll or water stress.</paragraph>
+    <paragraph index="172">Practice set with complete solutions</paragraph>
+    <paragraph index="173">Problem 1: Inverse and product</paragraph>
+    <paragraph index="174">Label: Task Description: Compute A-1Bfor</paragraph>
+    <paragraph index="175">A=2132,B=10-14</paragraph>
+    <paragraph index="176">Label: Solution Description:</paragraph>
+    <paragraph index="177">det⁡(A)=2⋅2-1⋅3=1,A-1=2-1-32</paragraph>
+    <paragraph index="178">A-1B=2-1-3210-14=2⋅1+(-1)⋅(-1)2⋅0+(-1)⋅4-3⋅1+2⋅(-1)-3⋅0+2⋅4=3-4-58</paragraph>
+    <paragraph index="179">Problem 2: Eigen decomposition</paragraph>
+    <paragraph index="180">Label: Task Description: Diagonalize</paragraph>
+    <paragraph index="181">A=6223</paragraph>
+    <paragraph index="182">Label: Solution Description:</paragraph>
+    <paragraph index="183">det⁡(A-λI)=det⁡6-λ223-λ=(6-λ)(3-λ)-4=λ2-9λ+14</paragraph>
+    <paragraph index="184">Eigenvalues: λ1=7,λ2=2. For λ1=7:</paragraph>
+    <paragraph index="185">(A-7I)=-122-4⇒v1=21</paragraph>
+    <paragraph index="186">For λ2=2:</paragraph>
+    <paragraph index="187">(A-2I)=4221⇒v2=-12</paragraph>
+    <paragraph index="188">Then:</paragraph>
+    <paragraph index="189">P=2-112,D=7002,A=PDP-1</paragraph>
+    <paragraph index="190">Problem 3: Least squares fit</paragraph>
+    <paragraph index="191">Label: Task Description: Fit β0,β1to points 0,1),(1,2),(2,2.</paragraph>
+    <paragraph index="192">Label: Solution Description:</paragraph>
+    <paragraph index="193">A=101112,b=122</paragraph>
+    <paragraph index="194">A⊤A=3335,A⊤b=56</paragraph>
+    <paragraph index="195">Solve:</paragraph>
+    <paragraph index="196">3335β0β1=56</paragraph>
+    <paragraph index="197">From first: 3β0+3β1=5. Second: 3β0+5β1=6. Subtract: 2β1=1⇒β1=0.5. Then β0=5-3⋅0.53=3.53≈1.1667. Best-fit line: y≈1.1667+0.5x.</paragraph>
+    <paragraph index="198">2. ALGEBRA OF MATRICES:</paragraph>
+    <paragraph index="199">You want mastery and originality, so we'll focus on the algebraic backbone of matrices: operations, laws, and structural results that let you manipulate and reason about matrices with precision. Each concept comes with formulas and worked examples.</paragraph>
+    <paragraph index="200">Matrix operations and their algebraic rules</paragraph>
+    <paragraph index="201">Addition and scalar multiplication</paragraph>
+    <paragraph index="202">Definition:</paragraph>
+    <paragraph index="203">A+B)ij=aij+bij,(αA)ij=α aij</paragraph>
+    <paragraph index="204">Algebraic laws:</paragraph>
+    <paragraph index="205">Commutativity: A+B=B+A</paragraph>
+    <paragraph index="206">Associativity: A+B)+C=A+(B+C</paragraph>
+    <paragraph index="207">Distributivity: α(A+B)=αA+αB, and (α+β)A=αA+βA</paragraph>
+    <paragraph index="208">Additive identity: A+O=A</paragraph>
+    <paragraph index="209">Additive inverse: A+(-A)=O</paragraph>
+    <paragraph index="210">Example:</paragraph>
+    <paragraph index="211">A=2-134,B=15-20</paragraph>
+    <paragraph index="212">A+B=3414,-2A=-42-6-8</paragraph>
+    <paragraph index="213">Matrix multiplication</paragraph>
+    <paragraph index="214">Definition (compatibility A∈Rm×n,B∈Rn×p):</paragraph>
+    <paragraph index="215">AB)ijk=1naikbkj</paragraph>
+    <paragraph index="216">Algebraic laws:</paragraph>
+    <paragraph index="217">Associativity: AB)C=A(BC</paragraph>
+    <paragraph index="218">Distributivity: A(B+C)=AB+ACand (A+B)C=AC+BC</paragraph>
+    <paragraph index="219">Identity: AI=IA=Afor appropriately sized identity I</paragraph>
+    <paragraph index="220">Noncommutativity: In general AB≠BA</paragraph>
+    <paragraph index="221">Example (noncommutativity):</paragraph>
+    <paragraph index="222">A=0100,B=1000</paragraph>
+    <paragraph index="223">AB=0000,BA=0100</paragraph>
+    <paragraph index="224">Here AB≠BA.</paragraph>
+    <paragraph index="225">Transpose and conjugate transpose</paragraph>
+    <paragraph index="226">Transpose:</paragraph>
+    <paragraph index="227">A⊤)ijaji</paragraph>
+    <paragraph index="228">Involution: A⊤)⊤A</paragraph>
+    <paragraph index="229">Product reversal: AB)⊤B⊤A⊤</paragraph>
+    <paragraph index="230">Scalar: αA)⊤αA⊤</paragraph>
+    <paragraph index="231">Conjugate transpose (for complex entries):</paragraph>
+    <paragraph index="232">A*=A⊤</paragraph>
+    <paragraph index="233">Hermitian: A*=A</paragraph>
+    <paragraph index="234">Example:</paragraph>
+    <paragraph index="235">A=2-314⇒A⊤=21-34</paragraph>
+    <paragraph index="236">B=i1-2i0⇒B*=-i2i10</paragraph>
+    <paragraph index="237">Invertibility, inverses, and related identities</paragraph>
+    <paragraph index="238">Inverse of a matrix</paragraph>
+    <paragraph index="239">Definition (square A):</paragraph>
+    <paragraph index="240">A-1 satisfies AA-1=A-1A=I</paragraph>
+    <paragraph index="241">Existence:</paragraph>
+    <paragraph index="242">Invertible iff: det⁡(A)≠0and rank⁡(A)=n</paragraph>
+    <paragraph index="243">Key identities:</paragraph>
+    <paragraph index="244">Inverse of product: AB)-1B-1A-1</paragraph>
+    <paragraph index="245">Inverse of transpose: A⊤)-1=(A-1)⊤</paragraph>
+    <paragraph index="246">Block inverse (Schur complement, when blocks compatible):</paragraph>
+    <paragraph index="247">For</paragraph>
+    <paragraph index="248">A=XYZW</paragraph>
+    <paragraph index="249">with Xinvertible and Schur complement S=W-ZX-1Yinvertible:</paragraph>
+    <paragraph index="250">A-1=X-1+X-1YS-1ZX-1-X-1YS-1-S-1ZX-1S-1</paragraph>
+    <paragraph index="251">Example (2×2 inverse):</paragraph>
+    <paragraph index="252">A=3254,det⁡(A)=3⋅4-2⋅5=2</paragraph>
+    <paragraph index="253">A-1=124-2-53</paragraph>
+    <paragraph index="254">Elementary matrices and Gaussian elimination</paragraph>
+    <paragraph index="255">Definition:</paragraph>
+    <paragraph index="256">Row swap: Eijinterchanges rows i,j.</paragraph>
+    <paragraph index="257">Row scaling: Ei(α)multiplies row iby α.</paragraph>
+    <paragraph index="258">Row addition: Eij(α)adds αtimes row jto row i.</paragraph>
+    <paragraph index="259">Property: Applying an elementary row operation equals left-multiplying by the corresponding elementary matrix.</paragraph>
+    <paragraph index="260">LU factorization via elimination:</paragraph>
+    <paragraph index="261">PA=LU</paragraph>
+    <paragraph index="262">with permutation P, lower L(unit diagonal), upper U.</paragraph>
+    <paragraph index="263">Example (LU without pivoting):</paragraph>
+    <paragraph index="264">A=4263,L=10321,U=4200</paragraph>
+    <paragraph index="265">Here Ais singular, seen from zero row in U.</paragraph>
+    <paragraph index="266">Special matrices and their algebraic behavior</paragraph>
+    <paragraph index="267">Idempotent, nilpotent, and involutory</paragraph>
+    <paragraph index="268">Idempotent: A2=A</paragraph>
+    <paragraph index="269">Example: Projection onto a subspace:</paragraph>
+    <paragraph index="270">P=1∥u∥22uu⊤⇒P2=P</paragraph>
+    <paragraph index="271">Nilpotent: Ak=Ofor some k≥1</paragraph>
+    <paragraph index="272">Example:</paragraph>
+    <paragraph index="273">N=0100,N2=O</paragraph>
+    <paragraph index="274">Involutory: A2=I</paragraph>
+    <paragraph index="275">Example: Reflection matrix</paragraph>
+    <paragraph index="276">R=I-2uu⊤∥u∥22⇒R2=I</paragraph>
+    <paragraph index="277">Orthogonal and symmetric</paragraph>
+    <paragraph index="278">Orthogonal: Q⊤Q=I</paragraph>
+    <paragraph index="279">Properties: ∥Qx∥2=∥x∥2, and Q1Q2orthogonal.</paragraph>
+    <paragraph index="280">Example:</paragraph>
+    <paragraph index="281">Q=1211-11,Q⊤Q=I</paragraph>
+    <paragraph index="282">Symmetric: A⊤=A</paragraph>
+    <paragraph index="283">Properties: Real eigenvalues, orthogonally diagonalizable.</paragraph>
+    <paragraph index="284">Example:</paragraph>
+    <paragraph index="285">A=2-1-13</paragraph>
+    <paragraph index="286">Triangular, diagonal, and block-diagonal</paragraph>
+    <paragraph index="287">Diagonal: Multiplication and powers are entrywise:</paragraph>
+    <paragraph index="288">diag⁡(d1,…,dn)k=diag⁡(d1k,…,dnk)</paragraph>
+    <paragraph index="289">Triangular: Determinant is product of diagonals:</paragraph>
+    <paragraph index="290">det⁡(T)=itii</paragraph>
+    <paragraph index="291">Block-diagonal:</paragraph>
+    <paragraph index="292">det⁡(blkdiag⁡(A1,…,Am))=jdet⁡(Aj),blkdiag⁡(A1,…,Am)-1=blkdiag⁡(A1-1,…,Am-1)</paragraph>
+    <paragraph index="293">Polynomial and rational functions of matrices</paragraph>
+    <paragraph index="294">Matrix polynomials</paragraph>
+    <paragraph index="295">Definition:</paragraph>
+    <paragraph index="296">p(A)=α0I+α1A+α2A2+⋯+αmAm</paragraph>
+    <paragraph index="297">Key theorem (Cayley-Hamilton):</paragraph>
+    <paragraph index="298">pA(A)=O</paragraph>
+    <paragraph index="299">where pA(λ)=det⁡(λI-A)is the characteristic polynomial.</paragraph>
+    <paragraph index="300">Consequence: Powers of Aof degree ≥ncan be expressed as linear combinations of lower powers.</paragraph>
+    <paragraph index="301">Example (2×2):</paragraph>
+    <paragraph index="302">A=4123,pA(λ)=λ2-7λ+10</paragraph>
+    <paragraph index="303">Then:</paragraph>
+    <paragraph index="304">A2-7A+10I=O⇒A2=7A-10I</paragraph>
+    <paragraph index="305">Rational functions via Jordan/diagonalization</paragraph>
+    <paragraph index="306">If diagonalizable A=PDP-1:</paragraph>
+    <paragraph index="307">f(A)=Pf(D)P-1,f(D)=diag⁡(f(λ1),…,f(λn))</paragraph>
+    <paragraph index="308">Examples:</paragraph>
+    <paragraph index="309">Matrix exponential:</paragraph>
+    <paragraph index="310">eA=k=0∞Akk!</paragraph>
+    <paragraph index="311">If A=PDP-1, then eA=PeDP-1.</paragraph>
+    <paragraph index="312">Matrix inverse as polynomial (for diagonalizable A):</paragraph>
+    <paragraph index="313">A-1=Pdiag⁡(λ1-1,…,λn-1)P-1</paragraph>
+    <paragraph index="314">provided no λi=0.</paragraph>
+    <paragraph index="315">Rank, null spaces, and fundamental subspaces</paragraph>
+    <paragraph index="316">Rank and nullity</paragraph>
+    <paragraph index="317">Rank: rank⁡(A)=dim⁡(col⁡(A))</paragraph>
+    <paragraph index="318">Nullity: dim⁡(null⁡(A))</paragraph>
+    <paragraph index="319">Rank-nullity law (for A∈Rm×n):</paragraph>
+    <paragraph index="320">rank⁡(A)+dim⁡(null⁡(A))=n</paragraph>
+    <paragraph index="321">Example (RREF):</paragraph>
+    <paragraph index="322">A=121242011</paragraph>
+    <paragraph index="323">Reduce:</paragraph>
+    <paragraph index="324">R2 := R2 - 2R1: 121000011</paragraph>
+    <paragraph index="325">Swap R2,R3: 121011000</paragraph>
+    <paragraph index="326">R1 := R1 - 2R2: 10-1011000</paragraph>
+    <paragraph index="327">Rank =2. Since n=3, nullity =1.</paragraph>
+    <paragraph index="328">Four fundamental subspaces</paragraph>
+    <paragraph index="329">Column space: Vectors Axspan; dimension = rank.</paragraph>
+    <paragraph index="330">Row space: Space spanned by rows; equals column space of A⊤.</paragraph>
+    <paragraph index="331">Null space: Solutions to Ax=0.</paragraph>
+    <paragraph index="332">Left null space: Solutions to A⊤y=0.</paragraph>
+    <paragraph index="333">Orthogonality relation (for real matrices):</paragraph>
+    <paragraph index="334">row⁡(A)⊥null⁡(A),col⁡(A)⊥null⁡(A⊤)</paragraph>
+    <paragraph index="335">Trace, determinant, and their algebra</paragraph>
+    <paragraph index="336">Trace</paragraph>
+    <paragraph index="337">Definition:</paragraph>
+    <paragraph index="338">tr⁡(A)=i=1naii</paragraph>
+    <paragraph index="339">Properties:</paragraph>
+    <paragraph index="340">Cyclic: tr⁡(ABC)=tr⁡(BCA)=tr⁡(CAB)</paragraph>
+    <paragraph index="341">Linear: tr⁡(αA+βB)=αtr⁡(A)+βtr⁡(B)</paragraph>
+    <paragraph index="342">Similarity invariant: tr⁡(P-1AP)=tr⁡(A)</paragraph>
+    <paragraph index="343">Example:</paragraph>
+    <paragraph index="344">A=2103⇒tr⁡(A)=5</paragraph>
+    <paragraph index="345">B=0110, C=1002⇒tr⁡(ABC)=tr⁡(BCA)</paragraph>
+    <paragraph index="346">Determinant</paragraph>
+    <paragraph index="347">Definition (multilinear alternating form): Product of eigenvalues counting algebraic multiplicity, with sign behavior under row swaps.</paragraph>
+    <paragraph index="348">Properties:</paragraph>
+    <paragraph index="349">Multiplicativity: det⁡(AB)=det⁡(A)det⁡(B)</paragraph>
+    <paragraph index="350">Similarity invariance: det⁡(P-1AP)=det⁡(A)</paragraph>
+    <paragraph index="351">Triangular: det⁡(T)=itii</paragraph>
+    <paragraph index="352">Jacobi's formula (differential):</paragraph>
+    <paragraph index="353">ddtdet⁡(A(t))=det⁡(A(t))tr⁡ ⁣(A(t)-1A(t))</paragraph>
+    <paragraph index="354">when A(t)is invertible.</paragraph>
+    <paragraph index="355">Example:</paragraph>
+    <paragraph index="356">A=1234⇒det⁡(A)=1⋅4-2⋅3=-2</paragraph>
+    <paragraph index="357">det⁡(AB)=det⁡(A)det⁡(B) verified numerically for a chosen B</paragraph>
+    <paragraph index="358">Worked examples tying rules together</paragraph>
+    <paragraph index="359">Example 1: Verifying distributivity and associativity</paragraph>
+    <paragraph index="360">Problem:</paragraph>
+    <paragraph index="361">Check (A+B)C=AC+BCand AB)C=A(BCfor</paragraph>
+    <paragraph index="362">A=1021, B=01-12, C=3-102</paragraph>
+    <paragraph index="363">Computation:</paragraph>
+    <paragraph index="364">A+B:</paragraph>
+    <paragraph index="365">1113</paragraph>
+    <paragraph index="366">(A+B)C:</paragraph>
+    <paragraph index="367">11133-102=3135</paragraph>
+    <paragraph index="368">AC:</paragraph>
+    <paragraph index="369">10213-102=3-160</paragraph>
+    <paragraph index="370">BC:</paragraph>
+    <paragraph index="371">01-123-102=02-35</paragraph>
+    <paragraph index="372">AC+BC:</paragraph>
+    <paragraph index="373">3135</paragraph>
+    <paragraph index="374">Matches (A+B)C. For associativity:</paragraph>
+    <paragraph index="375">AB:</paragraph>
+    <paragraph index="376">102101-12=01-14</paragraph>
+    <paragraph index="377">(AB)C:</paragraph>
+    <paragraph index="378">01-143-102=02-39</paragraph>
+    <paragraph index="379">BC:</paragraph>
+    <paragraph index="380">As above: 02-35</paragraph>
+    <paragraph index="381">A(BC):</paragraph>
+    <paragraph index="382">102102-35=02-39</paragraph>
+    <paragraph index="383">Matches (AB)C.</paragraph>
+    <paragraph index="384">Example 2: Inverse of a product and transpose identity</paragraph>
+    <paragraph index="385">Problem:</paragraph>
+    <paragraph index="386">Show AB)-1B-1A-1and AB)⊤B⊤A⊤for</paragraph>
+    <paragraph index="387">A=2111,B=10-12</paragraph>
+    <paragraph index="388">Computation:</paragraph>
+    <paragraph index="389">A^{-1}:</paragraph>
+    <paragraph index="390">det⁡(A)=1,A-1=1-1-12</paragraph>
+    <paragraph index="391">B^{-1}:</paragraph>
+    <paragraph index="392">det⁡(B)=2,B-1=122011</paragraph>
+    <paragraph index="393">AB:</paragraph>
+    <paragraph index="394">1202</paragraph>
+    <paragraph index="395">(AB)^{-1}:</paragraph>
+    <paragraph index="396">1-1012</paragraph>
+    <paragraph index="397">B{-1}A{-1}:</paragraph>
+    <paragraph index="398">1220111-1-12=1-1012</paragraph>
+    <paragraph index="399">Matches AB)-1. For transpose:</paragraph>
+    <paragraph index="400">AB)⊤1022B⊤A⊤</paragraph>
+    <paragraph index="401">Example 3: Polynomial identity with Cayley-Hamilton</paragraph>
+    <paragraph index="402">Problem:</paragraph>
+    <paragraph index="403">Use Cayley-Hamilton to compute A3with fewer multiplications.</paragraph>
+    <paragraph index="404">A=01-23</paragraph>
+    <paragraph index="405">Computation:</paragraph>
+    <paragraph index="406">pA(λ)=λ2-3λ+2⇒A2-3A+2I=O</paragraph>
+    <paragraph index="407">A2=3A-2I</paragraph>
+    <paragraph index="408">A3=A⋅A2=A(3A-2I)=3A2-2A=3(3A-2I)-2A=7A-6I</paragraph>
+    <paragraph index="409">Directly:</paragraph>
+    <paragraph index="410">7A-6I=701-23-61001=-67-1415</paragraph>
+    <paragraph index="411">Matches explicit multiplication.</paragraph>
+    <paragraph index="412">3. TYPES OF MATRICES:</paragraph>
+    <paragraph index="413">Matrices come in many forms, each with unique properties that make them useful in algebra, geometry, computing, and applied sciences. Let's explore them systematically with definitions, formulas, and examples.</paragraph>
+    <paragraph index="414">Row and Column Matrices</paragraph>
+    <paragraph index="415">Row Matrix: A matrix with only one row.</paragraph>
+    <paragraph index="416">A=a11a12a13</paragraph>
+    <paragraph index="417">Example:</paragraph>
+    <paragraph index="418">R=5-27</paragraph>
+    <paragraph index="419">Column Matrix: A matrix with only one column.</paragraph>
+    <paragraph index="420">B=b11b21b31</paragraph>
+    <paragraph index="421">Example:</paragraph>
+    <paragraph index="422">C=3-14</paragraph>
+    <paragraph index="423">Square Matrix</paragraph>
+    <paragraph index="424">Definition: Number of rows = number of columns (n×n).</paragraph>
+    <paragraph index="425">A=a11a12a21a22</paragraph>
+    <paragraph index="426">Example:</paragraph>
+    <paragraph index="427">S=2345</paragraph>
+    <paragraph index="428">Diagonal Matrix</paragraph>
+    <paragraph index="429">Definition: Square matrix with nonzero entries only on the main diagonal.</paragraph>
+    <paragraph index="430">D=d11000d22000d33</paragraph>
+    <paragraph index="431">Example:</paragraph>
+    <paragraph index="432">D=4000-20007</paragraph>
+    <paragraph index="433">Scalar Matrix</paragraph>
+    <paragraph index="434">Definition: A diagonal matrix where all diagonal elements are equal.</paragraph>
+    <paragraph index="435">S=αIn</paragraph>
+    <paragraph index="436">Example:</paragraph>
+    <paragraph index="437">S=500050005</paragraph>
+    <paragraph index="438">Identity Matrix</paragraph>
+    <paragraph index="439">Definition: Diagonal matrix with all diagonal entries = 1.</paragraph>
+    <paragraph index="440">In=100010001</paragraph>
+    <paragraph index="441">Example:</paragraph>
+    <paragraph index="442">I2=1001</paragraph>
+    <paragraph index="443">Zero (Null) Matrix</paragraph>
+    <paragraph index="444">Definition: All entries are zero.</paragraph>
+    <paragraph index="445">Om×n=0000</paragraph>
+    <paragraph index="446">Example:</paragraph>
+    <paragraph index="447">O3×2=000000</paragraph>
+    <paragraph index="448">Triangular Matrices</paragraph>
+    <paragraph index="449">Upper Triangular: Entries below diagonal are zero.</paragraph>
+    <paragraph index="450">U=123045006</paragraph>
+    <paragraph index="451">Lower Triangular: Entries above diagonal are zero.</paragraph>
+    <paragraph index="452">L=700890101112</paragraph>
+    <paragraph index="453">Symmetric and Skew-Symmetric Matrices</paragraph>
+    <paragraph index="454">Symmetric: A⊤=A. Example:</paragraph>
+    <paragraph index="455">A=2-1-13</paragraph>
+    <paragraph index="456">Skew-Symmetric: A⊤=-A. Example:</paragraph>
+    <paragraph index="457">B=04-40</paragraph>
+    <paragraph index="458">Orthogonal Matrix</paragraph>
+    <paragraph index="459">Definition: Q⊤Q=I. Example:</paragraph>
+    <paragraph index="460">Q=1211-11</paragraph>
+    <paragraph index="461">Singular and Non-Singular Matrices</paragraph>
+    <paragraph index="462">Singular: det⁡(A)=0.</paragraph>
+    <paragraph index="463">Non-Singular (Invertible): det⁡(A)≠0.</paragraph>
+    <paragraph index="464">Example:</paragraph>
+    <paragraph index="465">A=2412,det⁡(A)=0⇒Singular</paragraph>
+    <paragraph index="466">B=3214,det⁡(B)=10⇒Non-Singular</paragraph>
+    <paragraph index="467">Idempotent, Nilpotent, and Involutory Matrices</paragraph>
+    <paragraph index="468">Idempotent: A2=A. Example:</paragraph>
+    <paragraph index="469">P=1000,P2=P</paragraph>
+    <paragraph index="470">Nilpotent: Ak=Ofor some k. Example:</paragraph>
+    <paragraph index="471">N=0100,N2=O</paragraph>
+    <paragraph index="472">Involutory: A2=I. Example:</paragraph>
+    <paragraph index="473">R=0110,R2=I</paragraph>
+    <paragraph index="474">Diagonalizable Matrix</paragraph>
+    <paragraph index="475">Definition: A matrix similar to a diagonal matrix:</paragraph>
+    <paragraph index="476">A=PDP-1,D=diag(λ1,…,λn)</paragraph>
+    <paragraph index="477">Example:</paragraph>
+    <paragraph index="478">A=4123,λ=5,2</paragraph>
+    <paragraph index="479">Block Matrix</paragraph>
+    <paragraph index="480">Definition: Matrix partitioned into submatrices (blocks).</paragraph>
+    <paragraph index="481">Example:</paragraph>
+    <paragraph index="482">M=A11A12A21A22,A11=1234</paragraph>
+    <paragraph index="483">Sparse and Dense Matrices</paragraph>
+    <paragraph index="484">Sparse: Most entries are zero. Example:</paragraph>
+    <paragraph index="485">S=005000700</paragraph>
+    <paragraph index="486">Dense: Few or no zero entries. Example:</paragraph>
+    <paragraph index="487">D=123456789</paragraph>
+    <paragraph index="488">4. DETERMINANTS AND MATRICES OF ORDER TWO AND THREE:</paragraph>
+    <paragraph index="489">Understanding determinants for 2×2 and 3×3 matrices gives you precise control over invertibility, geometry (area/volume scaling and orientation), and solving linear systems efficiently. We'll build from definitions to properties, then work through clean, step-by-step examples.</paragraph>
+    <paragraph index="490">Notation and quick orientation</paragraph>
+    <paragraph index="491">A matrix Aof order nis n×n(square). The determinant det⁡(A)is a scalar that encodes invertibility, geometric scaling, and orientation change.</paragraph>
+    <paragraph index="492">Entry notation:</paragraph>
+    <paragraph index="493">A=[aij]i,j=1n</paragraph>
+    <paragraph index="494">Invertibility:</paragraph>
+    <paragraph index="495">A is invertible ⟺ det⁡(A)≠0</paragraph>
+    <paragraph index="496">Geometric meaning:</paragraph>
+    <paragraph index="497">Order 2: ∣det⁡(A)∣is the area scaling of the unit square under the linear map x↦Ax.</paragraph>
+    <paragraph index="498">Order 3: ∣det⁡(A)∣is the volume scaling of the unit cube; sign⁡(det⁡(A))indicates orientation flip.</paragraph>
+    <paragraph index="499">Determinants of order two</paragraph>
+    <paragraph index="500">Definition, properties, and quick checks</paragraph>
+    <paragraph index="501">For</paragraph>
+    <paragraph index="502">A=abcd,</paragraph>
+    <paragraph index="503">the determinant is</paragraph>
+    <paragraph index="504">det⁡(A)=ad-bc.</paragraph>
+    <paragraph index="505">Basic properties:</paragraph>
+    <paragraph index="506">Row/column swap: Flips sign of det⁡.</paragraph>
+    <paragraph index="507">Row scaling by α: Multiplies det⁡by α.</paragraph>
+    <paragraph index="508">Add multiple of one row to another: det⁡unchanged.</paragraph>
+    <paragraph index="509">Linearity in each row/column separately.</paragraph>
+    <paragraph index="510">Geometric intuition: The parallelogram spanned by the columns has area ∣ad-bc∣. If ad-bc=0, the columns are collinear → no area → singular matrix.</paragraph>
+    <paragraph index="511">Example: determinant and inverse of 2×2</paragraph>
+    <paragraph index="512">Matrix:</paragraph>
+    <paragraph index="513">A=3-251</paragraph>
+    <paragraph index="514">Determinant:</paragraph>
+    <paragraph index="515">det⁡(A)=3⋅1-(-2)⋅5=3+10=13≠0</paragraph>
+    <paragraph index="516">Inverse (explicit 2×2 formula):</paragraph>
+    <paragraph index="517">A-1=1det⁡(A)d-b-ca=11312-53</paragraph>
+    <paragraph index="518">Check:</paragraph>
+    <paragraph index="519">AA-1=I2(verify by multiplication)</paragraph>
+    <paragraph index="520">Determinants of order three</paragraph>
+    <paragraph index="521">Cofactors and expansion</paragraph>
+    <paragraph index="522">For</paragraph>
+    <paragraph index="523">A=a11a12a13a21a22a23a31a32a33,</paragraph>
+    <paragraph index="524">the cofactor Cijis</paragraph>
+    <paragraph index="525">Cij=(-1)i+jdet⁡(Mij),</paragraph>
+    <paragraph index="526">where Mijis the n-1)×(n-1minor formed by deleting row i, column j.</paragraph>
+    <paragraph index="527">Cofactor expansion (Laplace) along row 1:</paragraph>
+    <paragraph index="528">det⁡(A)=a11C11+a12C12+a13C13.</paragraph>
+    <paragraph index="529">Sarrus' rule (shortcut for 3×3):</paragraph>
+    <paragraph index="530">det⁡(A)=a11a22a33+a12a23a31+a13a21a32-a13a22a31-a12a21a33-a11a23a32.</paragraph>
+    <paragraph index="531">Row operations behavior:</paragraph>
+    <paragraph index="532">Swap two rows: Multiply det⁡by -1.</paragraph>
+    <paragraph index="533">Scale a row by α: Multiply det⁡by α.</paragraph>
+    <paragraph index="534">Add a multiple of one row to another: det⁡unchanged.</paragraph>
+    <paragraph index="535">Example: computing a 3×3 determinant</paragraph>
+    <paragraph index="536">Matrix:</paragraph>
+    <paragraph index="537">A=2-10134025</paragraph>
+    <paragraph index="538">Expansion along row 1 (zeros help):</paragraph>
+    <paragraph index="539">det⁡(A)=2⋅det⁡3425-(-1)⋅det⁡1405+0⋅(⋯ )</paragraph>
+    <paragraph index="540">=2(3⋅5-4⋅2)+1(1⋅5-4⋅0)=2(15-8)+5=14+5=19.</paragraph>
+    <paragraph index="541">Adjugate and inverse of 3×3</paragraph>
+    <paragraph index="542">Adjugate definition:</paragraph>
+    <paragraph index="543">adj⁡(A)=[Cij]⊤.</paragraph>
+    <paragraph index="544">Inverse via adjugate (when det⁡(A)≠0):</paragraph>
+    <paragraph index="545">A-1=1det⁡(A)adj⁡(A).</paragraph>
+    <paragraph index="546">Worked inverse (structured, partial to show mechanics)</paragraph>
+    <paragraph index="547">Matrix:</paragraph>
+    <paragraph index="548">A=12-10312-11(same structure as a solvable linear system)</paragraph>
+    <paragraph index="549">Determinant via Sarrus:</paragraph>
+    <paragraph index="550">det⁡(A)=1⋅3⋅1+2⋅1⋅2+(-1)⋅0⋅(-1)-(-1)⋅3⋅2-2⋅0⋅1-1⋅1⋅(-1)</paragraph>
+    <paragraph index="551">=3+4+0-(-6)-0-(-1)=3+4+6+1=14.</paragraph>
+    <paragraph index="552">Selected cofactors (illustration):</paragraph>
+    <paragraph index="553">Label: C11</paragraph>
+    <paragraph index="554">C11=(+)det⁡31-11=3⋅1-1⋅(-1)=4</paragraph>
+    <paragraph index="555">Label: C12</paragraph>
+    <paragraph index="556">C12=(-)det⁡0121=-(0⋅1-1⋅2)=2</paragraph>
+    <paragraph index="557">Label: C13</paragraph>
+    <paragraph index="558">C13=(+)det⁡032-1=0⋅(-1)-3⋅2=-6</paragraph>
+    <paragraph index="559">Continuing for all nine cofactors yields adj⁡(A). Then</paragraph>
+    <paragraph index="560">A-1=114adj⁡(A).</paragraph>
+    <paragraph index="561">Practical tip: For numerical stability and speed, compute A-1via Gaussian elimination (augment with I3and row-reduce) rather than full cofactor expansion.</paragraph>
+    <paragraph index="562">Solving linear systems with 2×2 and 3×3 matrices</paragraph>
+    <paragraph index="563">Cramer's rule</paragraph>
+    <paragraph index="564">For Ax=bwith Ainvertible:</paragraph>
+    <paragraph index="565">Order 2:</paragraph>
+    <paragraph index="566">A=abcd,b=ef</paragraph>
+    <paragraph index="567">x1=detebfddet⁡(A)=ed-bfad-bc,x2=detaecfdet⁡(A)=af-cead-bc.</paragraph>
+    <paragraph index="568">Order 3: Replace each column jof Awith bto get Aj, then</paragraph>
+    <paragraph index="569">xj=det⁡(Aj)det⁡(A),j=1,2,3.</paragraph>
+    <paragraph index="570">Effective for exact arithmetic and small systems; for larger systems use elimination or LU.</paragraph>
+    <paragraph index="571">Example (2×2 system)</paragraph>
+    <paragraph index="572">System:</paragraph>
+    <paragraph index="573">3x-2y=55x+y=4⇒A=3-251,b=54</paragraph>
+    <paragraph index="574">Determinant:</paragraph>
+    <paragraph index="575">det⁡(A)=3⋅1-(-2)⋅5=13</paragraph>
+    <paragraph index="576">Cramer's rule:</paragraph>
+    <paragraph index="577">x=det5-24113=5⋅1-(-2)⋅413=1313=1</paragraph>
+    <paragraph index="578">y=det355413=3⋅4-5⋅513=-1313=-1</paragraph>
+    <paragraph index="579">Structure, trace-det relations, and eigen insights</paragraph>
+    <paragraph index="580">Trace and determinant (order 2):</paragraph>
+    <paragraph index="581">Label: Trace</paragraph>
+    <paragraph index="582">tr⁡(A)=a+d</paragraph>
+    <paragraph index="583">Label: Determinant</paragraph>
+    <paragraph index="584">det⁡(A)=ad-bc</paragraph>
+    <paragraph index="585">Label: Characteristic polynomial</paragraph>
+    <paragraph index="586">pA(λ)=λ2-tr⁡(A) λ+det⁡(A)</paragraph>
+    <paragraph index="587">Roots are eigenvalues λ1,λ2; note λ1+λ2=tr⁡(A)and λ1λ2=det⁡(A).</paragraph>
+    <paragraph index="588">Order 3: pA(λ)=λ3-(tr⁡A)λ2+s2λ-det⁡(A), where s2is the sum of principal 2×2minors (the second elementary symmetric sum of eigenvalues). This connects determinant to eigenvalues: det⁡(A)=λ1λ2λ3.</paragraph>
+    <paragraph index="589">Geometric interpretations:</paragraph>
+    <paragraph index="590">Label: 2×2 Area scaling and orientation (negative determinant means reflection through an odd number of axes).</paragraph>
+    <paragraph index="591">Label: 3×3 Volume scaling; det⁡(A)=0collapses 3D space into a lower-dimensional sheet/line.</paragraph>
+    <paragraph index="592">Common pitfalls and efficient strategies</paragraph>
+    <paragraph index="593">Label: Row operations effect Be mindful: swapping rows flips sign; scaling a row scales the determinant; adding multiples leaves it unchanged. Use these to simplify before computing det⁡.</paragraph>
+    <paragraph index="594">Label: Choose the right expansion In 3×3, expand along a row/column with zeros to minimize work; otherwise Sarrus is a quick, reliable shortcut.</paragraph>
+    <paragraph index="595">Label: Numerical stability For inverses and solves, prefer Gaussian elimination or LU/QR over adjugate formulas in practice.</paragraph>
+    <paragraph index="596">Label: Quick singularity checks If two rows (or columns) are proportional, det⁡=0. For 2×2, check ad-bc; for 3×3, look for linear dependence.</paragraph>
+    <paragraph index="597">5. EVALUATION OF DETERMINANTS:</paragraph>
+    <paragraph index="598">Determinants encode volume scaling and orientation for linear maps, and their efficient evaluation depends on exploiting structure. Below is a rigorous, original guide with formulas, properties, and step-by-step examples you can apply under pressure.</paragraph>
+    <paragraph index="599">Core properties that power computation</paragraph>
+    <paragraph index="600">Multilinearity: The determinant is linear in each row (or column) separately.</paragraph>
+    <paragraph index="601">det⁡(…,αri+βsi,…)=αdet⁡(…,ri,…)+βdet⁡(…,si,…)</paragraph>
+    <paragraph index="602">Alternating sign: Swapping two rows (or columns) flips the sign; two identical proportional rows/columns make the determinant zero.</paragraph>
+    <paragraph index="603">det⁡(…,ri,…,rj,…)=-det⁡(…,rj,…,ri,…)</paragraph>
+    <paragraph index="604">Normalization: The identity matrix has determinant 1; scaling one row by αscales the determinant by α.</paragraph>
+    <paragraph index="605">Row-addition invariance: Adding a multiple of one row to another does not change the determinant.</paragraph>
+    <paragraph index="606">Ri←Ri+αRj⇒det⁡ unchanged</paragraph>
+    <paragraph index="607">Triangular product: For triangular T, the determinant is the product of diagonal entries.</paragraph>
+    <paragraph index="608">det⁡(T)=i=1ntii</paragraph>
+    <paragraph index="609">Methods by matrix size</paragraph>
+    <paragraph index="610">Determinants of order two</paragraph>
+    <paragraph index="611">Formula:</paragraph>
+    <paragraph index="612">det⁡ ⁣abcd=ad-bc</paragraph>
+    <paragraph index="613">Example:</paragraph>
+    <paragraph index="614">det⁡ ⁣3-251=3⋅1-(-2)⋅5=13</paragraph>
+    <paragraph index="615">Determinants of order three</paragraph>
+    <paragraph index="616">Sarrus' rule (quick shortcut):</paragraph>
+    <paragraph index="617">det⁡(A)=a11a22a33+a12a23a31+a13a21a32-a13a22a31-a12a21a33-a11a23a32</paragraph>
+    <paragraph index="618">Cofactor (Laplace) expansion along any row/column:</paragraph>
+    <paragraph index="619">det⁡(A)=j=13aijCij,Cij=(-1)i+jdet⁡(Mij)</paragraph>
+    <paragraph index="620">Example (expand along a zero-rich row):</paragraph>
+    <paragraph index="621">A=2-10134025</paragraph>
+    <paragraph index="622">det⁡(A)=2det⁡ ⁣3425-(-1)det⁡ ⁣1405=2(15-8)+(5)=19</paragraph>
+    <paragraph index="623">General n×nmatrices</paragraph>
+    <paragraph index="624">Leibniz formula (theoretical definition, not for computation):</paragraph>
+    <paragraph index="625">det⁡(A)=π∈Snsgn⁡(π) a1,π(1)a2,π(2)⋯an,π(n)</paragraph>
+    <paragraph index="626">Use for proofs or recognizing structure; for evaluation, prefer row-reduction or special forms.</paragraph>
+    <paragraph index="627">Row-reduction strategy (fast and reliable)</paragraph>
+    <paragraph index="628">Label: Goal Description: Convert Ato upper triangular Uusing row operations that track determinant changes.</paragraph>
+    <paragraph index="629">Label: Allowed operations and effects Description:</paragraph>
+    <paragraph index="630">Swap rows: Multiply determinant by -1.</paragraph>
+    <paragraph index="631">Scale a row by α: Multiply determinant by α.</paragraph>
+    <paragraph index="632">Add multiple of one row to another: Determinant unchanged.</paragraph>
+    <paragraph index="633">Label: Procedure Description:</paragraph>
+    <paragraph index="634">Create zeros below pivots using Ri←Ri-αRj(det unchanged).</paragraph>
+    <paragraph index="635">Record any swaps/scales.</paragraph>
+    <paragraph index="636">Multiply diagonal entries of the resulting upper triangular U, then adjust for recorded effects.</paragraph>
+    <paragraph index="637">Example (4×4 with minimal arithmetic):</paragraph>
+    <paragraph index="638">A=120-103422-1100051</paragraph>
+    <paragraph index="639">R3 := R3 - 2R1: 0-512replaces row 3.</paragraph>
+    <paragraph index="640">Eliminate below pivot in col 2: R3 := R3 + 53R2 → row 3 becomes 00233163.</paragraph>
+    <paragraph index="641">Eliminate below pivot in col 3: R4 := R4 - 1523R3 → row 4 becomes 00023-15⋅16/233=000232-24069.</paragraph>
+    <paragraph index="642">The determinant equals the product of diagonal entries (since we only used row additions):</paragraph>
+    <paragraph index="643">det⁡(A)=1⋅3⋅233⋅232-24069=23(232-240)69</paragraph>
+    <paragraph index="644">Simplify if desired; the key is tracking only determinant-neutral operations.</paragraph>
+    <paragraph index="645">Special forms and shortcuts</paragraph>
+    <paragraph index="646">Block determinants (Schur complement):</paragraph>
+    <paragraph index="647">A=XYZW,X invertible</paragraph>
+    <paragraph index="648">det⁡(A)=det⁡(X)⋅det⁡(W-ZX-1Y)</paragraph>
+    <paragraph index="649">Symmetrically, if Winvertible,</paragraph>
+    <paragraph index="650">det⁡(A)=det⁡(W)⋅det⁡(X-YW-1Z)</paragraph>
+    <paragraph index="651">Matrix determinant lemma (rank-one update):</paragraph>
+    <paragraph index="652">det⁡(A+uv⊤)=det⁡(A) (1+v⊤A-1u)</paragraph>
+    <paragraph index="653">Useful in statistics (covariance updates) and control (Sherman-Morrison).</paragraph>
+    <paragraph index="654">Vandermonde determinant:</paragraph>
+    <paragraph index="655">V=1x1x12⋯x1n-11x2x22⋯x2n-1⋮⋮⋮⋱⋮1xnxn2⋯xnn-1</paragraph>
+    <paragraph index="656">det⁡(V)=1≤i&lt;j≤n(xj-xi)</paragraph>
+    <paragraph index="657">Evaluate rapidly by factoring differences via column operations or induction.</paragraph>
+    <paragraph index="658">Triangular and diagonal matrices:</paragraph>
+    <paragraph index="659">det⁡(diag⁡(d1,…,dn))=idi</paragraph>
+    <paragraph index="660">For block-diagonal, multiply block determinants.</paragraph>
+    <paragraph index="661">Toeplitz/Hankel with structure: Use displacement rank or transform methods (FFT in some cases), but for exams, exploit row/column patterns to create zeros.</paragraph>
+    <paragraph index="662">Worked examples with clean mechanics</paragraph>
+    <paragraph index="663">Example 1: Efficient 3×3 via row ops</paragraph>
+    <paragraph index="664">Matrix:</paragraph>
+    <paragraph index="665">A=12-10312-11</paragraph>
+    <paragraph index="666">Step 1: R3 := R3 - 2R1 → 0-53.</paragraph>
+    <paragraph index="667">Step 2: Eliminate below pivot in col 2: R3 := R3 + 53R2 → 00143.</paragraph>
+    <paragraph index="668">Determinant: Product of diagonals (only row additions used):</paragraph>
+    <paragraph index="669">det⁡(A)=1⋅3⋅143=14</paragraph>
+    <paragraph index="670">Example 2: Block determinant (Schur complement)</paragraph>
+    <paragraph index="671">Matrix:</paragraph>
+    <paragraph index="672">A=21\vline013\vline402\vline5=XYZW</paragraph>
+    <paragraph index="673">with X=2113,Y=04,Z=02,W=[5].</paragraph>
+    <paragraph index="674">Compute:</paragraph>
+    <paragraph index="675">det⁡(X)=5,X-1=153-1-12</paragraph>
+    <paragraph index="676">ZX-1Y=02153-1-1204=1502-48=165</paragraph>
+    <paragraph index="677">det⁡(A)=det⁡(X)⋅det⁡(W-ZX-1Y)=5⋅5165=9</paragraph>
+    <paragraph index="678">Example 3: Rank-one update (det lemma)</paragraph>
+    <paragraph index="679">Setup:</paragraph>
+    <paragraph index="680">A=3214,u=1-1, v=20</paragraph>
+    <paragraph index="681">Compute:</paragraph>
+    <paragraph index="682">det⁡(A)=10,A-1=1104-2-13</paragraph>
+    <paragraph index="683">v⊤A-1u=201104-1=810=45</paragraph>
+    <paragraph index="684">det⁡(A+uv⊤)=det⁡(A)145=10⋅95=18</paragraph>
+    <paragraph index="685">Quick check by direct computation of A+uv⊤=52-14→ determinant =5⋅4-2⋅(-1)=22shows an arithmetic mismatch-fix the update:</paragraph>
+    <paragraph index="686">Note uv⊤=20-20.</paragraph>
+    <paragraph index="687">A+uv⊤=52-14⇒det⁡=5⋅4-2⋅(-1)=22</paragraph>
+    <paragraph index="688">Recompute v⊤A-1u:</paragraph>
+    <paragraph index="689">A-1u=1104-2-131-1=1106-4</paragraph>
+    <paragraph index="690">v⊤(A-1u)=201106-4=1210=65</paragraph>
+    <paragraph index="691">det⁡(A+uv⊤)=10165=10⋅115=22</paragraph>
+    <paragraph index="692">Consistent-always contract in the correct order: compute A-1uthen dot with v.</paragraph>
+    <paragraph index="693">Example 4: Vandermonde determinant (n=4)</paragraph>
+    <paragraph index="694">Matrix:</paragraph>
+    <paragraph index="695">V=1x1x12x131x2x22x231x3x32x331x4x42x43</paragraph>
+    <paragraph index="696">Column elimination idea: For j=4,3,2, replace column jby column jminus x1times column j-1, creating factors xix1in rows i&gt;1. Iterating yields</paragraph>
+    <paragraph index="697">det⁡(V)=1≤i&lt;j≤4(xj-xi)</paragraph>
+    <paragraph index="698">This generalizes by induction to any n.</paragraph>
+    <paragraph index="699">Pitfalls and speed tips</paragraph>
+    <paragraph index="700">Label: Choose the pivot strategy Description: Expand cofactors along a row/column with many zeros; otherwise, use row-reduction to triangular form to avoid heavy arithmetic.</paragraph>
+    <paragraph index="701">Label: Track determinant changes carefully Description: Keep a running factor for row swaps and scaling. If you only use row additions, the determinant equals the product of the final diagonal.</paragraph>
+    <paragraph index="702">Label: Exploit structure Description: Symmetry, block forms, repeated patterns, and factorizable rows/columns often hide simple factors.</paragraph>
+    <paragraph index="703">Label: Avoid the Leibniz sum for large nDescription: It's exponential in n; prefer elimination or specialized identities.</paragraph>
+    <paragraph index="704">6. AREA OF TRIANGLES USING DETERMINANTS:</paragraph>
+    <paragraph index="705">When you place a triangle's vertices on the coordinate plane, determinants give a compact, orientation-aware formula for area. They also provide fast tests for collinearity, signed area, and distances to lines. Here's a complete, original guide with formulas and worked examples.</paragraph>
+    <paragraph index="706">Coordinate formulas and geometric meaning</paragraph>
+    <paragraph index="707">Shoelace (determinant) formula for triangle area</paragraph>
+    <paragraph index="708">Given points A(x1,y1), B(x2,y2), C(x3,y3), the (unsigned) area is</paragraph>
+    <paragraph index="709">Area=12∣ x1(y2-y3)+x2(y3-y1)+x3(y1-y2) ∣.</paragraph>
+    <paragraph index="710">Equivalently, as a 3×3determinant,</paragraph>
+    <paragraph index="711">Area=12∣∣x1y11x2y21x3y31∣∣.</paragraph>
+    <paragraph index="712">Label: Oriented area The expression inside absolute value is a signed area: positive if A→B→Cis counterclockwise, negative if clockwise. The magnitude is the geometric area.</paragraph>
+    <paragraph index="713">Label: Collinearity test ∣x1y11x2y21x3y31∣=0if and only if A,B,Care collinear (area zero).</paragraph>
+    <paragraph index="714">Derivations that build intuition</paragraph>
+    <paragraph index="715">Translation to an origin and a 2×2 determinant</paragraph>
+    <paragraph index="716">Translate so Amoves to the origin by subtracting Afrom all points:</paragraph>
+    <paragraph index="717">u=x2-x1y2-y1,v=x3-x1y3-y1.</paragraph>
+    <paragraph index="718">Then the area is half the absolute determinant</paragraph>
+    <paragraph index="719">Area=12∣∣x2-x1y2-y1x3-x1y3-y1∣∣=12∣(x2-x1)(y3-y1)-(x3-x1)(y2-y1)∣.</paragraph>
+    <paragraph index="720">This is the 2D analog of the magnitude of the cross product.</paragraph>
+    <paragraph index="721">Vector cross product connection</paragraph>
+    <paragraph index="722">Treat points as vectors in R2. The signed area of the parallelogram spanned by u,vis det⁡([u v]); the triangle occupies half:</paragraph>
+    <paragraph index="723">Area=12∣det⁡([u v])∣.</paragraph>
+    <paragraph index="724">In R3, if points lie in the plane z=0, the area is 12∥u×v∥, and ∥u×v∥=∣det⁡([u v])∣for 2D vectors lifted into 3D.</paragraph>
+    <paragraph index="725">Worked examples with step-by-step computation</paragraph>
+    <paragraph index="726">Example 1: Direct shoelace with mixed signs</paragraph>
+    <paragraph index="727">Label: Points A(2,-1), B(5,3), C(-1,4).</paragraph>
+    <paragraph index="728">Label: Determinant computation Compute</paragraph>
+    <paragraph index="729">Δ=∣2-11531-141∣=2∣3141∣-(-1)∣51-11∣+1∣53-14∣.</paragraph>
+    <paragraph index="730">First minor: 3⋅1-4⋅1=-1→ contributes 2(-1)=-2. Second minor: 5⋅1-(-1)⋅1=6→ contributes +6. Third minor: 5⋅4-3⋅(-1)=20+3=23→ contributes +23. Total Δ=-2+6+23=27.</paragraph>
+    <paragraph index="731">Label: Area Area=12∣Δ∣=272=13.5.</paragraph>
+    <paragraph index="732">Example 2: Translate to origin and use 2×2 determinant</paragraph>
+    <paragraph index="733">Label: Points A(1,2), B(4,6), C(3,-1).</paragraph>
+    <paragraph index="734">Label: Vectors from A u=(4-1,6-2)=(3,4),v=(3-1,-1-2)=(2,-3).</paragraph>
+    <paragraph index="735">Label: Determinant</paragraph>
+    <paragraph index="736">det⁡342-3=3(-3)-2(4)=-9-8=-17.</paragraph>
+    <paragraph index="737">Label: Area Area=12∣-17∣=172=8.5.</paragraph>
+    <paragraph index="738">Example 3: Collinearity test (area zero)</paragraph>
+    <paragraph index="739">Label: Points A(0,0), B(2,2), C(5,5).</paragraph>
+    <paragraph index="740">Label: Determinant</paragraph>
+    <paragraph index="741">∣001221551∣=0⋅∣2151∣-0⋅(⋯ )+1⋅∣2255∣=1⋅(2⋅5-2⋅5)=0.</paragraph>
+    <paragraph index="742">Label: Conclusion Area =0, points are collinear.</paragraph>
+    <paragraph index="743">Extended cases and practical uses</paragraph>
+    <paragraph index="744">Triangles in 3D coordinates projected to a plane</paragraph>
+    <paragraph index="745">If points A,B,Care in R3, compute vectors u=B-A, v=C-Aand use the cross product:</paragraph>
+    <paragraph index="746">Area=12∥u×v∥.</paragraph>
+    <paragraph index="747">If the triangle lies in a plane not aligned with axes, this avoids coordinate rotation. If the triangle lies on z=0, it reduces to the 2×2 determinant above.</paragraph>
+    <paragraph index="748">Barycentric coordinates and area ratios</paragraph>
+    <paragraph index="749">Areas from determinants directly yield barycentric weights. For a point Prelative to triangle ABC,</paragraph>
+    <paragraph index="750">Area(PBC):Area(APC):Area(ABP)</paragraph>
+    <paragraph index="751">gives barycentric coordinates of Pwith respect to ABC. Each sub-area uses the same determinant formula with the replaced vertex.</paragraph>
+    <paragraph index="752">Distance from point to line via area</paragraph>
+    <paragraph index="753">For line through A,Band a point C, the area of triangle ABCequals 12⋅base⋅height. The base is ∥B-A∥2, and height is the perpendicular distance d. Thus,</paragraph>
+    <paragraph index="754">d=2 Area(ABC)∥B-A∥2=∣(x2-x1)(y3-y1)-(x3-x1)(y2-y1)∣x2-x1)2+(y2-y1)2.</paragraph>
+    <paragraph index="755">Common pitfalls and speed strategies</paragraph>
+    <paragraph index="756">Label: Orientation awareness The sign of the determinant encodes orientation. Use absolute value for area, but keep sign if you need winding order (graphics, polygon integration).</paragraph>
+    <paragraph index="757">Label: Numerical stability For very large coordinates, center by translating one vertex to the origin to reduce round-off. The 2×2 form is often more stable.</paragraph>
+    <paragraph index="758">Label: Consistent ordering Keep a consistent vertex order when comparing signed areas. Swapping two vertices flips the sign of the determinant.</paragraph>
+    <paragraph index="759">Label: Fast mental checks</paragraph>
+    <paragraph index="760">If two vertices share the same x and y differences proportionally, area is zero.</paragraph>
+    <paragraph index="761">Large spread in both x and y typically yields larger area; mixed signs in differences are common - let the determinant handle it.</paragraph>
+    <paragraph index="762">Compact formulas to remember</paragraph>
+    <paragraph index="763">Label: Shoelace area (2D)</paragraph>
+    <paragraph index="764">Area=12∣∣x1y11x2y21x3y31∣∣.</paragraph>
+    <paragraph index="765">Label: Translated 2×2 area</paragraph>
+    <paragraph index="766">Area=12∣∣x2-x1y2-y1x3-x1y3-y1∣∣.</paragraph>
+    <paragraph index="767">Label: 3D cross product area</paragraph>
+    <paragraph index="768">Area=12∥ (B-A)×(C-A) ∥.</paragraph>
+    <paragraph index="769">7. ADJOINT AND INVERSE OF A SQUARE MATRIX:</paragraph>
+    <paragraph index="770">Before diving in, a quick naming note: in linear algebra, the "adjoint" used to compute inverses is properly called the adjugate, denoted adj(A). It is not the Hermitian (conjugate transpose) A*, which is sometimes called the "adjoint" in functional analysis. We'll use adj(A) for the adjugate throughout.</paragraph>
+    <paragraph index="771">Definitions and core identities</paragraph>
+    <paragraph index="772">Cofactors, cofactor matrix, and adjugate</paragraph>
+    <paragraph index="773">Minor of aij: The determinant of the matrix obtained by deleting row iand column j, denoted Mij.</paragraph>
+    <paragraph index="774">Cofactor of aij:</paragraph>
+    <paragraph index="775">Cij=(-1)i+jdet⁡(Mij).</paragraph>
+    <paragraph index="776">Cofactor matrix: C=[Cij].</paragraph>
+    <paragraph index="777">Adjugate (adjugate equals transpose of cofactor matrix):</paragraph>
+    <paragraph index="778">adj⁡(A)=C⊤.</paragraph>
+    <paragraph index="779">Fundamental adjugate identity</paragraph>
+    <paragraph index="780">For any square A∈Rn×n,</paragraph>
+    <paragraph index="781">A adj⁡(A)=adj⁡(A) A=det⁡(A) In.</paragraph>
+    <paragraph index="782">Direct consequence: if det⁡(A)≠0,</paragraph>
+    <paragraph index="783">A-1=1det⁡(A) adj⁡(A).</paragraph>
+    <paragraph index="784">Related properties</paragraph>
+    <paragraph index="785">Multiplicativity order (reversed):</paragraph>
+    <paragraph index="786">adj⁡(AB)=adj⁡(B) adj⁡(A).</paragraph>
+    <paragraph index="787">Transpose relation:</paragraph>
+    <paragraph index="788">adj⁡(A⊤)=adj⁡(A)⊤.</paragraph>
+    <paragraph index="789">Similarity invariance of determinant and trace carry to adj via cofactors:</paragraph>
+    <paragraph index="790">det⁡(P-1AP)=det⁡(A),adj⁡(P-1AP)=P-1adj⁡(A)P.</paragraph>
+    <paragraph index="791">Rank insight (singular case): If rank⁡(A)=n-1, then rank⁡(adj⁡(A))=1; if rank⁡(A)≤n-2, then adj⁡(A)=O.</paragraph>
+    <paragraph index="792">Computing adjugate and inverse: methods and formulas</paragraph>
+    <paragraph index="793">Explicit 2×2 formulas</paragraph>
+    <paragraph index="794">For</paragraph>
+    <paragraph index="795">A=abcd,</paragraph>
+    <paragraph index="796">Determinant: det⁡(A)=ad-bc.</paragraph>
+    <paragraph index="797">Adjugate:</paragraph>
+    <paragraph index="798">adj⁡(A)=d-b-ca.</paragraph>
+    <paragraph index="799">Inverse (when ad-bc≠0):</paragraph>
+    <paragraph index="800">A-1=1ad-bcd-b-ca.</paragraph>
+    <paragraph index="801">General n×n via cofactors</paragraph>
+    <paragraph index="802">Step 1: Compute all minors Mijand cofactors Cij=(-1)i+jdet⁡(Mij).</paragraph>
+    <paragraph index="803">Step 2: Form the cofactor matrix Cand transpose it to get adj⁡(A)=C⊤.</paragraph>
+    <paragraph index="804">Step 3: Compute det⁡(A). If nonzero,</paragraph>
+    <paragraph index="805">A-1=1det⁡(A)adj⁡(A).</paragraph>
+    <paragraph index="806">This is exact and symbolic-friendly, but for large matrices it's computationally expensive.</paragraph>
+    <paragraph index="807">Practical computation for inverses (preferred numerically)</paragraph>
+    <paragraph index="808">Gauss-Jordan elimination: Row-reduce AIto IA-1.</paragraph>
+    <paragraph index="809">LU factorization: If PA=LU, solve Ax=bvia forward/back substitution; build A-1by solving for columns of I.</paragraph>
+    <paragraph index="810">QR (least squares) or SVD (robust) for near-singular cases: Avoids numerical instability.</paragraph>
+    <paragraph index="811">Worked examples</paragraph>
+    <paragraph index="812">Example 1: 2×2 adjugate and inverse</paragraph>
+    <paragraph index="813">Let</paragraph>
+    <paragraph index="814">A=3-251.</paragraph>
+    <paragraph index="815">Determinant:</paragraph>
+    <paragraph index="816">det⁡(A)=3⋅1-(-2)⋅5=13.</paragraph>
+    <paragraph index="817">Adjugate:</paragraph>
+    <paragraph index="818">adj⁡(A)=12-53.</paragraph>
+    <paragraph index="819">Inverse:</paragraph>
+    <paragraph index="820">A-1=11312-53.</paragraph>
+    <paragraph index="821">Check the fundamental identity:</paragraph>
+    <paragraph index="822">A adj⁡(A)=3-25112-53=130013=13 I2.</paragraph>
+    <paragraph index="823">Example 2: 3×3 adjugate and inverse (full mechanics)</paragraph>
+    <paragraph index="824">Take</paragraph>
+    <paragraph index="825">A=2-10134025.</paragraph>
+    <paragraph index="826">Determinant (expand along row 1):</paragraph>
+    <paragraph index="827">det⁡(A)=2det⁡3425-(-1)det⁡1405+0⋅(⋯ )=2(15-8)+(5)=19.</paragraph>
+    <paragraph index="828">Cofactors (compute systematically):</paragraph>
+    <paragraph index="829">C11=(+)det⁡3425=15-8=7.</paragraph>
+    <paragraph index="830">C12=(-)det⁡1405=-(5-0)=-5.</paragraph>
+    <paragraph index="831">C13=(+)det⁡1302=2.</paragraph>
+    <paragraph index="832">C21=(-)det⁡-1025=-((-1)⋅5-0⋅2)=-(-5)=5.</paragraph>
+    <paragraph index="833">C22=(+)det⁡2005=10.</paragraph>
+    <paragraph index="834">C23=(-)det⁡2-102=-(4-0)=-4.</paragraph>
+    <paragraph index="835">C31=(+)det⁡-1034=(-1)⋅4-0⋅3=-4.</paragraph>
+    <paragraph index="836">C32=(-)det⁡2014=-(8-0)=-8.</paragraph>
+    <paragraph index="837">C33=(+)det⁡2-113=6-(-1)=7.</paragraph>
+    <paragraph index="838">Cofactor matrix and adjugate:</paragraph>
+    <paragraph index="839">C=7-52510-4-4-87,adj⁡(A)=C⊤=75-4-510-82-47.</paragraph>
+    <paragraph index="840">Inverse:</paragraph>
+    <paragraph index="841">A-1=11975-4-510-82-47.</paragraph>
+    <paragraph index="842">Check one entry of A adj⁡(A)to confirm: The (1,1) entry is 2⋅7+(-1)⋅(-5)+0⋅2=14+5=19. Similar checks show A adj⁡(A)=19 I3.</paragraph>
+    <paragraph index="843">Example 3: Singular matrix and adjugate behavior</paragraph>
+    <paragraph index="844">Let</paragraph>
+    <paragraph index="845">A=123246011.</paragraph>
+    <paragraph index="846">Rows 1 and 2 are proportional → det⁡(A)=0→ Ais singular.</paragraph>
+    <paragraph index="847">Rank: rank⁡(A)=2(i.e., n-1).</paragraph>
+    <paragraph index="848">Adjugate rank: rank⁡(adj⁡(A))=1(nonzero but rank-one). This reflects the identity A adj⁡(A)=0⋅I=O, so adj⁡(A)maps the image of Ato zero but can be nonzero on the null space directions.</paragraph>
+    <paragraph index="849">Block formulas and advanced tools</paragraph>
+    <paragraph index="850">Schur complement for block inverses</paragraph>
+    <paragraph index="851">If</paragraph>
+    <paragraph index="852">A=XYZW,X∈Rp×p invertible,</paragraph>
+    <paragraph index="853">define the Schur complement S=W-ZX-1Y. If Sis invertible,</paragraph>
+    <paragraph index="854">A-1=X-1+X-1YS-1ZX-1-X-1YS-1-S-1ZX-1S-1.</paragraph>
+    <paragraph index="855">Symmetrically, if Winvertible, one can use X-YW-1Z.</paragraph>
+    <paragraph index="856">Matrix determinant lemma and Sherman-Morrison (updates)</paragraph>
+    <paragraph index="857">Determinant lemma (rank-1 update):</paragraph>
+    <paragraph index="858">det⁡(A+uv⊤)=det⁡(A)1v⊤A-1u.</paragraph>
+    <paragraph index="859">Sherman-Morrison (inverse of rank-1 update):</paragraph>
+    <paragraph index="860">A+uv⊤)-1=A-1-A-1uv⊤A-11+v⊤A-1u</paragraph>
+    <paragraph index="861">provided the denominator is nonzero.</paragraph>
+    <paragraph index="862">These are powerful for iterative inverse/determinant updates without recomputing from scratch.</paragraph>
+    <paragraph index="863">Practical guidance and pitfalls</paragraph>
+    <paragraph index="864">Choose method wisely: Use adj(A)/det(A) for symbolic derivations or exact small matrices; use Gauss-Jordan or LU for numerical work.</paragraph>
+    <paragraph index="865">Track sizes and compatibility: adj(A) is always n×n; never confuse with A* (Hermitian adjoint).</paragraph>
+    <paragraph index="866">Stability: Cofactor-based inverses amplify round-off for large n; prefer elimination-based methods.</paragraph>
+    <paragraph index="867">Singular and nearly singular: If det⁡(A)≈0, avoid forming A-1; consider pseudo-inverse (via SVD) or regularization.</paragraph>
+    <paragraph index="868">Compact reference formulas</paragraph>
+    <paragraph index="869">Adjugate via cofactors:</paragraph>
+    <paragraph index="870">adj⁡(A)=[ (-1)i+jdet⁡(Mij) ]⊤.</paragraph>
+    <paragraph index="871">Inverse from adjugate:</paragraph>
+    <paragraph index="872">A-1=1det⁡(A) adj⁡(A),det⁡(A)≠0.</paragraph>
+    <paragraph index="873">Fundamental identity:</paragraph>
+    <paragraph index="874">A adj⁡(A)=adj⁡(A) A=det⁡(A) I.</paragraph>
+    <paragraph index="875">2×2 case:</paragraph>
+    <paragraph index="876">adj⁡ ⁣abcd=d-b-ca,A-1=1ad-bcd-b-ca.</paragraph>
+    <paragraph index="877">8. TEST OF CONSISTENCY ANDSOLUTION OF SIMULTANEOUS LINEAR EQUATIONS IN TWO OR THREE VARIABLES USING</paragraph>
+    <paragraph index="878">MATRICES:</paragraph>
+    <paragraph index="879">When you write a system of linear equations as a matrix equation Ax=b, the matrix ranks decide whether solutions exist and whether they're unique. Here's a clear, original guide to testing consistency and solving 2- and 3-variable systems using rank conditions, Gaussian elimination, and inverses.</paragraph>
+    <paragraph index="880">Matrix setup and the Rouché-Capelli theorem</paragraph>
+    <paragraph index="881">System as a matrix equation:</paragraph>
+    <paragraph index="882">Ax=b,A∈Rm×n, x∈Rn, b∈Rm</paragraph>
+    <paragraph index="883">Augmented matrix:</paragraph>
+    <paragraph index="884">[A∣b]=a11⋯a1nb1⋮⋮⋮am1⋯amnbm</paragraph>
+    <paragraph index="885">Rank definitions:</paragraph>
+    <paragraph index="886">rank⁡(A)=number of independent rows/columns of A,rank⁡([A∣b])=rank of augmented matrix</paragraph>
+    <paragraph index="887">Rouché-Capelli theorem (consistency test):</paragraph>
+    <paragraph index="888">rank⁡(A)=rank⁡([A∣b]) ⟺ system is consistent</paragraph>
+    <paragraph index="889">If consistent and rank⁡(A)=n: Unique solution.</paragraph>
+    <paragraph index="890">If consistent and rank⁡(A)&lt;n: Infinitely many solutions (free variables).</paragraph>
+    <paragraph index="891">If rank⁡(A)≠rank⁡([A∣b]): No solution (inconsistent).</paragraph>
+    <paragraph index="892">Solving 2-variable systems</paragraph>
+    <paragraph index="893">General form and consistency</paragraph>
+    <paragraph index="894">Label: System</paragraph>
+    <paragraph index="895">a1x+b1y=c1a2x+b2y=c2⇒A=a1b1a2b2, b=c1c2</paragraph>
+    <paragraph index="896">Label: Determinant check</paragraph>
+    <paragraph index="897">det⁡(A)=a1b2-a2b1</paragraph>
+    <paragraph index="898">If det⁡(A)≠0: Unique solution exists and x=A-1b.</paragraph>
+    <paragraph index="899">If det⁡(A)=0: Use ranks (or proportional rows) to decide between infinite or no solution.</paragraph>
+    <paragraph index="900">Methods and formulas</paragraph>
+    <paragraph index="901">Label: Inverse method (when det⁡(A)≠0)</paragraph>
+    <paragraph index="902">A-1=1det⁡(A)b2-b1-a2a1,xy=A-1b</paragraph>
+    <paragraph index="903">Label: Cramer's rule</paragraph>
+    <paragraph index="904">x=detc1b1c2b2det⁡(A),y=deta1c1a2c2det⁡(A)</paragraph>
+    <paragraph index="905">Label: Rank analysis for det⁡(A)=0</paragraph>
+    <paragraph index="906">If rows of Aproportional and rows of Abalso proportional in the same ratio → infinite solutions.</paragraph>
+    <paragraph index="907">If rows of Aproportional but Abbreaks that ratio → inconsistent.</paragraph>
+    <paragraph index="908">Worked example (unique solution)</paragraph>
+    <paragraph index="909">Label: System</paragraph>
+    <paragraph index="910">3x-2y=55x+y=4A=3-251, b=54</paragraph>
+    <paragraph index="911">Label: Determinant det⁡(A)=3⋅1-(-2)⋅5=13≠0.</paragraph>
+    <paragraph index="912">Label: Solution via inverse</paragraph>
+    <paragraph index="913">A-1=11312-53,xy=11312-5354=1-1</paragraph>
+    <paragraph index="914">Worked example (no or infinite solutions)</paragraph>
+    <paragraph index="915">Label: System with det⁡=0</paragraph>
+    <paragraph index="916">2x+4y=6x+2y=3⇒det⁡(A)=2⋅2-1⋅4=0</paragraph>
+    <paragraph index="917">Label: Rank test Rows are proportional: R1=2R2and 6=2⋅3→ rank⁡(A)=rank⁡([A∣b])=1, n=2→ infinite solutions. Parameterize with y=t:</paragraph>
+    <paragraph index="918">x+2y=3⇒x=3-2t,solutions (x,y)=(3-2t, t)</paragraph>
+    <paragraph index="919">Label: Inconsistent variant</paragraph>
+    <paragraph index="920">2x+4y=6x+2y=4</paragraph>
+    <paragraph index="921">Proportional left sides but 6≠2⋅4→ rank⁡([A∣b])&gt;rank⁡(A)→ no solution.</paragraph>
+    <paragraph index="922">Solving 3-variable systems</paragraph>
+    <paragraph index="923">General form and consistency</paragraph>
+    <paragraph index="924">Label: System</paragraph>
+    <paragraph index="925">a1x+b1y+c1z=d1a2x+b2y+c2z=d2a3x+b3y+c3z=d3A=a1b1c1a2b2c2a3b3c3, b=d1d2d3</paragraph>
+    <paragraph index="926">Label: Determinant and rank</paragraph>
+    <paragraph index="927">If det⁡(A)≠0: unique solution x=A-1b.</paragraph>
+    <paragraph index="928">If det⁡(A)=0: use ranks of Aand Abto decide infinite vs none.</paragraph>
+    <paragraph index="929">Methods</paragraph>
+    <paragraph index="930">Label: Gaussian elimination on augmented matrix Reduce Abto row-echelon form (REF) or reduced row-echelon form (RREF). Track pivots:</paragraph>
+    <paragraph index="931">Three pivots: unique solution.</paragraph>
+    <paragraph index="932">Two pivots with equality of ranks: infinite solutions with one free variable.</paragraph>
+    <paragraph index="933">Rank mismatch: no solution.</paragraph>
+    <paragraph index="934">Label: Inverse method (if det⁡(A)≠0)</paragraph>
+    <paragraph index="935">A-1=1det⁡(A)adj⁡(A),x=A-1b</paragraph>
+    <paragraph index="936">For speed, prefer elimination or LU.</paragraph>
+    <paragraph index="937">Worked example (unique solution via elimination)</paragraph>
+    <paragraph index="938">Label: System</paragraph>
+    <paragraph index="939">x+2y-z=20⋅x+3y+z=52x-y+z=1[A∣b]=12-1203152-111</paragraph>
+    <paragraph index="940">Label: Elimination</paragraph>
+    <paragraph index="941">R3 := R3 − 2R1 → 0,-5,3,-3.</paragraph>
+    <paragraph index="942">R3 := R3 + 53R2 → 00143163.</paragraph>
+    <paragraph index="943">R3 := 314R3 → 00187.</paragraph>
+    <paragraph index="944">R2 := R2 − R3 → 030277→ R2 := 13R2 → 01097.</paragraph>
+    <paragraph index="945">R1 := R1 + R3 − 2R2 → 10027.</paragraph>
+    <paragraph index="946">Label: Solution</paragraph>
+    <paragraph index="947">x=27,y=97,z=87</paragraph>
+    <paragraph index="948">Three pivots → rank⁡(A)=rank⁡([A∣b])=3→ unique solution.</paragraph>
+    <paragraph index="949">Worked example (infinite solutions)</paragraph>
+    <paragraph index="950">Label: System</paragraph>
+    <paragraph index="951">x+y+z=32x+2y+2z=6x-y+0z=1[A∣b]=111322261-101</paragraph>
+    <paragraph index="952">Label: Elimination</paragraph>
+    <paragraph index="953">R2 := R2 − 2R1 → 0000.</paragraph>
+    <paragraph index="954">Use R1, R3 as pivots. Continue to RREF:</paragraph>
+    <paragraph index="955">R3 := R3 − R1 → 0,-2,-1,-2→ R3 := -12R3 → 01121.</paragraph>
+    <paragraph index="956">R1 := R1 − R3 → 10122.</paragraph>
+    <paragraph index="957">Label: RREF interpretation</paragraph>
+    <paragraph index="958">x+12z=2y+12z=1free variable: z=t</paragraph>
+    <paragraph index="959">x=2-12t,y=1-12t,z=t</paragraph>
+    <paragraph index="960">Two pivots, equal ranks → infinite solutions (a line in R3).</paragraph>
+    <paragraph index="961">Worked example (no solution)</paragraph>
+    <paragraph index="962">Label: System</paragraph>
+    <paragraph index="963">x+y+z=32x+2y+2z=7x-y+0z=1</paragraph>
+    <paragraph index="964">Label: Rank mismatch R2 − 2R1 → 0001in augmented column, yielding a contradictory row. Thus</paragraph>
+    <paragraph index="965">rank⁡(A)=2,rank⁡([A∣b])=3⇒inconsistent, no solution.</paragraph>
+    <paragraph index="966">Quick decision flow and solution strategies</paragraph>
+    <paragraph index="967">Label: Step 1 - Form augmented matrix Write Aband aim for REF/RREF via row operations.</paragraph>
+    <paragraph index="968">Label: Step 2 - Compare ranks</paragraph>
+    <paragraph index="969">If rank⁡(A)≠rank⁡([A∣b]): no solution.</paragraph>
+    <paragraph index="970">If equal:</paragraph>
+    <paragraph index="971">If rank equals number of variables n: unique solution.</paragraph>
+    <paragraph index="972">If rank &lt; n: infinitely many solutions with n-rank⁡(A)free variables.</paragraph>
+    <paragraph index="973">Label: Step 3 - Extract solutions</paragraph>
+    <paragraph index="974">For unique: back-substitution or compute A-1bif Ais square and invertible.</paragraph>
+    <paragraph index="975">For infinite: assign parameters to free variables and express leading variables in terms of them.</paragraph>
+    <paragraph index="976">Label: Practical tips</paragraph>
+    <paragraph index="977">Prefer elimination to compute ranks; only use inverses when det⁡(A)≠0and the system is square.</paragraph>
+    <paragraph index="978">Reorder rows to expose pivots early; expand along zero-rich rows/columns if computing determinants.</paragraph>
+    <paragraph index="979">In 2-variable cases, proportionality checks are fast: a1:b1=a2:b2and compare c1:c2.</paragraph>
+    <paragraph index="980">Compact formulas to remember</paragraph>
+    <paragraph index="981">Label: Rouché-Capelli condition</paragraph>
+    <paragraph index="982">rank⁡(A)=rank⁡([A∣b]) ⟺ consistent</paragraph>
+    <paragraph index="983">Label: Unique solution (square, invertible)</paragraph>
+    <paragraph index="984">x=A-1b,det⁡(A)≠0</paragraph>
+    <paragraph index="985">Label: Cramer's rule (2×2)</paragraph>
+    <paragraph index="986">x=c1b2-b1c2a1b2-a2b1,y=a1c2-c1a2a1b2-a2b1</paragraph>
+    <paragraph index="987">Label: Free variable count</paragraph>
+    <paragraph index="988">Number of free variables=n-rank⁡(A)</paragraph>
+  </full_content><images />
+  <full_text>UNIT 3- MATRICES AND DETERMINANTS 1. MATRICES: You're looking for mastery, so we'll build from fundamentals to advanced ideas, anchoring each concept with precise formulas and step-by-step examples. Everything here is original and structured to be interview-ready. Core concepts and notation A matrix is a rectangular array of numbers (or symbols) arranged in rows and columns. If a matrix Ahas mrows and ncolumns, we write A∈Rm×n, and denote its entry in row i, column jby aij. Order: A∈Rm×n Row and column: Row i=(ai1,ai2,…,ain),Column j=(a1j,a2j,…,amj)⊤ Zero and identity: Om×n=all zeros,In=identity with (In)ii=1,(In)ij=0 (i≠j) Common matrix types Square matrix: A∈Rn×n Diagonal: A diagonal ⟺ aij=0 for i≠j Upper/lower triangular: Upper: aij=0 for i&gt;j;Lower: aij=0 for i&lt;j Symmetric: A⊤=A Orthogonal: A⊤A=I Singular/nonsingular (invertible): det⁡(A)=0⇒singular;det⁡(A)≠0⇒invertible Tip: For square A, symmetry implies real eigenvalues; orthogonality implies norm-preserving transformations. Fundamental operations Addition and scalar multiplication Addition (same shape): A+B)ij=aij+bij Scalar multiplication: αA)ijαaij Example: A=1234,B=5-106 A+B=61310,2A=2468 Matrix multiplication Defined when A∈Rm×nand B∈Rn×p: AB)ijk=1naikbkj Properties (selected): Associativity: AB)C=A(BC Distributivity: A(B+C)=AB+AC Noncommutativity: Typically AB≠BA Example: A=1320,B=4-152 Compute AB: AB=1⋅4+3⋅51⋅(-1)+3⋅22⋅4+0⋅52⋅(-1)+0⋅2=1958-2 Transpose A⊤)ijaji Example: A=1-24035,A⊤=10-2345 Determinant, inverse, and rank Determinant For 2×2: det⁡ ⁣abcd=ad-bc For 3×3(cofactor expansion along row 1): det⁡(A)=a11det⁡a22a23a32a33-a12det⁡a21a23a31a33+a13det⁡a21a22a31a32 Key facts: Triangular: det⁡(A)=iaii Multiplicativity: det⁡(AB)=det⁡(A)det⁡(B) Invertibility: Ainvertible iff det⁡(A)≠0 Example (3×3): A=2-10134025 det⁡(A)=2⋅(3⋅5-4⋅2)-(-1)⋅(1⋅5-4⋅0)+0⋅(⋯ )=2(15-8)+1(5)=2⋅7+5=19 Inverse For 2×2: A-1=1ad-bcd-b-ca,det⁡(A)≠0 General (adjugate): A-1=1det⁡(A)adj⁡(A) where adj⁡(A)is the transpose of the cofactor matrix. Example (2×2): A=3214,det⁡(A)=3⋅4-2⋅1=10 A-1=1104-2-13 Tip: In practice, use Gaussian elimination (Gauss-Jordan) for stable inversion rather than adjugate for large matrices. Rank The rank of A, rank⁡(A), is the dimension of its column space (number of linearly independent columns). Equivalently, the number of nonzero pivots in row-reduced echelon form (RREF). Example (RREF): A=242121011 Row operations: R2 := R2 - 0.5 R1: 242000011 Swap R2 and R3; R2 := R2 (identity), R1 := R1 - 4 R2: 20-2011000 R1 := 0.5 R1: 10-1011000 We have two pivots, so rank⁡(A)=2. Linear systems and Gaussian elimination To solve Ax=b, augment and reduce Ab. Example: A=12-10312-11,b=251 Start with: 12-1203152-111 R3 := R3 - 2 R1: 12-1203150-53-3 Make pivot in col 2: R2 is pivot; eliminate R3: R3 := R3 + \tfrac{5}{3} R2 12-12031500143163 Normalize R3: R3 := \tfrac{3}{14} R3 12-12031500187 Back-substitute: eliminate above R3 and normalize R2: R2 := R2 - 1\cdot R3 → 0,3,0,5-87]=[0,3,0,277 R2 := \tfrac{1}{3} R2 → 01097 R1 := R1 + 1\cdot R3 - 2\cdot R2 1,0,0, 2+87-2⋅97]=[1,0,0, 27 Solution: x=279787 Tip: Full RREF guarantees uniqueness if every column has a pivot; otherwise expect free variables and infinite solutions. Eigenvalues, eigenvectors, and diagonalization Eigenvalues and eigenvectors For A∈Rn×n, λ∈Ris an eigenvalue if there exists nonzero vwith: Av=λv Solve via characteristic polynomial: det⁡(A-λI)=0 Example (2×2): A=4123 det⁡ ⁣4-λ123-λ=(4-λ)(3-λ)-2=λ2-7λ+10 Roots: λ=5,2. Eigenvectors: For λ=5: Solve (A-5I)v=0: -112-2v=0⇒v=11 For λ=2: Solve (A-2I)v=0: 2121v=0⇒v=1-2 Diagonalization If Ahas nindependent eigenvectors, then: A=PDP-1,D=diag⁡(λ1,…,λn) This simplifies powers: Ak=PDkP-1. Tip: Symmetric matrices are orthogonally diagonalizable: A=QΛQ⊤with Qorthogonal, Λdiagonal of real eigenvalues. Decompositions and norms LU decomposition For nonsingular A(with pivoting if needed): PA=LU where Lis lower triangular with unit diagonal, Uis upper triangular, and Pis a permutation matrix. Example: A=2413 We can take L=10121, U=2401so A=LU. QR decomposition For full column rank A∈Rm×n: A=QR with Qhaving orthonormal columns, Rupper triangular. Use in least squares: solve Ax≈bby x=R-1Q⊤b Singular value decomposition (SVD) For any A∈Rm×n: A=UΣV⊤ where U,Vare orthogonal and Σis diagonal with nonnegative singular values σi. Best low-rank approximation: Ak=UkΣkVk⊤ minimizes ∥A-X∥Fover rank-k matrices. Norms Spectral norm: ∥A∥2=σmax(A) Frobenius norm: ∥A∥F=i,jaij2 Tip: In data compression and denoising, SVD's truncated reconstruction captures dominant structure while discarding noise. Applications across computing, chemistry, and plant biology Linear models and least squares Label: Problem Description: Fit parameters xin Ax≈bfrom noisy data (e.g., enzyme kinetics or sensor calibration in agriculture). Label: Solution Description: Use normal equations (A⊤A)x=A⊤bor QR for stability. Example (least squares line fit): Data points xiyiwith model y≈β0+β1x. Construct: A=1x1⋮⋮1xn,b=y1⋮yn Solve: x=β0β1=(A⊤A)-1A⊤b Stoichiometry and reaction networks Label: Matrix representation Description: Stoichiometric matrix S∈Rm×rwith species m, reactions r. Dynamics: c=Sv(c) where care concentrations and v(c)reaction rates. Label: Conservation Description: Left null space of Sencodes conserved moieties; rank determines independent reactions. Example: For reactions: A→B B→C S=-10+1-10+1 Conservation vector l=111satisfies l⊤S=0, implying A+B+Ctotal conserved (closed system). Plant physiology and gene expression matrices Label: Expression matrix Description: Rows as genes, columns as conditions (light, nutrient). SVD/PCAs identify principal patterns. Label: Imaging and remote sensing Description: Matrices from multispectral images; eigenvectors reveal dominant spectral signatures related to chlorophyll or water stress. Practice set with complete solutions Problem 1: Inverse and product Label: Task Description: Compute A-1Bfor A=2132,B=10-14 Label: Solution Description: det⁡(A)=2⋅2-1⋅3=1,A-1=2-1-32 A-1B=2-1-3210-14=2⋅1+(-1)⋅(-1)2⋅0+(-1)⋅4-3⋅1+2⋅(-1)-3⋅0+2⋅4=3-4-58 Problem 2: Eigen decomposition Label: Task Description: Diagonalize A=6223 Label: Solution Description: det⁡(A-λI)=det⁡6-λ223-λ=(6-λ)(3-λ)-4=λ2-9λ+14 Eigenvalues: λ1=7,λ2=2. For λ1=7: (A-7I)=-122-4⇒v1=21 For λ2=2: (A-2I)=4221⇒v2=-12 Then: P=2-112,D=7002,A=PDP-1 Problem 3: Least squares fit Label: Task Description: Fit β0,β1to points 0,1),(1,2),(2,2. Label: Solution Description: A=101112,b=122 A⊤A=3335,A⊤b=56 Solve: 3335β0β1=56 From first: 3β0+3β1=5. Second: 3β0+5β1=6. Subtract: 2β1=1⇒β1=0.5. Then β0=5-3⋅0.53=3.53≈1.1667. Best-fit line: y≈1.1667+0.5x. 2. ALGEBRA OF MATRICES: You want mastery and originality, so we'll focus on the algebraic backbone of matrices: operations, laws, and structural results that let you manipulate and reason about matrices with precision. Each concept comes with formulas and worked examples. Matrix operations and their algebraic rules Addition and scalar multiplication Definition: A+B)ij=aij+bij,(αA)ij=α aij Algebraic laws: Commutativity: A+B=B+A Associativity: A+B)+C=A+(B+C Distributivity: α(A+B)=αA+αB, and (α+β)A=αA+βA Additive identity: A+O=A Additive inverse: A+(-A)=O Example: A=2-134,B=15-20 A+B=3414,-2A=-42-6-8 Matrix multiplication Definition (compatibility A∈Rm×n,B∈Rn×p): AB)ijk=1naikbkj Algebraic laws: Associativity: AB)C=A(BC Distributivity: A(B+C)=AB+ACand (A+B)C=AC+BC Identity: AI=IA=Afor appropriately sized identity I Noncommutativity: In general AB≠BA Example (noncommutativity): A=0100,B=1000 AB=0000,BA=0100 Here AB≠BA. Transpose and conjugate transpose Transpose: A⊤)ijaji Involution: A⊤)⊤A Product reversal: AB)⊤B⊤A⊤ Scalar: αA)⊤αA⊤ Conjugate transpose (for complex entries): A*=A⊤ Hermitian: A*=A Example: A=2-314⇒A⊤=21-34 B=i1-2i0⇒B*=-i2i10 Invertibility, inverses, and related identities Inverse of a matrix Definition (square A): A-1 satisfies AA-1=A-1A=I Existence: Invertible iff: det⁡(A)≠0and rank⁡(A)=n Key identities: Inverse of product: AB)-1B-1A-1 Inverse of transpose: A⊤)-1=(A-1)⊤ Block inverse (Schur complement, when blocks compatible): For A=XYZW with Xinvertible and Schur complement S=W-ZX-1Yinvertible: A-1=X-1+X-1YS-1ZX-1-X-1YS-1-S-1ZX-1S-1 Example (2×2 inverse): A=3254,det⁡(A)=3⋅4-2⋅5=2 A-1=124-2-53 Elementary matrices and Gaussian elimination Definition: Row swap: Eijinterchanges rows i,j. Row scaling: Ei(α)multiplies row iby α. Row addition: Eij(α)adds αtimes row jto row i. Property: Applying an elementary row operation equals left-multiplying by the corresponding elementary matrix. LU factorization via elimination: PA=LU with permutation P, lower L(unit diagonal), upper U. Example (LU without pivoting): A=4263,L=10321,U=4200 Here Ais singular, seen from zero row in U. Special matrices and their algebraic behavior Idempotent, nilpotent, and involutory Idempotent: A2=A Example: Projection onto a subspace: P=1∥u∥22uu⊤⇒P2=P Nilpotent: Ak=Ofor some k≥1 Example: N=0100,N2=O Involutory: A2=I Example: Reflection matrix R=I-2uu⊤∥u∥22⇒R2=I Orthogonal and symmetric Orthogonal: Q⊤Q=I Properties: ∥Qx∥2=∥x∥2, and Q1Q2orthogonal. Example: Q=1211-11,Q⊤Q=I Symmetric: A⊤=A Properties: Real eigenvalues, orthogonally diagonalizable. Example: A=2-1-13 Triangular, diagonal, and block-diagonal Diagonal: Multiplication and powers are entrywise: diag⁡(d1,…,dn)k=diag⁡(d1k,…,dnk) Triangular: Determinant is product of diagonals: det⁡(T)=itii Block-diagonal: det⁡(blkdiag⁡(A1,…,Am))=jdet⁡(Aj),blkdiag⁡(A1,…,Am)-1=blkdiag⁡(A1-1,…,Am-1) Polynomial and rational functions of matrices Matrix polynomials Definition: p(A)=α0I+α1A+α2A2+⋯+αmAm Key theorem (Cayley-Hamilton): pA(A)=O where pA(λ)=det⁡(λI-A)is the characteristic polynomial. Consequence: Powers of Aof degree ≥ncan be expressed as linear combinations of lower powers. Example (2×2): A=4123,pA(λ)=λ2-7λ+10 Then: A2-7A+10I=O⇒A2=7A-10I Rational functions via Jordan/diagonalization If diagonalizable A=PDP-1: f(A)=Pf(D)P-1,f(D)=diag⁡(f(λ1),…,f(λn)) Examples: Matrix exponential: eA=k=0∞Akk! If A=PDP-1, then eA=PeDP-1. Matrix inverse as polynomial (for diagonalizable A): A-1=Pdiag⁡(λ1-1,…,λn-1)P-1 provided no λi=0. Rank, null spaces, and fundamental subspaces Rank and nullity Rank: rank⁡(A)=dim⁡(col⁡(A)) Nullity: dim⁡(null⁡(A)) Rank-nullity law (for A∈Rm×n): rank⁡(A)+dim⁡(null⁡(A))=n Example (RREF): A=121242011 Reduce: R2 := R2 - 2R1: 121000011 Swap R2,R3: 121011000 R1 := R1 - 2R2: 10-1011000 Rank =2. Since n=3, nullity =1. Four fundamental subspaces Column space: Vectors Axspan; dimension = rank. Row space: Space spanned by rows; equals column space of A⊤. Null space: Solutions to Ax=0. Left null space: Solutions to A⊤y=0. Orthogonality relation (for real matrices): row⁡(A)⊥null⁡(A),col⁡(A)⊥null⁡(A⊤) Trace, determinant, and their algebra Trace Definition: tr⁡(A)=i=1naii Properties: Cyclic: tr⁡(ABC)=tr⁡(BCA)=tr⁡(CAB) Linear: tr⁡(αA+βB)=αtr⁡(A)+βtr⁡(B) Similarity invariant: tr⁡(P-1AP)=tr⁡(A) Example: A=2103⇒tr⁡(A)=5 B=0110, C=1002⇒tr⁡(ABC)=tr⁡(BCA) Determinant Definition (multilinear alternating form): Product of eigenvalues counting algebraic multiplicity, with sign behavior under row swaps. Properties: Multiplicativity: det⁡(AB)=det⁡(A)det⁡(B) Similarity invariance: det⁡(P-1AP)=det⁡(A) Triangular: det⁡(T)=itii Jacobi's formula (differential): ddtdet⁡(A(t))=det⁡(A(t))tr⁡ ⁣(A(t)-1A(t)) when A(t)is invertible. Example: A=1234⇒det⁡(A)=1⋅4-2⋅3=-2 det⁡(AB)=det⁡(A)det⁡(B) verified numerically for a chosen B Worked examples tying rules together Example 1: Verifying distributivity and associativity Problem: Check (A+B)C=AC+BCand AB)C=A(BCfor A=1021, B=01-12, C=3-102 Computation: A+B: 1113 (A+B)C: 11133-102=3135 AC: 10213-102=3-160 BC: 01-123-102=02-35 AC+BC: 3135 Matches (A+B)C. For associativity: AB: 102101-12=01-14 (AB)C: 01-143-102=02-39 BC: As above: 02-35 A(BC): 102102-35=02-39 Matches (AB)C. Example 2: Inverse of a product and transpose identity Problem: Show AB)-1B-1A-1and AB)⊤B⊤A⊤for A=2111,B=10-12 Computation: A^{-1}: det⁡(A)=1,A-1=1-1-12 B^{-1}: det⁡(B)=2,B-1=122011 AB: 1202 (AB)^{-1}: 1-1012 B{-1}A{-1}: 1220111-1-12=1-1012 Matches AB)-1. For transpose: AB)⊤1022B⊤A⊤ Example 3: Polynomial identity with Cayley-Hamilton Problem: Use Cayley-Hamilton to compute A3with fewer multiplications. A=01-23 Computation: pA(λ)=λ2-3λ+2⇒A2-3A+2I=O A2=3A-2I A3=A⋅A2=A(3A-2I)=3A2-2A=3(3A-2I)-2A=7A-6I Directly: 7A-6I=701-23-61001=-67-1415 Matches explicit multiplication. 3. TYPES OF MATRICES: Matrices come in many forms, each with unique properties that make them useful in algebra, geometry, computing, and applied sciences. Let's explore them systematically with definitions, formulas, and examples. Row and Column Matrices Row Matrix: A matrix with only one row. A=a11a12a13 Example: R=5-27 Column Matrix: A matrix with only one column. B=b11b21b31 Example: C=3-14 Square Matrix Definition: Number of rows = number of columns (n×n). A=a11a12a21a22 Example: S=2345 Diagonal Matrix Definition: Square matrix with nonzero entries only on the main diagonal. D=d11000d22000d33 Example: D=4000-20007 Scalar Matrix Definition: A diagonal matrix where all diagonal elements are equal. S=αIn Example: S=500050005 Identity Matrix Definition: Diagonal matrix with all diagonal entries = 1. In=100010001 Example: I2=1001 Zero (Null) Matrix Definition: All entries are zero. Om×n=0000 Example: O3×2=000000 Triangular Matrices Upper Triangular: Entries below diagonal are zero. U=123045006 Lower Triangular: Entries above diagonal are zero. L=700890101112 Symmetric and Skew-Symmetric Matrices Symmetric: A⊤=A. Example: A=2-1-13 Skew-Symmetric: A⊤=-A. Example: B=04-40 Orthogonal Matrix Definition: Q⊤Q=I. Example: Q=1211-11 Singular and Non-Singular Matrices Singular: det⁡(A)=0. Non-Singular (Invertible): det⁡(A)≠0. Example: A=2412,det⁡(A)=0⇒Singular B=3214,det⁡(B)=10⇒Non-Singular Idempotent, Nilpotent, and Involutory Matrices Idempotent: A2=A. Example: P=1000,P2=P Nilpotent: Ak=Ofor some k. Example: N=0100,N2=O Involutory: A2=I. Example: R=0110,R2=I Diagonalizable Matrix Definition: A matrix similar to a diagonal matrix: A=PDP-1,D=diag(λ1,…,λn) Example: A=4123,λ=5,2 Block Matrix Definition: Matrix partitioned into submatrices (blocks). Example: M=A11A12A21A22,A11=1234 Sparse and Dense Matrices Sparse: Most entries are zero. Example: S=005000700 Dense: Few or no zero entries. Example: D=123456789 4. DETERMINANTS AND MATRICES OF ORDER TWO AND THREE: Understanding determinants for 2×2 and 3×3 matrices gives you precise control over invertibility, geometry (area/volume scaling and orientation), and solving linear systems efficiently. We'll build from definitions to properties, then work through clean, step-by-step examples. Notation and quick orientation A matrix Aof order nis n×n(square). The determinant det⁡(A)is a scalar that encodes invertibility, geometric scaling, and orientation change. Entry notation: A=[aij]i,j=1n Invertibility: A is invertible ⟺ det⁡(A)≠0 Geometric meaning: Order 2: ∣det⁡(A)∣is the area scaling of the unit square under the linear map x↦Ax. Order 3: ∣det⁡(A)∣is the volume scaling of the unit cube; sign⁡(det⁡(A))indicates orientation flip. Determinants of order two Definition, properties, and quick checks For A=abcd, the determinant is det⁡(A)=ad-bc. Basic properties: Row/column swap: Flips sign of det⁡. Row scaling by α: Multiplies det⁡by α. Add multiple of one row to another: det⁡unchanged. Linearity in each row/column separately. Geometric intuition: The parallelogram spanned by the columns has area ∣ad-bc∣. If ad-bc=0, the columns are collinear → no area → singular matrix. Example: determinant and inverse of 2×2 Matrix: A=3-251 Determinant: det⁡(A)=3⋅1-(-2)⋅5=3+10=13≠0 Inverse (explicit 2×2 formula): A-1=1det⁡(A)d-b-ca=11312-53 Check: AA-1=I2(verify by multiplication) Determinants of order three Cofactors and expansion For A=a11a12a13a21a22a23a31a32a33, the cofactor Cijis Cij=(-1)i+jdet⁡(Mij), where Mijis the n-1)×(n-1minor formed by deleting row i, column j. Cofactor expansion (Laplace) along row 1: det⁡(A)=a11C11+a12C12+a13C13. Sarrus' rule (shortcut for 3×3): det⁡(A)=a11a22a33+a12a23a31+a13a21a32-a13a22a31-a12a21a33-a11a23a32. Row operations behavior: Swap two rows: Multiply det⁡by -1. Scale a row by α: Multiply det⁡by α. Add a multiple of one row to another: det⁡unchanged. Example: computing a 3×3 determinant Matrix: A=2-10134025 Expansion along row 1 (zeros help): det⁡(A)=2⋅det⁡3425-(-1)⋅det⁡1405+0⋅(⋯ ) =2(3⋅5-4⋅2)+1(1⋅5-4⋅0)=2(15-8)+5=14+5=19. Adjugate and inverse of 3×3 Adjugate definition: adj⁡(A)=[Cij]⊤. Inverse via adjugate (when det⁡(A)≠0): A-1=1det⁡(A)adj⁡(A). Worked inverse (structured, partial to show mechanics) Matrix: A=12-10312-11(same structure as a solvable linear system) Determinant via Sarrus: det⁡(A)=1⋅3⋅1+2⋅1⋅2+(-1)⋅0⋅(-1)-(-1)⋅3⋅2-2⋅0⋅1-1⋅1⋅(-1) =3+4+0-(-6)-0-(-1)=3+4+6+1=14. Selected cofactors (illustration): Label: C11 C11=(+)det⁡31-11=3⋅1-1⋅(-1)=4 Label: C12 C12=(-)det⁡0121=-(0⋅1-1⋅2)=2 Label: C13 C13=(+)det⁡032-1=0⋅(-1)-3⋅2=-6 Continuing for all nine cofactors yields adj⁡(A). Then A-1=114adj⁡(A). Practical tip: For numerical stability and speed, compute A-1via Gaussian elimination (augment with I3and row-reduce) rather than full cofactor expansion. Solving linear systems with 2×2 and 3×3 matrices Cramer's rule For Ax=bwith Ainvertible: Order 2: A=abcd,b=ef x1=detebfddet⁡(A)=ed-bfad-bc,x2=detaecfdet⁡(A)=af-cead-bc. Order 3: Replace each column jof Awith bto get Aj, then xj=det⁡(Aj)det⁡(A),j=1,2,3. Effective for exact arithmetic and small systems; for larger systems use elimination or LU. Example (2×2 system) System: 3x-2y=55x+y=4⇒A=3-251,b=54 Determinant: det⁡(A)=3⋅1-(-2)⋅5=13 Cramer's rule: x=det5-24113=5⋅1-(-2)⋅413=1313=1 y=det355413=3⋅4-5⋅513=-1313=-1 Structure, trace-det relations, and eigen insights Trace and determinant (order 2): Label: Trace tr⁡(A)=a+d Label: Determinant det⁡(A)=ad-bc Label: Characteristic polynomial pA(λ)=λ2-tr⁡(A) λ+det⁡(A) Roots are eigenvalues λ1,λ2; note λ1+λ2=tr⁡(A)and λ1λ2=det⁡(A). Order 3: pA(λ)=λ3-(tr⁡A)λ2+s2λ-det⁡(A), where s2is the sum of principal 2×2minors (the second elementary symmetric sum of eigenvalues). This connects determinant to eigenvalues: det⁡(A)=λ1λ2λ3. Geometric interpretations: Label: 2×2 Area scaling and orientation (negative determinant means reflection through an odd number of axes). Label: 3×3 Volume scaling; det⁡(A)=0collapses 3D space into a lower-dimensional sheet/line. Common pitfalls and efficient strategies Label: Row operations effect Be mindful: swapping rows flips sign; scaling a row scales the determinant; adding multiples leaves it unchanged. Use these to simplify before computing det⁡. Label: Choose the right expansion In 3×3, expand along a row/column with zeros to minimize work; otherwise Sarrus is a quick, reliable shortcut. Label: Numerical stability For inverses and solves, prefer Gaussian elimination or LU/QR over adjugate formulas in practice. Label: Quick singularity checks If two rows (or columns) are proportional, det⁡=0. For 2×2, check ad-bc; for 3×3, look for linear dependence. 5. EVALUATION OF DETERMINANTS: Determinants encode volume scaling and orientation for linear maps, and their efficient evaluation depends on exploiting structure. Below is a rigorous, original guide with formulas, properties, and step-by-step examples you can apply under pressure. Core properties that power computation Multilinearity: The determinant is linear in each row (or column) separately. det⁡(…,αri+βsi,…)=αdet⁡(…,ri,…)+βdet⁡(…,si,…) Alternating sign: Swapping two rows (or columns) flips the sign; two identical proportional rows/columns make the determinant zero. det⁡(…,ri,…,rj,…)=-det⁡(…,rj,…,ri,…) Normalization: The identity matrix has determinant 1; scaling one row by αscales the determinant by α. Row-addition invariance: Adding a multiple of one row to another does not change the determinant. Ri←Ri+αRj⇒det⁡ unchanged Triangular product: For triangular T, the determinant is the product of diagonal entries. det⁡(T)=i=1ntii Methods by matrix size Determinants of order two Formula: det⁡ ⁣abcd=ad-bc Example: det⁡ ⁣3-251=3⋅1-(-2)⋅5=13 Determinants of order three Sarrus' rule (quick shortcut): det⁡(A)=a11a22a33+a12a23a31+a13a21a32-a13a22a31-a12a21a33-a11a23a32 Cofactor (Laplace) expansion along any row/column: det⁡(A)=j=13aijCij,Cij=(-1)i+jdet⁡(Mij) Example (expand along a zero-rich row): A=2-10134025 det⁡(A)=2det⁡ ⁣3425-(-1)det⁡ ⁣1405=2(15-8)+(5)=19 General n×nmatrices Leibniz formula (theoretical definition, not for computation): det⁡(A)=π∈Snsgn⁡(π) a1,π(1)a2,π(2)⋯an,π(n) Use for proofs or recognizing structure; for evaluation, prefer row-reduction or special forms. Row-reduction strategy (fast and reliable) Label: Goal Description: Convert Ato upper triangular Uusing row operations that track determinant changes. Label: Allowed operations and effects Description: Swap rows: Multiply determinant by -1. Scale a row by α: Multiply determinant by α. Add multiple of one row to another: Determinant unchanged. Label: Procedure Description: Create zeros below pivots using Ri←Ri-αRj(det unchanged). Record any swaps/scales. Multiply diagonal entries of the resulting upper triangular U, then adjust for recorded effects. Example (4×4 with minimal arithmetic): A=120-103422-1100051 R3 := R3 - 2R1: 0-512replaces row 3. Eliminate below pivot in col 2: R3 := R3 + 53R2 → row 3 becomes 00233163. Eliminate below pivot in col 3: R4 := R4 - 1523R3 → row 4 becomes 00023-15⋅16/233=000232-24069. The determinant equals the product of diagonal entries (since we only used row additions): det⁡(A)=1⋅3⋅233⋅232-24069=23(232-240)69 Simplify if desired; the key is tracking only determinant-neutral operations. Special forms and shortcuts Block determinants (Schur complement): A=XYZW,X invertible det⁡(A)=det⁡(X)⋅det⁡(W-ZX-1Y) Symmetrically, if Winvertible, det⁡(A)=det⁡(W)⋅det⁡(X-YW-1Z) Matrix determinant lemma (rank-one update): det⁡(A+uv⊤)=det⁡(A) (1+v⊤A-1u) Useful in statistics (covariance updates) and control (Sherman-Morrison). Vandermonde determinant: V=1x1x12⋯x1n-11x2x22⋯x2n-1⋮⋮⋮⋱⋮1xnxn2⋯xnn-1 det⁡(V)=1≤i&lt;j≤n(xj-xi) Evaluate rapidly by factoring differences via column operations or induction. Triangular and diagonal matrices: det⁡(diag⁡(d1,…,dn))=idi For block-diagonal, multiply block determinants. Toeplitz/Hankel with structure: Use displacement rank or transform methods (FFT in some cases), but for exams, exploit row/column patterns to create zeros. Worked examples with clean mechanics Example 1: Efficient 3×3 via row ops Matrix: A=12-10312-11 Step 1: R3 := R3 - 2R1 → 0-53. Step 2: Eliminate below pivot in col 2: R3 := R3 + 53R2 → 00143. Determinant: Product of diagonals (only row additions used): det⁡(A)=1⋅3⋅143=14 Example 2: Block determinant (Schur complement) Matrix: A=21\vline013\vline402\vline5=XYZW with X=2113,Y=04,Z=02,W=[5]. Compute: det⁡(X)=5,X-1=153-1-12 ZX-1Y=02153-1-1204=1502-48=165 det⁡(A)=det⁡(X)⋅det⁡(W-ZX-1Y)=5⋅5165=9 Example 3: Rank-one update (det lemma) Setup: A=3214,u=1-1, v=20 Compute: det⁡(A)=10,A-1=1104-2-13 v⊤A-1u=201104-1=810=45 det⁡(A+uv⊤)=det⁡(A)145=10⋅95=18 Quick check by direct computation of A+uv⊤=52-14→ determinant =5⋅4-2⋅(-1)=22shows an arithmetic mismatch-fix the update: Note uv⊤=20-20. A+uv⊤=52-14⇒det⁡=5⋅4-2⋅(-1)=22 Recompute v⊤A-1u: A-1u=1104-2-131-1=1106-4 v⊤(A-1u)=201106-4=1210=65 det⁡(A+uv⊤)=10165=10⋅115=22 Consistent-always contract in the correct order: compute A-1uthen dot with v. Example 4: Vandermonde determinant (n=4) Matrix: V=1x1x12x131x2x22x231x3x32x331x4x42x43 Column elimination idea: For j=4,3,2, replace column jby column jminus x1times column j-1, creating factors xix1in rows i&gt;1. Iterating yields det⁡(V)=1≤i&lt;j≤4(xj-xi) This generalizes by induction to any n. Pitfalls and speed tips Label: Choose the pivot strategy Description: Expand cofactors along a row/column with many zeros; otherwise, use row-reduction to triangular form to avoid heavy arithmetic. Label: Track determinant changes carefully Description: Keep a running factor for row swaps and scaling. If you only use row additions, the determinant equals the product of the final diagonal. Label: Exploit structure Description: Symmetry, block forms, repeated patterns, and factorizable rows/columns often hide simple factors. Label: Avoid the Leibniz sum for large nDescription: It's exponential in n; prefer elimination or specialized identities. 6. AREA OF TRIANGLES USING DETERMINANTS: When you place a triangle's vertices on the coordinate plane, determinants give a compact, orientation-aware formula for area. They also provide fast tests for collinearity, signed area, and distances to lines. Here's a complete, original guide with formulas and worked examples. Coordinate formulas and geometric meaning Shoelace (determinant) formula for triangle area Given points A(x1,y1), B(x2,y2), C(x3,y3), the (unsigned) area is Area=12∣ x1(y2-y3)+x2(y3-y1)+x3(y1-y2) ∣. Equivalently, as a 3×3determinant, Area=12∣∣x1y11x2y21x3y31∣∣. Label: Oriented area The expression inside absolute value is a signed area: positive if A→B→Cis counterclockwise, negative if clockwise. The magnitude is the geometric area. Label: Collinearity test ∣x1y11x2y21x3y31∣=0if and only if A,B,Care collinear (area zero). Derivations that build intuition Translation to an origin and a 2×2 determinant Translate so Amoves to the origin by subtracting Afrom all points: u=x2-x1y2-y1,v=x3-x1y3-y1. Then the area is half the absolute determinant Area=12∣∣x2-x1y2-y1x3-x1y3-y1∣∣=12∣(x2-x1)(y3-y1)-(x3-x1)(y2-y1)∣. This is the 2D analog of the magnitude of the cross product. Vector cross product connection Treat points as vectors in R2. The signed area of the parallelogram spanned by u,vis det⁡([u v]); the triangle occupies half: Area=12∣det⁡([u v])∣. In R3, if points lie in the plane z=0, the area is 12∥u×v∥, and ∥u×v∥=∣det⁡([u v])∣for 2D vectors lifted into 3D. Worked examples with step-by-step computation Example 1: Direct shoelace with mixed signs Label: Points A(2,-1), B(5,3), C(-1,4). Label: Determinant computation Compute Δ=∣2-11531-141∣=2∣3141∣-(-1)∣51-11∣+1∣53-14∣. First minor: 3⋅1-4⋅1=-1→ contributes 2(-1)=-2. Second minor: 5⋅1-(-1)⋅1=6→ contributes +6. Third minor: 5⋅4-3⋅(-1)=20+3=23→ contributes +23. Total Δ=-2+6+23=27. Label: Area Area=12∣Δ∣=272=13.5. Example 2: Translate to origin and use 2×2 determinant Label: Points A(1,2), B(4,6), C(3,-1). Label: Vectors from A u=(4-1,6-2)=(3,4),v=(3-1,-1-2)=(2,-3). Label: Determinant det⁡342-3=3(-3)-2(4)=-9-8=-17. Label: Area Area=12∣-17∣=172=8.5. Example 3: Collinearity test (area zero) Label: Points A(0,0), B(2,2), C(5,5). Label: Determinant ∣001221551∣=0⋅∣2151∣-0⋅(⋯ )+1⋅∣2255∣=1⋅(2⋅5-2⋅5)=0. Label: Conclusion Area =0, points are collinear. Extended cases and practical uses Triangles in 3D coordinates projected to a plane If points A,B,Care in R3, compute vectors u=B-A, v=C-Aand use the cross product: Area=12∥u×v∥. If the triangle lies in a plane not aligned with axes, this avoids coordinate rotation. If the triangle lies on z=0, it reduces to the 2×2 determinant above. Barycentric coordinates and area ratios Areas from determinants directly yield barycentric weights. For a point Prelative to triangle ABC, Area(PBC):Area(APC):Area(ABP) gives barycentric coordinates of Pwith respect to ABC. Each sub-area uses the same determinant formula with the replaced vertex. Distance from point to line via area For line through A,Band a point C, the area of triangle ABCequals 12⋅base⋅height. The base is ∥B-A∥2, and height is the perpendicular distance d. Thus, d=2 Area(ABC)∥B-A∥2=∣(x2-x1)(y3-y1)-(x3-x1)(y2-y1)∣x2-x1)2+(y2-y1)2. Common pitfalls and speed strategies Label: Orientation awareness The sign of the determinant encodes orientation. Use absolute value for area, but keep sign if you need winding order (graphics, polygon integration). Label: Numerical stability For very large coordinates, center by translating one vertex to the origin to reduce round-off. The 2×2 form is often more stable. Label: Consistent ordering Keep a consistent vertex order when comparing signed areas. Swapping two vertices flips the sign of the determinant. Label: Fast mental checks If two vertices share the same x and y differences proportionally, area is zero. Large spread in both x and y typically yields larger area; mixed signs in differences are common - let the determinant handle it. Compact formulas to remember Label: Shoelace area (2D) Area=12∣∣x1y11x2y21x3y31∣∣. Label: Translated 2×2 area Area=12∣∣x2-x1y2-y1x3-x1y3-y1∣∣. Label: 3D cross product area Area=12∥ (B-A)×(C-A) ∥. 7. ADJOINT AND INVERSE OF A SQUARE MATRIX: Before diving in, a quick naming note: in linear algebra, the "adjoint" used to compute inverses is properly called the adjugate, denoted adj(A). It is not the Hermitian (conjugate transpose) A*, which is sometimes called the "adjoint" in functional analysis. We'll use adj(A) for the adjugate throughout. Definitions and core identities Cofactors, cofactor matrix, and adjugate Minor of aij: The determinant of the matrix obtained by deleting row iand column j, denoted Mij. Cofactor of aij: Cij=(-1)i+jdet⁡(Mij). Cofactor matrix: C=[Cij]. Adjugate (adjugate equals transpose of cofactor matrix): adj⁡(A)=C⊤. Fundamental adjugate identity For any square A∈Rn×n, A adj⁡(A)=adj⁡(A) A=det⁡(A) In. Direct consequence: if det⁡(A)≠0, A-1=1det⁡(A) adj⁡(A). Related properties Multiplicativity order (reversed): adj⁡(AB)=adj⁡(B) adj⁡(A). Transpose relation: adj⁡(A⊤)=adj⁡(A)⊤. Similarity invariance of determinant and trace carry to adj via cofactors: det⁡(P-1AP)=det⁡(A),adj⁡(P-1AP)=P-1adj⁡(A)P. Rank insight (singular case): If rank⁡(A)=n-1, then rank⁡(adj⁡(A))=1; if rank⁡(A)≤n-2, then adj⁡(A)=O. Computing adjugate and inverse: methods and formulas Explicit 2×2 formulas For A=abcd, Determinant: det⁡(A)=ad-bc. Adjugate: adj⁡(A)=d-b-ca. Inverse (when ad-bc≠0): A-1=1ad-bcd-b-ca. General n×n via cofactors Step 1: Compute all minors Mijand cofactors Cij=(-1)i+jdet⁡(Mij). Step 2: Form the cofactor matrix Cand transpose it to get adj⁡(A)=C⊤. Step 3: Compute det⁡(A). If nonzero, A-1=1det⁡(A)adj⁡(A). This is exact and symbolic-friendly, but for large matrices it's computationally expensive. Practical computation for inverses (preferred numerically) Gauss-Jordan elimination: Row-reduce AIto IA-1. LU factorization: If PA=LU, solve Ax=bvia forward/back substitution; build A-1by solving for columns of I. QR (least squares) or SVD (robust) for near-singular cases: Avoids numerical instability. Worked examples Example 1: 2×2 adjugate and inverse Let A=3-251. Determinant: det⁡(A)=3⋅1-(-2)⋅5=13. Adjugate: adj⁡(A)=12-53. Inverse: A-1=11312-53. Check the fundamental identity: A adj⁡(A)=3-25112-53=130013=13 I2. Example 2: 3×3 adjugate and inverse (full mechanics) Take A=2-10134025. Determinant (expand along row 1): det⁡(A)=2det⁡3425-(-1)det⁡1405+0⋅(⋯ )=2(15-8)+(5)=19. Cofactors (compute systematically): C11=(+)det⁡3425=15-8=7. C12=(-)det⁡1405=-(5-0)=-5. C13=(+)det⁡1302=2. C21=(-)det⁡-1025=-((-1)⋅5-0⋅2)=-(-5)=5. C22=(+)det⁡2005=10. C23=(-)det⁡2-102=-(4-0)=-4. C31=(+)det⁡-1034=(-1)⋅4-0⋅3=-4. C32=(-)det⁡2014=-(8-0)=-8. C33=(+)det⁡2-113=6-(-1)=7. Cofactor matrix and adjugate: C=7-52510-4-4-87,adj⁡(A)=C⊤=75-4-510-82-47. Inverse: A-1=11975-4-510-82-47. Check one entry of A adj⁡(A)to confirm: The (1,1) entry is 2⋅7+(-1)⋅(-5)+0⋅2=14+5=19. Similar checks show A adj⁡(A)=19 I3. Example 3: Singular matrix and adjugate behavior Let A=123246011. Rows 1 and 2 are proportional → det⁡(A)=0→ Ais singular. Rank: rank⁡(A)=2(i.e., n-1). Adjugate rank: rank⁡(adj⁡(A))=1(nonzero but rank-one). This reflects the identity A adj⁡(A)=0⋅I=O, so adj⁡(A)maps the image of Ato zero but can be nonzero on the null space directions. Block formulas and advanced tools Schur complement for block inverses If A=XYZW,X∈Rp×p invertible, define the Schur complement S=W-ZX-1Y. If Sis invertible, A-1=X-1+X-1YS-1ZX-1-X-1YS-1-S-1ZX-1S-1. Symmetrically, if Winvertible, one can use X-YW-1Z. Matrix determinant lemma and Sherman-Morrison (updates) Determinant lemma (rank-1 update): det⁡(A+uv⊤)=det⁡(A)1v⊤A-1u. Sherman-Morrison (inverse of rank-1 update): A+uv⊤)-1=A-1-A-1uv⊤A-11+v⊤A-1u provided the denominator is nonzero. These are powerful for iterative inverse/determinant updates without recomputing from scratch. Practical guidance and pitfalls Choose method wisely: Use adj(A)/det(A) for symbolic derivations or exact small matrices; use Gauss-Jordan or LU for numerical work. Track sizes and compatibility: adj(A) is always n×n; never confuse with A* (Hermitian adjoint). Stability: Cofactor-based inverses amplify round-off for large n; prefer elimination-based methods. Singular and nearly singular: If det⁡(A)≈0, avoid forming A-1; consider pseudo-inverse (via SVD) or regularization. Compact reference formulas Adjugate via cofactors: adj⁡(A)=[ (-1)i+jdet⁡(Mij) ]⊤. Inverse from adjugate: A-1=1det⁡(A) adj⁡(A),det⁡(A)≠0. Fundamental identity: A adj⁡(A)=adj⁡(A) A=det⁡(A) I. 2×2 case: adj⁡ ⁣abcd=d-b-ca,A-1=1ad-bcd-b-ca. 8. TEST OF CONSISTENCY ANDSOLUTION OF SIMULTANEOUS LINEAR EQUATIONS IN TWO OR THREE VARIABLES USING MATRICES: When you write a system of linear equations as a matrix equation Ax=b, the matrix ranks decide whether solutions exist and whether they're unique. Here's a clear, original guide to testing consistency and solving 2- and 3-variable systems using rank conditions, Gaussian elimination, and inverses. Matrix setup and the Rouché-Capelli theorem System as a matrix equation: Ax=b,A∈Rm×n, x∈Rn, b∈Rm Augmented matrix: [A∣b]=a11⋯a1nb1⋮⋮⋮am1⋯amnbm Rank definitions: rank⁡(A)=number of independent rows/columns of A,rank⁡([A∣b])=rank of augmented matrix Rouché-Capelli theorem (consistency test): rank⁡(A)=rank⁡([A∣b]) ⟺ system is consistent If consistent and rank⁡(A)=n: Unique solution. If consistent and rank⁡(A)&lt;n: Infinitely many solutions (free variables). If rank⁡(A)≠rank⁡([A∣b]): No solution (inconsistent). Solving 2-variable systems General form and consistency Label: System a1x+b1y=c1a2x+b2y=c2⇒A=a1b1a2b2, b=c1c2 Label: Determinant check det⁡(A)=a1b2-a2b1 If det⁡(A)≠0: Unique solution exists and x=A-1b. If det⁡(A)=0: Use ranks (or proportional rows) to decide between infinite or no solution. Methods and formulas Label: Inverse method (when det⁡(A)≠0) A-1=1det⁡(A)b2-b1-a2a1,xy=A-1b Label: Cramer's rule x=detc1b1c2b2det⁡(A),y=deta1c1a2c2det⁡(A) Label: Rank analysis for det⁡(A)=0 If rows of Aproportional and rows of Abalso proportional in the same ratio → infinite solutions. If rows of Aproportional but Abbreaks that ratio → inconsistent. Worked example (unique solution) Label: System 3x-2y=55x+y=4A=3-251, b=54 Label: Determinant det⁡(A)=3⋅1-(-2)⋅5=13≠0. Label: Solution via inverse A-1=11312-53,xy=11312-5354=1-1 Worked example (no or infinite solutions) Label: System with det⁡=0 2x+4y=6x+2y=3⇒det⁡(A)=2⋅2-1⋅4=0 Label: Rank test Rows are proportional: R1=2R2and 6=2⋅3→ rank⁡(A)=rank⁡([A∣b])=1, n=2→ infinite solutions. Parameterize with y=t: x+2y=3⇒x=3-2t,solutions (x,y)=(3-2t, t) Label: Inconsistent variant 2x+4y=6x+2y=4 Proportional left sides but 6≠2⋅4→ rank⁡([A∣b])&gt;rank⁡(A)→ no solution. Solving 3-variable systems General form and consistency Label: System a1x+b1y+c1z=d1a2x+b2y+c2z=d2a3x+b3y+c3z=d3A=a1b1c1a2b2c2a3b3c3, b=d1d2d3 Label: Determinant and rank If det⁡(A)≠0: unique solution x=A-1b. If det⁡(A)=0: use ranks of Aand Abto decide infinite vs none. Methods Label: Gaussian elimination on augmented matrix Reduce Abto row-echelon form (REF) or reduced row-echelon form (RREF). Track pivots: Three pivots: unique solution. Two pivots with equality of ranks: infinite solutions with one free variable. Rank mismatch: no solution. Label: Inverse method (if det⁡(A)≠0) A-1=1det⁡(A)adj⁡(A),x=A-1b For speed, prefer elimination or LU. Worked example (unique solution via elimination) Label: System x+2y-z=20⋅x+3y+z=52x-y+z=1[A∣b]=12-1203152-111 Label: Elimination R3 := R3 − 2R1 → 0,-5,3,-3. R3 := R3 + 53R2 → 00143163. R3 := 314R3 → 00187. R2 := R2 − R3 → 030277→ R2 := 13R2 → 01097. R1 := R1 + R3 − 2R2 → 10027. Label: Solution x=27,y=97,z=87 Three pivots → rank⁡(A)=rank⁡([A∣b])=3→ unique solution. Worked example (infinite solutions) Label: System x+y+z=32x+2y+2z=6x-y+0z=1[A∣b]=111322261-101 Label: Elimination R2 := R2 − 2R1 → 0000. Use R1, R3 as pivots. Continue to RREF: R3 := R3 − R1 → 0,-2,-1,-2→ R3 := -12R3 → 01121. R1 := R1 − R3 → 10122. Label: RREF interpretation x+12z=2y+12z=1free variable: z=t x=2-12t,y=1-12t,z=t Two pivots, equal ranks → infinite solutions (a line in R3). Worked example (no solution) Label: System x+y+z=32x+2y+2z=7x-y+0z=1 Label: Rank mismatch R2 − 2R1 → 0001in augmented column, yielding a contradictory row. Thus rank⁡(A)=2,rank⁡([A∣b])=3⇒inconsistent, no solution. Quick decision flow and solution strategies Label: Step 1 - Form augmented matrix Write Aband aim for REF/RREF via row operations. Label: Step 2 - Compare ranks If rank⁡(A)≠rank⁡([A∣b]): no solution. If equal: If rank equals number of variables n: unique solution. If rank &lt; n: infinitely many solutions with n-rank⁡(A)free variables. Label: Step 3 - Extract solutions For unique: back-substitution or compute A-1bif Ais square and invertible. For infinite: assign parameters to free variables and express leading variables in terms of them. Label: Practical tips Prefer elimination to compute ranks; only use inverses when det⁡(A)≠0and the system is square. Reorder rows to expose pivots early; expand along zero-rich rows/columns if computing determinants. In 2-variable cases, proportionality checks are fast: a1:b1=a2:b2and compare c1:c2. Compact formulas to remember Label: Rouché-Capelli condition rank⁡(A)=rank⁡([A∣b]) ⟺ consistent Label: Unique solution (square, invertible) x=A-1b,det⁡(A)≠0 Label: Cramer's rule (2×2) x=c1b2-b1c2a1b2-a2b1,y=a1c2-c1a2a1b2-a2b1 Label: Free variable count Number of free variables=n-rank⁡(A)</full_text>
+  <last_page_text>Compact formulas to remember Label: Rouché-Capelli condition rank⁡(A)=rank⁡([A∣b]) ⟺ consistent Label: Unique solution (square, invertible) x=A-1b,det⁡(A)≠0 Label: Cramer's rule (2×2) x=c1b2-b1c2a1b2-a2b1,y=a1c2-c1a2a1b2-a2b1 Label: Free variable count Number of free variables=n-rank⁡(A)</last_page_text>
+</content>

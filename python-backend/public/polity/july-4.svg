@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="10" fill="#1f2937"/>
+  <path d="M10 44c8-12 16-18 22-18 8 0 14 6 22 18" fill="#fca5a5"/>
+  <circle cx="48" cy="16" r="4" fill="#fde68a"/>
+  <text x="14" y="56" font-size="8" font-family="Arial" fill="#fff">JULY 4</text>
+</svg>

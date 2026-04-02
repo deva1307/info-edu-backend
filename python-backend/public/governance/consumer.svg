@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="10" fill="#fff"/>
+  <path d="M14 44l10-18h16l10 18z" fill="#e5e7eb" stroke="#9ca3af"/>
+  <path d="M20 22h24" stroke="#111827" stroke-width="3"/>
+  <text x="16" y="54" font-size="6" font-family="Arial" fill="#111827">Consumer Act</text>
+</svg>

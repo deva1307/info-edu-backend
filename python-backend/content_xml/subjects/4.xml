@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<subject>
+  <id>4</id>
+  <name>Indian Economy</name>
+  <exam_id>UPSC</exam_id>
+  <icon>💰</icon>
+  <total_chapters>6</total_chapters>
+  <priority_level>High Priority</priority_level>
+  <supported_exams_json>["UPSC CSE", "Banking", "SSC"]</supported_exams_json>
+  <preview_points_json>["National Income &amp; GDP", "Five Year Plans &amp; NITI Aayog", "Banking &amp; Financial System"]</preview_points_json>
+  <accent_color>#F59E0B</accent_color>
+</subject>

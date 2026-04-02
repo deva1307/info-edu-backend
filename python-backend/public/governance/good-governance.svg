@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop offset="0%" stop-color="#0ea5e9"/><stop offset="100%" stop-color="#1d4ed8"/></linearGradient></defs>
+  <rect width="64" height="64" rx="10" fill="#0f172a"/>
+  <rect x="6" y="6" width="52" height="52" rx="8" fill="url(#g)"/>
+  <path d="M16 42c6-10 13-14 20-14 6 0 10 2 18 8" stroke="#fff" stroke-width="2" fill="none"/>
+  <text x="10" y="18" font-size="7" font-family="Arial" fill="#fff">Good</text>
+  <text x="10" y="27" font-size="7" font-family="Arial" fill="#fff">Governance</text>
+</svg>

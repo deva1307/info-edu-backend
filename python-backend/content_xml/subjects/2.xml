@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<subject>
+  <id>2</id>
+  <name>Indian History</name>
+  <exam_id>UPSC</exam_id>
+  <icon>📜</icon>
+  <total_chapters>6</total_chapters>
+  <priority_level>High Priority</priority_level>
+  <supported_exams_json>["UPSC CSE", "TNPSC", "RRB"]</supported_exams_json>
+  <preview_points_json>["Ancient India - Indus Valley", "Medieval India - Delhi Sultanate", "Modern India - British Period"]</preview_points_json>
+  <accent_color>#10B981</accent_color>
+</subject>

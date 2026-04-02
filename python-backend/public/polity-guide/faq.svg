@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="10" fill="#1f2937"/>
+  <rect x="8" y="8" width="48" height="48" rx="8" fill="#111827"/>
+  <text x="14" y="22" font-size="7" font-family="Arial" fill="#fde047">FAQ</text>
+  <text x="14" y="36" font-size="7" font-family="Arial" fill="#fde047">Indian</text>
+  <text x="14" y="46" font-size="7" font-family="Arial" fill="#fde047">Polity</text>
+</svg>

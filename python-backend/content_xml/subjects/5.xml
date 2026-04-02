@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<subject>
+  <id>5</id>
+  <name>Environment &amp; Ecology</name>
+  <exam_id>UPSC</exam_id>
+  <icon>🌿</icon>
+  <total_chapters>6</total_chapters>
+  <priority_level>Medium Priority</priority_level>
+  <supported_exams_json>["UPSC CSE", "State PSC"]</supported_exams_json>
+  <preview_points_json>["Biodiversity &amp; Conservation", "Environmental Laws &amp; Acts", "Climate Change &amp; Summits"]</preview_points_json>
+  <accent_color>#8B5CF6</accent_color>
+</subject>

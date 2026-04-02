@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="10" fill="#111827"/>
+  <circle cx="32" cy="30" r="16" fill="#9ca3af"/>
+  <text x="22" y="56" font-size="8" font-family="Arial" fill="#fff">JULY 2</text>
+</svg>

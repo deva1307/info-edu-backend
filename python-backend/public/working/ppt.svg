@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="10" fill="#fff"/>
+  <rect x="8" y="8" width="16" height="48" rx="6" fill="#7c2d12"/>
+  <rect x="28" y="8" width="28" height="48" rx="8" fill="#fff" stroke="#d1d5db"/>
+  <text x="31" y="30" font-size="7" font-family="Arial" fill="#1f2937">Working</text>
+</svg>

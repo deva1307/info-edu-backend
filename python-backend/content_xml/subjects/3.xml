@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<subject>
+  <id>3</id>
+  <name>Indian Geography</name>
+  <exam_id>UPSC</exam_id>
+  <icon>🗺️</icon>
+  <total_chapters>6</total_chapters>
+  <priority_level>Medium Priority</priority_level>
+  <supported_exams_json>["UPSC", "RRB", "SSC"]</supported_exams_json>
+  <preview_points_json>["Physical Features of India", "Rivers, Dams &amp; Water Bodies", "Climate, Rainfall &amp; Seasons"]</preview_points_json>
+  <accent_color>#0EA5E9</accent_color>
+</subject>

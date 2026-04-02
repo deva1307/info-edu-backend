@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="10" fill="#064e3b"/>
+  <rect x="10" y="16" width="44" height="32" rx="8" fill="#0f766e"/>
+  <text x="14" y="36" font-size="8" font-family="Arial" fill="#d1fae5">SEP 2024</text>
+</svg>
